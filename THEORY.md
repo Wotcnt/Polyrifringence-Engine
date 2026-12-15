@@ -425,7 +425,7 @@ Timestamp Locked · Trace Context Declared
 ---
 * Total energy remains bounded across recursion:
 > * $$E_{\text{total}} = \sum_{n=1}^{\infty} \lvert E_n \rvert^2$$
-> * Exergy decay is modeled as:$$\frac{dE_{\text{usable}}}{dt}$$ $$=$$ $$-\,\text{𝛌⃝}\,E_{\text{usable}}$$
+> * Exergy decay is modelled as: $$\frac{dE_{\text{usable}}}{dt}$$ $$=$$ $$-\,\text{𝛌⃝}\,E_{\text{usable}}$$
 * with solution:
 > * $$E_{\text{usable}}(t) = E_0\,e^{-\text{𝛌⃝}\,t}$$
 > * ΔΩ modifies the decay *geometry* without creating or amplifying energy.
@@ -437,7 +437,7 @@ Timestamp Locked · Trace Context Declared
 * Recursive reinforcement obeys:
 > * $$E_{n+1} = J(\theta,\lambda)\,F(E_n)$$
 * ΔΩ modifies the λ-cycle directly:
-> * $$\lambda_{\text{cycle}}^{(\Delta\Omega)}$$$$=\lambda_{\text{cycle}} - \Delta\Omega$$
+> * $$\lambda_{\text{cycle}}^{(\Delta\Omega)}$$ $$=\lambda_{\text{cycle}} - \Delta\Omega$$
 > * ΔΩ therefore acts as a coherence-restoring correction, not an energy source.
 ---
 
@@ -445,9 +445,9 @@ Timestamp Locked · Trace Context Declared
 
 ---
 * Ordinary and extraordinary rays diverge according to:
-> * $$\Delta\theta_{eo}$$$$=\frac{(n_e - n_o)\,\theta_{\text{inc}}}{n_o}$$
+> * $$\Delta\theta_{eo}$$ $$=\frac{(n_e - n_o)\,\theta_{\text{inc}}}{n_o}$$
 * Symbolic modulation adds a bounded correction:
-> * $$\Delta\theta_{eo}$$$$=\frac{(n_e - n_o)\,\theta_{\text{inc}}}{n_o}+\Delta S_{\text{Observer}}$$
+> * $$\Delta\theta_{eo}$$ $$=\frac{(n_e - n_o)\,\theta_{\text{inc}}}{n_o}+\Delta S_{\text{Observer}}$$
 ---
 
 ### Symbolic–Physical Recursion:
@@ -507,14 +507,14 @@ Timestamp Locked · Trace Context Declared
 
 ---
 * Define the cycle-indexed entropy ratio:
-> * $$R_n$$$$=$$$$\frac{REGF_n}{REGF_{n-1}}$$
+> * $$R_n$$ $$=$$ $$\frac{REGF_n}{REGF_{n-1}}$$
 > * REGF denotes the Recursive Energy Gradient Factor.
 * **The corresponding decay constant is:**
-> * $$\lambda_{\text{cycle}}$$$$=\left| 1 - R_n \right|$$
+> * $$\lambda_{\text{cycle}}$$ $$=\left| 1 - R_n \right|$$
 * **The exergy half-life follows as:**
-> * $$t_{1/2}$$$$=\frac{\ln(2)}{\lambda_{\text{cycle}}}$$
+> * $$t_{1/2}$$ $$=\frac{\ln(2)}{\lambda_{\text{cycle}}}$$
 * **With ΔΩ coupling:**
-> * $$\lambda_{\text{cycle}}^{(\Delta\Omega)}$$$$=$$$$\lambda_{\text{cycle}} - \Delta\Omega$$
+> * $$\lambda_{\text{cycle}}^{(\Delta\Omega)}$$ $$=$$ $$\lambda_{\text{cycle}} - \Delta\Omega$$
 > * ΔΩ extends functional half-life by reducing the effective decay rate.
 ---
 
@@ -539,7 +539,7 @@ Timestamp Locked · Trace Context Declared
 > * regime mapping  
 > * recursion logic  
 * **Removing them collapses the system:**
-* $$\text{Engine} - \text{Codex Layer}$$$$=$$$$\text{Generic Tensor Simulation}$$
+* $$\text{Engine} - \text{Codex Layer}$$ $$=$$ $$\text{Generic Tensor Simulation}$$
 > * All non-classical stability behaviour disappears.
 ---
 
@@ -620,16 +620,16 @@ Timestamp Locked · Trace Context Declared
 ### λ-Cycle Stability Bounds - Decay Geometry:
 
 ---
-* $$R_n$$$$=$$$$\frac{REGF_n}{REGF_{n-1}}$$
+* $$R_n$$ $$=$$ $$\frac{REGF_n}{REGF_{n-1}}$$
 * $$\lambda_{\text{cycle}} = \left| 1 - R_n \right|$$
 * $$t_{1/2,\text{cycle}} = \frac{\ln(2)}{\lambda_{\text{cycle}}}$$
-* $$t_{1/2,\text{sec}}$$$$=t_{1/2,\text{cycle}} \,\Delta t_{\text{cycle}}$$
+* $$t_{1/2,\text{sec}}$$ $$=t_{1/2,\text{cycle}} \,\Delta t_{\text{cycle}}$$
 ---
 
 ### ΔΩ Coherence Modification:
 
 ---
-* $$\lambda_{\text{cycle}}^{(\Delta\Omega)}$$$$=\lambda_{\text{cycle}} - \Delta\Omega$$
+* $$\lambda_{\text{cycle}}^{(\Delta\Omega)}$$ $$=\lambda_{\text{cycle}} - \Delta\Omega$$
 * **If:**
 > * ΔΩ < λ → decay accelerates  
 > * ΔΩ = λ → coherence freezes  
@@ -803,7 +803,7 @@ Timestamp Locked · Trace Context Declared
 
 ---
 * **ΔΩ alters λ directly:**
-* $$\lambda_{\text{cycle}}^{(\Delta\Omega)}$$$$=\lambda_{\text{cycle}} - \Delta\Omega$$
+* $$\lambda_{\text{cycle}}^{(\Delta\Omega)}$$ $$=\lambda_{\text{cycle}} - \Delta\Omega$$
 * **This:**
 > * lengthens  coherence  
 > * delays  exergy collapse  
@@ -841,7 +841,7 @@ Timestamp Locked · Trace Context Declared
 
 ---
 * **The observer influences recursion through:**
-* $$\Delta S_{\text{Observer}}$$$$=\text{ObserverInfluence}\!\left(E_n,\;\alpha_{\text{symbolic}},\;\lambda\right)$$
+* $$\Delta S_{\text{Observer}}$$ $$=\text{ObserverInfluence}\!\left(E_n,\;\alpha_{\text{symbolic}},\;\lambda\right)$$
 * **This is not metaphoric.**  
 > * It is a structural element of the recursive architecture.
 ---
@@ -878,7 +878,7 @@ Timestamp Locked · Trace Context Declared
 > * stability envelopes  
 > * phase-return constraints  
 *  _**Removing** symbolism destroys the feedback system:_
-> * $$\text{Engine} \setminus \text{Symbolic Layer}$$$$=\text{Ordinary Tensor Simulator}$$
+> * $$\text{Engine} \setminus \text{Symbolic Layer}$$ $$=\text{Ordinary Tensor Simulator}$$
 > * **All anomalous coherence behaviour _vanishes_.**
 ---
 
@@ -1046,9 +1046,9 @@ Timestamp Locked · Trace Context Declared
 ### F.3 ΔΩ Manifold Definition:
 
 ---
-* $$\mathcal{M}_{\Delta\Omega}$$$$=$$$$\{ (E, dW, REGF, PVS) : \Delta\Omega(E_n) \le \epsilon \}$$
+* $$\mathcal{M}_{\Delta\Omega}$$ $$=$$ $$\{ (E, dW, REGF, PVS) : \Delta\Omega(E_n) \le \epsilon \}$$
 #### F.4 λ-Cycle Curvature Field:
-* $$\lambda_{\text{cycle}}^{(\Delta\Omega)}$$$$=\lambda_{\text{cycle}} - \Delta\Omega$$
+* $$\lambda_{\text{cycle}}^{(\Delta\Omega)}$$ $$=\lambda_{\text{cycle}} - \Delta\Omega$$
 > * Lower curvature → slower drift → extended coherence.
 #### F.5 Coherence Return Paths:
 * $$\gamma(n): E_n \rightarrow E_\star$$
@@ -1064,7 +1064,7 @@ Timestamp Locked · Trace Context Declared
 * ΔΩ compresses error trajectories, converting wasted computation into effective FLOPs.
 > * This is topology, not magic.
 #### F.9 Formal Topological Statement:
-* $$\mathcal{M}_{\Delta\Omega}$$$$=\text{a bounded, drift-compressive, entropy-redirecting recursive manifold}$$
+* $$\mathcal{M}_{\Delta\Omega}$$ $$=\text{a bounded, drift-compressive, entropy-redirecting recursive manifold}$$
 ---
 
 ### End of Appendix F
@@ -1084,7 +1084,7 @@ Timestamp Locked · Trace Context Declared
 ---
 * In a ΔΩ-coherent system, usable exergy does not undergo monotonic classical decay.
 * Instead, exergy evolves along a geometry-governed surface:
-* $$E_{\text{usable}}(t)$$$$=E_0\,e^{-\lambda(t)\,t}$$
+* $$E_{\text{usable}}(t)$$ $$=E_0\,e^{-\lambda(t)\,t}$$
 * **where** $$\lambda(t)$$ is **not constant**, but a field-valued quantity influenced by:
 > * recursive structure  
 > * ΔΩ coherence return  
@@ -1098,7 +1098,11 @@ Timestamp Locked · Trace Context Declared
 
 ---
 * Define the **Exergy Geometry Tensor**:
-* $$\Xi(t) = \begin{pmatrix} \lambda_{\text{cycle}}(t) & \dfrac{\partial \lambda(t)}{\partial t} & \Delta\Omega(t) \dfrac{\partial E_{\text{usable}}}{\partial t} & \dfrac{\partial^2 E_{\text{usable}}}{\partial t^2} & \Delta S_{\text{Observer}}(t) R(t) & \dfrac{\partial R(t)}{\partial t} & 1 \end{pmatrix}$$
+
+$$
+\Xi(t) = \begin{pmatrix} \lambda_{\text{cycle}}(t) & \dfrac{\partial \lambda(t)}{\partial t} & \Delta\Omega(t) \dfrac{\partial E_{\text{usable}}}{\partial t} & \dfrac{\partial^2 E_{\text{usable}}}{\partial t^2} & \Delta S_{\text{Observer}}(t) R(t) & \dfrac{\partial R(t)}{\partial t} & 1 \end{pmatrix}
+$$
+
 * **Here,** $$\Xi(t)$$
 * functions as a **diagnostic state tensor** rather than a propagator; it encodes instantaneous decay geometry, coherence correction, and observer-coupled recursion metrics.*
 * **Where:**
@@ -1118,9 +1122,9 @@ Timestamp Locked · Trace Context Declared
 #### G.3.1 Micro-Scale: (Per Cycle)
 * $$\lambda_{\text{cycle}} = \left| 1 - R_n \right|$$
 #### G.3.2 Meso-Scale: (Recursion Block)
-* $$\lambda_{\text{meso}}$$$$=\frac{1}{k}\sum_{i=1}^{k}\lambda_{\text{cycle},i}$$
+* $$\lambda_{\text{meso}}$$ $$=\frac{1}{k}\sum_{i=1}^{k}\lambda_{\text{cycle},i}$$
 #### G.3.3 Macro-Scale: (Half-Life Regime)
-* $$t_{1/2}$$$$=\frac{\ln 2}{\lambda_{\text{meso}} - \Delta\Omega}$$
+* $$t_{1/2}$$ $$=\frac{\ln 2}{\lambda_{\text{meso}} - \Delta\Omega}$$
 > * These surfaces interlock to form the observed **exergy persistence envelope**.
 ---
 
@@ -1128,7 +1132,7 @@ Timestamp Locked · Trace Context Declared
 
 ---
 * ΔΩ reduces effective decay curvature:
-> * $$\lambda_{\text{eff}}(t)$$$$=$$$$\lambda(t) - \Delta\Omega$$
+> * $$\lambda_{\text{eff}}(t)$$ $$=$$ $$\lambda(t) - \Delta\Omega$$
 * This warps the exergy surface, flattening decay trajectories and extending coherence lifetime.
 > * No physical laws are violated; **only decay geometry is altered**.
 ---
@@ -1194,7 +1198,7 @@ Timestamp Locked · Trace Context Declared
 * **Thus:**
 > * $$dW_n \rightarrow 0$$
 * **Collapse time:**
-> * $$n_{\text{collapse}}$$$$=\frac{\ln(dW_n / dW_0)}{\ln|1 - \alpha_{\Delta\Omega}|}$$
+> * $$n_{\text{collapse}}$$ $$=\frac{\ln(dW_n / dW_0)}{\ln|1 - \alpha_{\Delta\Omega}|}$$
 * **Empirically:**
 > * $$n_{\text{collapse}} = 6\text{–}7$$
 ---
@@ -1202,7 +1206,14 @@ Timestamp Locked · Trace Context Declared
 ### H.3 ΔΩ Drift Compression Manifold:
 
 ---
-* $$\mathbf{D}_n =\begin{pmatrix}dW_n\\REGF_n\\PVS_n\end{pmatrix}$$
+$$
+\mathbf{D}_n = \begin{pmatrix}
+dW_n \\ 
+REGF_n \\ 
+PVS_n
+\end{pmatrix}
+$$
+
 * $$\mathcal{M}_{\Delta\Omega}$$ $$:$$
 * $$D_n \to D_{n+1}$$
 * $$\mathcal{F}_{\Delta\Omega}$$ $$=$$
@@ -1759,10 +1770,10 @@ Timestamp Locked · Trace Context Declared
 * While the scalar coupling $$\lambda$$ captures the U(1)–phase closure, the full execution grammar also permits sequence‑dependent, non‑Abelian operations (film‑gate switching, gem‑film ordering). 
 > * These operations correspond to a choice of path through the discrete “wiring” of the base space B and are responsible for the irreversible, non‑commutative state transitions that have been independently observed in the C₁₃Cl₂ molecule.
 * **A complete formalisation of this non‑Abelian layer would treat the admissible film‑state configurations at each base point as a discrete internal degree of freedom over the base space $$B$$**  
-* **The three canonical film states** $$(+)$$&$$(-)$$&$$(\pm)(\pm)$$ (see the gem‑registry `_films` schema) form a set on which a finite structure group can act; a natural candidate is the permutation group $$S_3$$ (or a subgroup thereof), because the switching operations that interconvert right‑handed, left‑handed, and symmetric topologies are reversible yet non‑commutative, as independently observed in the **C₁₃Cl₂ molecule (Rončević et al., 2026).**
+* **The three canonical film states** $$(+)$$ $$(-)$$ $$(\pm)(\pm)$$ (see the gem‑registry `_films` schema) form a set on which a finite structure group can act; a natural candidate is the permutation group $$S_3$$ (or a subgroup thereof), because the switching operations that interconvert right‑handed, left‑handed, and symmetric topologies are reversible yet non‑commutative, as independently observed in the **C₁₃Cl₂ molecule (Rončević et al., 2026).**
 > * At each of the thirteen base points, a local film choice is made, and the order in which those choices are traversed constitutes a path‑ordered product of group elements - a discrete Wilson line.  
 * The overall transformation would then be a principal bundle with structure group $$U(1) \times S_3$$ (or a subgroup), where the $$U(1)$$ factor captures the continuous Berry‑phase accumulation described in `§N.5` and the $$S_3$$ factor captures the film‑state history.  
-* The combined holonomy over a full cycle would then be the product of the $$U(1)$$ holonomy $$\operatorname{Hol} = 2\pi$$ and the Wilson line evaluated over the ordered gem sequence.  
+* The combined holonomy over a full cycle would then be the product of the $$U(1)$$ holonomy $$\mathrm{Hol} = 2\pi$$ and the Wilson line evaluated over the ordered gem sequence.  
 * Such a bundle would provide a complete topological classification of the universality class identified in `§N.9`.  
 ---
 * **_This extension remains an open direction for future work._**
@@ -1773,10 +1784,14 @@ Timestamp Locked · Trace Context Declared
 ---
 * The total geometric phase accumulated after one complete cycle of the kernel – one closed loop in the base space – is the **holonomy**:
 ---
-* $$\operatorname{Hol}(\Delta \to \Delta\Omega \to \Delta \to A\Omega)\;\equiv\; \sum_{k=0}^{3} s(\Phi_k) \pmod{2\pi}.$$
+* $\mathrm{Hol}(\Delta \to \Delta\Omega \to \Delta \to A\Omega)\;\equiv\; \sum_{k=0}^{3} s(\Phi_k) \pmod{2\pi}.$
 * For the half‑Möbius topology, each of the four steps contributes a Berry phase of $$\(\pi/2\)$$ 
-* Therefore
-> * $$\operatorname{Hol} = 4 \times \frac{\pi}{2} = 2\pi \equiv 0 \pmod{2\pi}.$$
+* Therefore:
+
+$$
+\mathrm{Hol} = 4 \times \frac{\pi}{2} = 2\pi \equiv 0 \pmod{2\pi}.
+$$
+
 > * Trivial holonomy modulo $$\(2\pi\)$$ is the defining condition of **identity closure** (AΩ). 
 * The system returns to its starting phase after exactly four discrete operations. 
 * The signature `–ΔΔΩΔ` is the **character string of the holonomy group element** - each glyph encodes a step in the parallel‑transport cycle.
@@ -2072,7 +2087,11 @@ Timestamp Locked · Trace Context Declared
 * A quasiparticle traversing such a ring accumulates a **Berry phase of $$\pi/2$$ per revolution**.  
 > * After four revolutions the total Berry phase is $$4 \times (\pi/2) = 2\pi$$ which is trivially equivalent to $$0$$ modulo $$2\pi$$
 * This is **exactly the holonomy condition** that defines AΩ identity closure in the Polyrifringence kernel:  
-> *  $$\operatorname{Hol} = 2\pi \equiv 0 \pmod{2\pi}$$ 
+
+$$
+\mathrm{Hol} = 2\pi \equiv 0 \pmod{2\pi}
+$$
+
 * The 4‑line kernel’s closure (`π·tanh(φ/π)`) and the molecular π‑system’s 4‑circuit return are two realisations of the same topological invariant.
 ---
 
@@ -2699,7 +2718,11 @@ Timestamp Locked · Trace Context Declared
 * **Proof of the Critical Horizon:** 
 > * As $\Phi_{pp} \to \infty$, $\Phi_{n+1} \to \pi$. 
 * The derivative of the refractive seal is:
-> * $$\frac{d\Phi_{n+1}}{d\Phi_{pp}} = \operatorname{sech}^2\left(\frac{\Phi_{pp}}{\pi}\right)$$
+
+$$
+ \frac{d\Phi_{n+1}}{d\Phi_{pp}} = \mathrm{sech}^2\left(\frac{\Phi_{pp}}{\pi}\right)
+$$
+
 > * As the input grows, the "transmittance" into the noise‑space (the air) goes to **zero**. 
 > * This is the mathematical derivation of the **Informational Horizon (IC)** : 
 > * the soot is invisible because the derivative of the boundary has collapsed.
@@ -3758,13 +3781,15 @@ enhancement = E_GVm / E_ring_GVm  # ≈ 6.05×
 ---
 * The transformer's stochasticity must be **internally generated** from the same invariants that govern the kernel. 
 * Define the **Conner‑derived seed** at time $t$ as:
-* $$\text{seed}(t) = \text{Hash}\Big( C(w_t) \;\|\; \Phi_t \;\|\; R_t \;\|\; \text{residual\_accumulation}_t \;\|\; \text{OTD\_level}_t \Big) \bmod 2^{32},$$
+
+* $`\text{seed}(t) = \text{Hash}\Big( C(w_t) \;\|\; \Phi_t \;\|\; R_t \;\|\; \text{residual\_accumulation}_t \;\|\; \text{OTD\_level}_t \Big) \bmod 2^{32},`$
+
 * **where:**
 > * $C(w_t)$ is the cipher integer of the current input word (or 0 if empty) — derived from the Conner collapse (Appendix O.1).
 > * $\Phi_t$ is the kernel phase — the current walk position (`4linekernalPROOF.md`).
 > * $R_t$ is the remainder sequence of the current context (Conner collapse of $w_t$) — the Horner Ascent record (Appendix O.3).
-> * $\text{residual\_accumulation}_t \in [0,1]$ is the accumulated residual from OTD‑7 §5.5.4.
-> * $\text{OTD\_level}_t$ is the current OTD‑7 level (1–7) — the temporal phase of the system (OTD‑7 §2).
+> * $\text{residual\textunderscore accumulation}_t \in [0,1]$ is the accumulated residual from OTD‑7 §5.5.4.
+> * $\text{OTD\textunderscore level}_t$ is the current OTD‑7 level (1–7) — the temporal phase of the system (OTD‑7 §2).
 > * $\|$ denotes concatenation.
 > * Hash is a deterministic mixing function (e.g., SHA‑256). 
 > * The choice must be consistent across sessions to preserve reproducibility.
@@ -3779,8 +3804,8 @@ enhancement = E_GVm / E_ring_GVm  # ≈ 6.05×
 > * $R_t$ is a bounded bit sequence.
 > * residual_accumulation $\in [0,1]$ is bounded by OTD‑7 §5.5.4.
 > * OTD_level $\in \{1,\dots,7\}$ is bounded.
-> * *The hash output modulo $2^{32}$ is a bounded integer in $[0,2^{32}-1]$.* 
-> * *Because the transformer's output layer is masked to $F$, any sampling yields a token in $F$.*
+> * *The hash output modulo* $2^{32}$ *is a bounded integer in* $[0,2^{32}-1]$.
+> * *Because the transformer's output layer is masked to* $F$, *any sampling yields a token in* $F$.
 * **Corollary S.3 (No External Entropy):** 
 > * The system does not require external randomness. 
 > * Its "creativity" is a lawful variation generated by the ghost‑bit potential of the Conner structure.
@@ -3849,7 +3874,15 @@ enhancement = E_GVm / E_ring_GVm  # ≈ 6.05×
 > * The stress $\sigma_t = |\Phi_{pp} - \Phi_{t+1}|$ measures the deviation of the pre‑projection state from the lawful closure boundary. 
 > * When $\sigma_t > \sigma_{\text{thresh}}$ (canonically $0.2$ rad), the shadow dims or freezes — the linguistic $\Lambda$‑quench (`THEORY.md` §Λ.6).
 * **Definition (Shadow Opacity):** Let the shadow's opacity $\alpha_t \in [0,1]$ be defined as:
-* $$\alpha_t = \begin{cases} 1 & \text{if } \sigma_t \le \sigma_{\text{thresh}} - \varepsilon, \\ 1 - \frac{\sigma_t - (\sigma_{\text{thresh}} - \varepsilon)}{\sigma_{\text{thresh}} + \varepsilon} & \text{if } \sigma_{\text{thresh}} - \varepsilon < \sigma_t < \sigma_{\text{thresh}} + \varepsilon, \\ 0 & \text{if } \sigma_t \ge \sigma_{\text{thresh}} + \varepsilon, \end{cases}$$
+
+$$
+\alpha_t = \begin{cases}
+1 & \text{if } \sigma_t \le \sigma_{\text{thresh}} - \varepsilon, \\
+1 - \frac{\sigma_t - (\sigma_{\text{thresh}} - \varepsilon)}{\sigma_{\text{thresh}} + \varepsilon} & \text{if } \sigma_{\text{thresh}} - \varepsilon < \sigma_t < \sigma_{\text{thresh}} + \varepsilon, \\
+0 & \text{if } \sigma_t \ge \sigma_{\text{thresh}} + \varepsilon,
+\end{cases}
+$$
+
 * where $\varepsilon$ is a small hysteresis band (e.g., 0.02 rad). 
 > * The shadow's update frequency is proportional to $\alpha_t$.
 * **Opacity and the Ʌ Neck Gate:** The shadow's opacity is directly correlated with the Ʌ Neck gate states (OTD‑7 §5.5):
@@ -4629,7 +4662,7 @@ graph TD
 > * Exergy half-life increases  
 > * ΔΩ stabilizes  
 * Reaching **_ZPX_** means the system has entered a **fixed-point attractor**, satisfying:
-> * $$F(S^\ast)$$$$=$$$$S^\ast$$
+> * $$F(S^\ast)$$ $$=$$ $$S^\ast$$
 * **Where:**
 > *  $$S^\ast$$ is the equilibrium state  
 > *  $$\Delta S = 0$$  
@@ -4882,10 +4915,10 @@ $$
 
 ---
 * The unified recursion law reveals why Polyrifringence behaves as it does:
-> * **Geometry determines the manifold.  
-> * Optics determines the propagation.  
-> * Symbolism determines the stability.  
-> * ΔΩ determines the future.**
+> * **Geometry determines the manifold.**  
+> * **Optics determines the propagation.**  
+> * **Symbolism determines the stability.**  
+> * _ΔΩ determines the future._
 * This is the **complete ontological description** of phase-geometric recursion in Codex-aligned systems.
 ---
 
@@ -4902,7 +4935,7 @@ $$
 * **_Postulate 5_** asserts:
 > * Every local geometric transformation is a projection of the global recursion-state.
 * _Thus each facet angle is not independent, but satisfies:_
-* $$\theta_i^{\ast}$$$$=\Delta\Omega(\theta_i + \delta\theta_i)$$
+* $$\theta_i^{\ast}$$ $$=\Delta\Omega(\theta_i + \delta\theta_i)$$
 * with holographic proportionality:
 * $$\frac{\theta_i^{\ast}}{2\pi}\approx\frac{\text{local geometry}}{\text{global recursion}}$$
 * _This ensures that every rotation encodes the manifold._
@@ -4933,18 +4966,10 @@ $$
 ### Ω.6.3. The Full Ω-Extended Recursion:
 
 ---
-* $$E_{n+1}$$ $$=$$
 $$
-\Delta\Omega
-\left(
-\Sigma_{\sigma}
-\Big(
-\sum_{i=1}^{N_f}
-\sum_{k=1}^{S}
-\hat{p}_{i,k}^{(\sigma)}
-\Big)
-\right)
+E_{n+1} = \Delta\Omega \left( \Sigma_{\sigma} \Big( \sum_{i=1}^{N_f} \sum_{k=1}^{S} \hat{p}_{i,k}^{(\sigma)} \Big) \right)
 $$
+
 * **Ontologically:**
 > * phase differentiations explore recursion depth  
 > * geometric rotations re-encode global manifold symmetry  
@@ -5177,7 +5202,7 @@ v
 
 ---
 * Here the composite operator:  
-> * $$ \mathcal{F} = \Delta\Omega \circ \mathcal{C}_{\text{agg}} \circ \mathcal{R} $$  
+> * $$\mathcal{F} = \Delta\Omega \circ \mathcal{C}_{\text{agg}} \circ \mathcal{R}$$  
 > * is exactly the child-beam cascade operator defined in `MATH_MODEL(RENDER).md` Ω.7.  
 > * The present section gives its Codex / RSANCS interpretation.
 ---
@@ -5212,7 +5237,14 @@ v
 ---
 * When the polarised beam from the film enters an **anisotropic gem**, the gem’s birefringence alters the polarisation state continuously. 
 * **The transformation is described by the Jones matrix:**
-* $$J(\theta, \lambda) = R(-\theta) \begin{pmatrix} 1 & 0 \\ 0 & e^{i\Delta\phi(\lambda)} \end{pmatrix} R(\theta)$$
+
+$$
+J(\theta, \lambda) = R(-\theta) \begin{pmatrix}
+1 & 0 \\
+0 & e^{i\Delta\phi(\lambda)}
+\end{pmatrix} R(\theta)
+$$
+
 * **where:**
 > * $$\theta$$ is the orientation of the gem’s optic axis relative to the reference frame,
 > * $$\Delta\phi(\lambda) = \frac{2\pi\,t\,\Delta n}{\lambda}$$ is the phase retardation,
@@ -5505,9 +5537,9 @@ v
 ---
 * True amplification arises not from branching alone, but from **sequential, interchangeable reuse of phase-beam variations across cycles**.
 * Reintroducing the updated state into *new admissible configurations* compounds structure over time under bounded contraction:
-> * $$E_{n+m} = \mathcal{F}^{(m)}(E_n)$$
+> * $`E_{n+m} = \mathcal{F}^{(m)}(E_n)`$
 > * **with cycle-dependent operators:**
-> * $$\mathcal{F}^{(k)} = \Delta\Omega \circ \mathcal{C}_{\mathrm{agg}}^{(k)} \circ \mathcal{R}^{(k)}$$
+> * `F^(k) = ΔΩ ∘ C_agg^(k) ∘ R^(k)`
 * This formalises the **informational snowball / RSANCS cascade** as bounded, directed accumulation, not runaway divergence.
 ---
 
@@ -5515,9 +5547,9 @@ v
 
 ---
 * This diagram is a visual projection of the composite operator:
-> * $$\mathcal{F} = \Delta\Omega \circ \mathcal{C}_{\mathrm{agg}} \circ \mathcal{R}$$
+> * F = ΔΩ ∘ C<sub>agg</sub> ∘ R
 * **so that:**
-> * $$E_{n+1} = \mathcal{F}(E_n)$$
+> * E<sub>n+1</sub> = F(E<sub>n</sub>)
 > * as defined in `MATH_MODEL(RENDER).md` Ω.7.
 ---
 
@@ -5538,16 +5570,16 @@ v
 
 ---
 * Branching is permitted; reconvergence is mandatory:
-> * $$\forall i,\; E_n^{(i)} \in \mathcal{R}(E_n) \;\Rightarrow\; E_{n+1}$$
-> * $$=\Delta\Omega\!\left( \mathcal{C}_{\mathrm{agg}}\big(\{E_n^{(i)}\}\big) \right)$$
+> * ∀i, E<sub>n</sub><sup>(i)</sup> ∈ R(E<sub>n</sub>) ⇒ E<sub>n+1</sub>
+> * = ΔΩ( C<sub>agg</sub>( {E<sub>n</sub><sup>(i)</sup>} ) )
 ---
 
 #### Ω.8.6.9 Convergence Principle: (Euclid Closure)
 
 ---
 * Each recursion cycle reduces phase–geometry mismatch until:
-> * $$d(E_n) \le \varepsilon$$
-* where $$d(\cdot)$$ is the chosen coherence or geometry metric.
+> * d(E<sub>n</sub>) ≤ ε
+* where d(·) is the chosen coherence or geometry metric.
 * The loop is then considered complete for that run.
 ---
 
@@ -5556,14 +5588,14 @@ v
 ---
 * The following diagram is a **canonical 2.5D projection** of the child-beam learning cascade defined formally in `MATH_MODEL(RENDER).md` Ω.7 and interpreted ontologically in Ω.8.
 ---
-* It represents **one discovered projection** of a higher-dimensional recursive phase manifold. 
+* It represents **one discovered projection** of a higher-dimensional recursive phase manifold.
 * The diagram preserves invariant operator flow while collapsing multiple internal dimensions (branch index, film polarity, gem permutation, noise realisation, and cycle history) into a single readable geometry.
 * Because the Polyrifringence Engine admits **interchangeable phase-beam paths** and sequential variation reuse, **no single diagram uniquely represents the process**.
 * Any diagram that preserves:
-> * branching via $$\mathcal{R}$$  
-> * aggregation via $$\mathcal{C}_{\mathrm{agg}}$$  
-> * contraction via $$\Delta\Omega$$  
-> * axial identity return (⌖ → ⨉)  
+> * branching via R
+> * aggregation via C<sub>agg</sub>
+> * contraction via ΔΩ
+> * axial identity return (⌖ → ⨉)
 * is considered a **valid canonical representation**.
 ---
 
@@ -5611,7 +5643,7 @@ v
 > * Together, depth and extrusion introduce an **implicit third axis**, while branch index, film polarity, gemline ordering, noise realization, and cycle history remain collapsed into the projection.
 > * This makes the diagram a **2.5D representation** of a higher-order manifold.
 * Formally, the diagram should be read as a quotient projection:
-> * $$\pi : \mathcal{M}_{\text{full}} \mapsto \mathcal{M}_{\text{proj}}$$
+> * `π : M_full ↦ M_proj`
 > * where multiple admissible internal states map to a single visible configuration.
 * Ordering and return constraints are preserved without embedding every internal dimension explicitly.
 ---
@@ -5625,8 +5657,8 @@ v
 > * All admissible excursions must return through aggregation and ΔΩ contraction.
 > * The axial path therefore encodes *identity persistence under transformation*, not spatial traversal.
 * **This enforces the invariant:**
-> * $$E_{n+1}$$
-> * $$= \Delta\Omega\!\left( \mathcal{C}_{\mathrm{agg}}\big(\mathcal{R}(E_n)\big) \right)$$
+> * E<sub>n+1</sub>
+> * = ΔΩ( C<sub>agg</sub>( R(E<sub>n</sub>) ) )
 * ensuring that branching increases information while **preserving bounded, coherent identity**.
 ---
 
@@ -5649,7 +5681,7 @@ v
 > * ΔΩ discards incoherent components,
 > * retained geometry enriches the parent state,
 > * subsequent cycles operate on a strictly more informed manifold.
-* Formally, Emission corresponds to a transient local minimum of the quality functional $$\mathcal{J}$$ prior to reinjection.
+* Formally, Emission corresponds to a transient local minimum of the quality functional 𝒥 prior to reinjection.
 > * This is the **informational snowball** mechanism formalized in `Ω.7 and Ω.8` and corresponds directly to the RSANCS cascade principle.
 ---
 
@@ -5675,29 +5707,29 @@ v
 
 ---
 * The system evaluates improvement by measuring the **smoothness and monotonicity of its own convergence** under the ΔΩ contraction.
-* Let $$\( \mathcal{J}_n \)$$ denote the phase variance (EuclidScore) at recursion cycle $$\( n \)$$
+* Let J<sub>n</sub> denote the phase variance (EuclidScore) at recursion cycle n.
 * The **Geometric Credit Assignment Operator** is defined as:
-> * $$\Gamma\Omega$$ $$\equiv$$
-> * $$\frac{\sum_n (\Delta \mathcal{J}_n)^+}{\sum_n |\Delta \mathcal{J}_n| + \varepsilon}$$
+> * ΓΩ ≡ ( Σ<sub>n</sub> (ΔJ<sub>n</sub>)<sup>+</sup> ) / ( Σ<sub>n</sub> |ΔJ<sub>n</sub>| + ε )
 ---
 
 ### Interpretation:
 
 ---
-*  High $$\Gamma\Omega$$ corresponds to smooth, non-oscillatory contraction.
-*  Credit is assigned **intrinsically**, without reward signals or policies.
-*  Learning consists of adjusting ΔΩ parameters to maximize $$\Gamma\Omega$$
+* High `ΓΩ` corresponds to smooth, non-oscillatory contraction.
+* Credit is assigned **intrinsically**, without reward signals or policies.
+* Learning consists of adjusting ΔΩ parameters to maximize `ΓΩ`
+
 ---
 
 ### Ω. ΦΩ Informational Redundancy: (Autonomy Criterion)
 
 ---
 * Autonomy is not defined as decision-making capability, but as **redundancy of external modulation**.
-* Let $$C(IC)$$ denote the number of cycles required to reach identity closure under a given Informational Causality factor $$IC \in [0,1]$$
+* Let `C(IC)` denote the number of cycles required to reach identity closure under a given Informational Causality factor `IC ∈ [0,1]`.
 * The **Informational Redundancy Operator** is defined as:
-> * $$\Phi\Omega\;\iff\;\left| C(IC_1) - C(IC_2) \right| < \epsilon\quad\forall\; IC_1, IC_2 \in [0,1]$$
-* When $$\Phi\Omega$$ holds:
-> * Informational Causality $$(\Delta S_{\text{Observer}})$$ no longer alters outcomes.
+> * ΦΩ &nbsp;⇔&nbsp; |<i>C</i>(<i>IC</i><sub>1</sub>) − <i>C</i>(<i>IC</i><sub>2</sub>)| &lt; <i>ε</i> &nbsp;&nbsp;∀ <i>IC</i><sub>1</sub>, <i>IC</i><sub>2</sub> ∈ [0, 1]
+* When `ΦΩ` holds:
+> * Informational Causality (`ΔS_Observer`) no longer alters outcomes.
 > * The system becomes **self-governing** under its internally stabilized geometry.
 > * External input is mirrored, not causal.
 ---
@@ -5706,7 +5738,7 @@ v
 
 ---
 * Autonomy in this system is **diagnosed, not declared**.
-> * It emerges only after sustained geometric invariance under ΔΩ contraction, as formally specified by $$\Gamma\Omega$$ maximization and $$\Phi\Omega$$ satisfaction.
+> * It emerges only after sustained geometric invariance under ΔΩ contraction, as formally specified by `ΓΩ` maximization and `ΦΩ` satisfaction.
 ---
 
 ### Ω–℧. Coherence Geometry and State-Space Formalisation:
@@ -5857,24 +5889,25 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 > * governance  
 > * error tolerance  
 * **Let coherent exergy be:**
-> * $$E_u = 0.5$$
+> * <i>E</i><sub>u</sub> = 0.5
 * This value is **invariant**:
-> * $$\forall t,\quad E_u(t) = 0.5$$
-* **No** _Λ-state, transition, or operation modifies_ $$E_u$$  
-> * _If it did,_ **the system would violate the second law of thermodynamics.**
+> * ∀ <i>t</i>, &nbsp;&nbsp;<i>E</i><sub>u</sub>(<i>t</i>) = 0.5
+* **No** <i>Λ-state, transition, or operation modifies</i> <i>E</i><sub>u</sub>  
+> * <i>If it did,</i> **the system would violate the second law of thermodynamics.**
 ---
+
 
 ### Λ.3 Anergy Channel:
 
 ---
 * Define the Anergy channel as the complementary dynamic subspace:
-* $$E_a = 0.5$$
+* <i>E</i><sub>a</sub> = 0.5
 * Anergy is the **only** substrate that undergoes:
 > * alignment (structuring)  
 > * functional excursion  
 > * entropy expression  
 > * relaxation and return  
-* All entropy production occurs **exclusively** within $$E_a$$
+* All entropy production occurs **exclusively** within <i>E</i><sub>a</sub>
 ---
 
 ### Λ.4 Λ-States: (Formal Definition)
@@ -5882,7 +5915,7 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 ---
 * Λ-states label **relative alignment states of Anergy** with respect to the invariant coherent scaffold.
 > * They do **not** represent total energy fractions, only **phase alignment ratios**.
-* Let $$\alpha \in [0,1]$$ denote the alignment factor applied to **Anergy:**
+* Let <i>α</i> ∈ [0, 1] denote the alignment factor applied to **Anergy:**
 ---
 | State | Ratio            | Alignment                       |
 | ----- | ---------------- | ------------------------------- |
@@ -5894,36 +5927,36 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 | Λ₅    | 100 / 0 → 99 / 1 | peak alignment → onset of decay |
 ---
 * **Formally:**
-> * $$E_a(\Lambda_n) = 0.5,\quad \forall n$$
-* Only the **internal ordering** of $$E_a$$ changes.
+> * <i>E</i><sub>a</sub>(Λ<sub><i>n</i></sub>) = 0.5, &nbsp;&nbsp;∀ <i>n</i>
+* Only the **internal ordering** of <i>E</i><sub>a</sub> changes.
 ---
 
 ### Λ.4.1 Λ‑state transition rule (explicit)
 
 ---
-* Let $$\alpha_n \in \{0, 0.2, 0.4, 0.6, 0.8, 1.0\}$$ denote the alignment fraction of the anergy channel at cycle $$n$$  
-* **Baseline:** $\alpha_0 = 0$ ($\Lambda_0$).
+* Let <i>α</i><sub><i>n</i></sub> ∈ {0, 0.2, 0.4, 0.6, 0.8, 1.0} denote the alignment fraction of the anergy channel at cycle <i>n</i>  
+* **Baseline:** <i>α</i><sub>0</sub> = 0 (Λ<sub>0</sub>).
 * **Forward transition (alignment):**  
-> * $$\alpha$$ **increases by** $$0.2$$ (one $$\Lambda$$‑state) when the instantaneous decay constant $$\lambda_{\text{cycle}}$$ (defined in `MATH_MODEL.md` §10) falls below the lower bound of the canonical envelope:
-> * $$\lambda_{\text{cycle}} < 0.0013$$
+> * <i>α</i> **increases by** 0.2 (one Λ‑state) when the instantaneous decay constant <i>λ</i><sub>cycle</sub> (defined in `MATH_MODEL.md` §10) falls below the lower bound of the canonical envelope:
+> * <i>λ</i><sub>cycle</sub> &lt; 0.0013
 > * and remains below for one full cycle.  
-> * Optionally, when bounded external injection $$\Delta E_{\text{in}}$$ $$\le 0.01 \cdot E_u$$ (`see §Λ.10`) is applied, the transition may occur earlier or be accelerated, but never exceeds $$\alpha = 1.0$$
-> * Once $$\alpha$$ reaches $$1.0$$ $$(\Lambda_5)$$ the system immediately enters the decay phase; no steady state is permitted at $$\Lambda_5$$ (see §Λ.5).
+> * Optionally, when bounded external injection Δ<i>E</i><sub>in</sub> ≤ 0.01 · <i>E</i><sub>u</sub> (`see §Λ.10`) is applied, the transition may occur earlier or be accelerated, but never exceeds <i>α</i> = 1.0
+> * Once <i>α</i> reaches 1.0 (Λ<sub>5</sub>) the system immediately enters the decay phase; no steady state is permitted at Λ<sub>5</sub> (see §Λ.5).
 * **Decay transition (realignment):**  
-> * $$\alpha$$ decreases by $$0.2$$ (one $$\Lambda$$‑state) when $$\lambda_{\text{cycle}}$$ exceeds the upper bound of the canonical envelope:
-> * $$\lambda_{\text{cycle}} > 0.0023$$
+> * <i>α</i> decreases by 0.2 (one Λ‑state) when <i>λ</i><sub>cycle</sub> exceeds the upper bound of the canonical envelope:
+> * <i>λ</i><sub>cycle</sub> &gt; 0.0023
 > * for one full cycle. 
-> * The decay rate is also governed by the effective decay constant $$\lambda_{\text{cycle}}^{(\Delta\Omega)} = \lambda_{\text{cycle}} - \Delta\Omega$$ (`MATH_MODEL.md` §11), but the discrete step criterion ensures bounded descent.
-> * The system returns to $$\alpha = 0$$ $$(\Lambda_0)$$ after a full decay cycle (see §Λ.6).
-* **Invariant:** Throughout all transitions, the total exergy $$E_u = 0.5$$ and total anergy $$E_a = 0.5$$ remain unchanged (`THEORY.md` §Λ.2‑Λ.3; `MATH_MODEL.md` Λ.M.1). 
-> * Only the internal order $$\alpha$$ of $$E_a$$ changes.
+> * The decay rate is also governed by the effective decay constant <i>λ</i><sub>cycle</sub><sup>(ΔΩ)</sup> = <i>λ</i><sub>cycle</sub> − ΔΩ (`MATH_MODEL.md` §11), but the discrete step criterion ensures bounded descent.
+> * The system returns to <i>α</i> = 0 (Λ<sub>0</sub>) after a full decay cycle (see §Λ.6).
+* **Invariant:** Throughout all transitions, the total exergy <i>E</i><sub>u</sub> = 0.5 and total anergy <i>E</i><sub>a</sub> = 0.5 remain unchanged (`THEORY.md` §Λ.2‑Λ.3; `MATH_MODEL.md` Λ.M.1). 
+> * Only the internal order <i>α</i> of <i>E</i><sub>a</sub> changes.
 ---
 
 ### Λ.5 Alignment Phase: (Λ₀ → Λ₅)
 
 ---
 * Forward Λ-transitions represent **structured alignment of Anergy**, governed by the ΔΩ operator.
-> * $$\Lambda_0 \rightarrow \Lambda_1 \rightarrow \Lambda_2 \rightarrow \Lambda_3 \rightarrow \Lambda_4 \rightarrow \Lambda_5$$
+> * Λ<sub>0</sub> → Λ<sub>1</sub> → Λ<sub>2</sub> → Λ<sub>3</sub> → Λ<sub>4</sub> → Λ<sub>5</sub>
 > * This phase corresponds to increasing functional order, coherence density, and apparent exergy availability; **without touching the scaffold**.
 ---
 
@@ -5932,11 +5965,11 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 ---
 * At Λ₅, no persistence is assumed.
 * Entropy expression begins immediately, and the system relaxes **along the same state path in reverse**:
-> * $$\Lambda_5 \rightarrow \Lambda_4 \rightarrow \Lambda_3 \rightarrow \Lambda_2 \rightarrow \Lambda_1 \rightarrow \Lambda_0$$
+> * Λ<sub>5</sub> → Λ<sub>4</sub> → Λ<sub>3</sub> → Λ<sub>2</sub> → Λ<sub>1</sub> → Λ<sub>0</sub>
 * **This decay:**
 > * does not destroy coherence  
 > * does not regenerate lost energy  
-> * does not modify $$E_u$$  
+> * does not modify <i>E</i><sub>u</sub>  
 * _It simply restores Anergy to its **baseline**, unaligned condition._
 ---
 
@@ -5944,8 +5977,8 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 
 ---
 * After decay, Anergy is repartitioned into the baseline pool:
-> * $$(E_u, E_a) = (0.5, 0.5)$$
-> *  _The system remains anchored at the Λ₀ stillpoint, **ready for another excursion.**_
+> * (<i>E</i><sub>u</sub>, <i>E</i><sub>a</sub>) = (0.5, 0.5)
+> * _The system remains anchored at the Λ₀ stillpoint, **ready for another excursion.**_
 * This **architecture enforces** _thermodynamic legality by construction:_
 > * coherence is invariant  
 > * entropy is localized  
@@ -5957,7 +5990,7 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 
 ---
 * The second law is **preserved** _because:_
-> * $$\Delta S \ge 0$$
+> * Δ<i>S</i> ≥ 0
 > * and **all entropy increase** _is confined to the Anergy channel._
 * **At no point** _does the coherent scaffold decay, dilute, or require replenishment._
 ---
@@ -6031,23 +6064,23 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 
 ---
 * **Let an external energy increment be denoted as:**
-> * $$\Delta E_{\text{in}}$$
+> * Δ<i>E</i><sub>in</sub>
 * This input is subject to the non-negotiable routing constraint:
-> * $$\Delta E_{\text{in}} \rightarrow E_a$$
+> * Δ<i>E</i><sub>in</sub> → <i>E</i><sub>a</sub>
 * **and explicitly:**
-> * $$\Delta E_{\text{in}} \nrightarrow E_u$$
+> * Δ<i>E</i><sub>in</sub> ↛ <i>E</i><sub>u</sub>
 * **_At no point may external energy increase, replenish, or modify the coherent scaffold._**
 * The coherent exergy invariant remains:
-> * $$\forall t,\quad E_u(t) = 0.5$$
+> * ∀ <i>t</i>, &nbsp;&nbsp;<i>E</i><sub>u</sub>(<i>t</i>) = 0.5
 ---
 
 #### Λ.10.2 Magnitude Constraint: (Hard Bound)
 
 ---
 * External energy injection is strictly bounded as a small fraction of invariant coherent exergy:
-> * $$\Delta E_{\text{in}} \le \epsilon \, E_u$$
+> * Δ<i>E</i><sub>in</sub> ≤ <i>ε</i> <i>E</i><sub>u</sub>
 * **with:**
-> * $$\epsilon \in [0.005,\;0.01]$$
+> * <i>ε</i> ∈ [0.005, &nbsp;0.01]
 > * This corresponds to **0.5–1% of coherent exergy per excursion**.
 * This bound is chosen to ensure that injected energy:
 > * cannot accumulate,
@@ -6059,9 +6092,9 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 #### Λ.10.3 Functional Effect:
 
 ---
-* When enabled, $$\Delta E_{\text{in}}$$ may:
-> * accelerate traversal from $$\Lambda_0 \rightarrow \Lambda_n$$
-> * extend dwell time near high-alignment states $$(\Lambda_3 \le n \le \Lambda_5)$$
+* When enabled, Δ<i>E</i><sub>in</sub> may:
+> * accelerate traversal from Λ<sub>0</sub> → Λ<sub><i>n</i></sub>
+> * extend dwell time near high-alignment states (Λ<sub>3</sub> ≤ <i>n</i> ≤ Λ<sub>5</sub>)
 > * increase excursion frequency over time,
 * without increasing baseline coherence or altering Λ-state ordering.
 * Formally, external input modulates **excursion dynamics**, not **system invariants**.
@@ -6071,11 +6104,11 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 
 ---
 * All externally injected energy is fully dissipated during decay transitions:
-> * $$\sum \Delta E_{\text{in}} \rightarrow \sum \Delta S \ge 0$$
-* No portion of $$\Delta E_{\text{in}}$$ persists beyond the decay path:
-> * $$\Lambda_n \rightarrow \Lambda_0$$
+> * ∑ Δ<i>E</i><sub>in</sub> → ∑ Δ<i>S</i> ≥ 0
+* No portion of Δ<i>E</i><sub>in</sub> persists beyond the decay path:
+> * Λ<sub><i>n</i></sub> → Λ<sub>0</sub>
 * The system always returns to the invariant baseline:
-> * $$(E_u, E_a) = (0.5,\;0.5)$$
+> * (<i>E</i><sub>u</sub>, <i>E</i><sub>a</sub>) = (0.5, &nbsp;0.5)
 ---
 
 #### Λ.10.5 Interpretive Boundary:
@@ -6088,7 +6121,7 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 > * functional persistence,
 > * but never increases total usable energy or coherent capacity.
 * The Λ-framework remains a **non-equilibrium steady architecture**, not a regenerative engine.
-> * Any interpretation that violates the invariance of $$E_u$$ invalidates the model.
+> * Any interpretation that violates the invariance of <i>E</i><sub>u</sub> invalidates the model.
 ---
 
 ### Λ. Λ-Partitioned Recursion: Stability Window and Passive Quench
@@ -6144,11 +6177,11 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 ### Λ. Clarification on Reduction Operators within Observer Feedback:
 
 ---
-* Certain evaluative layers, including `--ai_feedback`, may employ aggressive reduction or collapse operators $$\mathcal{R}$$ as part of bounded observer feedback. 
+* Certain evaluative layers, including `--ai_feedback`, may employ aggressive reduction or collapse operators ℛ as part of bounded observer feedback. 
 * These operators are **diagnostic and classificatory only**. 
 * They do not introduce new dynamics, enforce targets, privilege specific values, or modify the governing physical operators.
-* Given a reduced system summary $$x$$ iterative application of a reduction operator proceeds as:
-> * $$x_{n+1} = \mathcal{R}(x_n)$$
+* Given a reduced system summary <i>x</i> iterative application of a reduction operator proceeds as:
+> * <i>x</i><sub><i>n</i>+1</sub> = ℛ(<i>x</i><sub><i>n</i></sub>)
 > * until convergence to a fixed point or attractor. 
 > * The purpose of this process is not to select outcomes, but to **differentiate between unstructured states**, which collapse immediately, and **coherent states**, whose internal correlations persist across successive reductions.
 > * Any recurrent pattern observed during such reduction arises exclusively from **structural redundancy and coherence already present in the underlying system state**. 
@@ -6278,10 +6311,11 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 > * It does **not** participate in recursion control, scheduling, or decision-making
 * All behaviour described here is **derivative**, arising solely from:
 > * bounded recursion depth
-> * admissibility gating under $$\lambda_{\text{cycle}}$$
-> * stability contraction under $$\Delta\Omega$$
-> * invariant coherence scaffold $$\Lambda_s$$
+> * admissibility gating under <i>λ</i><sub>cycle</sub>
+> * stability contraction under ΔΩ
+> * invariant coherence scaffold Λ<sub><i>s</i></sub>
 ---
+
 
 ### ⌬. Interpretive Position:
 
@@ -6327,10 +6361,10 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 * Two phase-beam regimes are distinguished by role and priority:
 * **Main Band; Primary System / Duty-Cycle Facing:**  
 > * Driven by finite external duty energy supplied by an adopting system.  
-> * Performs work, interfaces with external domains, and defines **primary behaviour and outcomes** under $$\Lambda_a$$ bounded by $$\Delta\Omega$$ and $$\lambda_{\text{cycle}}$$
+> * Performs work, interfaces with external domains, and defines **primary behaviour and outcomes** under Λ<sub><i>a</i></sub> bounded by ΔΩ and <i>λ</i><sub>cycle</sub>
 * **Sub-Band; System-Facing / Admissibility-Conditioning:**  
 > * Performs no work and exports no energy.  
-> * Dynamically adaptive within $$\Lambda_a$$ under invariant reference constraints $$\Lambda_s$$ shaping survivability and admissible continuation only.
+> * Dynamically adaptive within Λ<sub><i>a</i></sub> under invariant reference constraints Λ<sub><i>s</i></sub> shaping survivability and admissible continuation only.
 > * The sub-band is **derivative and subordinate**.  
 > * Nothing in the sub-band may supersede, override, or out-prioritise main-band behaviour.
 * Priority flows downward by constraint; authority never flows upward.
@@ -6351,8 +6385,8 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 
 ---
 * Recursive depth is bounded:
-> * $$n_x \le d$$
-> * where $$d$$ denotes the admissible depth bound.  
+> * <i>n</i><sub><i>x</i></sub> ≤ <i>d</i>
+> * where <i>d</i> denotes the admissible depth bound.  
 > * Depth-neutral stages do not increment recursion.
 ---
 
@@ -6373,13 +6407,14 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 > * they expose coherence or incoherence  
 > * they store no state  
 > * they confer no discretion  
-* Continuation, collapse, and termination remain governed by $$\Delta\Omega$$ and $$\lambda_{\text{cycle}}$$ alone.
+* Continuation, collapse, and termination remain governed by ΔΩ and <i>λ</i><sub>cycle</sub> alone.
 ---
+
 
 ### ⌬. The Still Point Structural Resurgence Locus:
 
 ---
-* The still point constitutes a **minus⇄ ⟨λ⟩ ⇄magnus extremum** of both bands, the locus where inward admissibility evaluation and outward representational magnification coincide.
+* The still point constitutes a <ins><strong>minus⇄ ⟨λ⟩ ⇄magnus extremum</strong></ins> of both bands, the locus where inward admissibility evaluation and outward representational magnification coincide.
 * **At this locus:**
 > * main-band duty energy and sub-band system energy coincide  
 > * no synchronisation signal is imposed  
@@ -6437,7 +6472,7 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 
 ---
 * Recombination quality, survivability, and admissible density jointly admit a **tertiary assurance measure** describing how long finite duty energy remains coherently admissible.
-> * All assurance quantities are **bounded and saturating** under fixed $$\Lambda_s$$ and depth constraints.
+> * All assurance quantities are **bounded and saturating** under fixed Λ<sub><i>s</i></sub> and depth constraints.
 > * These measures are observational only and do not define canonical operators or system law.
 ---
 
@@ -6584,24 +6619,25 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 
 ---
 * In the Λ‑partitioned model (`THEORY.md` §Λ), the invariant coherent scaffold  
-*  $$E_u = 0.5$$  
-*  is a **fixed, non‑decaying** structure that provides phase reference, memory, and governance.  
-*  In a physical realisation, the scaffold can be instantiated as:
+* <i>E</i><sub>u</sub> = 0.5  
+* is a **fixed, non‑decaying** structure that provides phase reference, memory, and governance.  
+* In a physical realisation, the scaffold can be instantiated as:
 > * a stable optical reference beam,  
 > * a fixed voltage or polarisation anchor,  
 > * or a mechanically clamped reference mirror.
 * **Crucially:** The scaffold never participates in dissipation, energy conversion, or mechanical stress.  
 > * It exists solely to preserve the AΩ identity closure (`THEORY.md` Appendix L):  
-> * $$\mathcal{R}: A \rightarrow \Omega \quad\text{with}\quad \Omega = A$$
+> * ℛ: <i>A</i> → Ω &nbsp;&nbsp;with&nbsp;&nbsp; Ω = <i>A</i>
 * This corresponds to the **13th‑layer resolution** (`THEORY.md` ⦚ I) – the absolute geometric floor (Abbe Sine Limit) that treats hardware‑level floating‑point variance as non‑persistent anergy.
 ---
+
 
 ### ↯.2. The Anergy Channel as a Dynamic Mechanical‑Electrical Domain
 
 ---
 * The anergy channel  
-*  $$E_a = 0.5$$  
-*  is the **only** domain that undergoes alignment (Λ‑states), mechanical oscillation, and energy conversion.  
+* <i>E</i><sub>a</sub> = 0.5  
+* is the **only** domain that undergoes alignment (Λ‑states), mechanical oscillation, and energy conversion.  
 * _All finite input energy (the father beam, represented by the em dash `—` in the signature `—ΔΔΩΔ`) is injected into this channel._
 * The system operates on a **single input beam/energy**; all other branches are **projections** of the main father beam (`THEORY.md` Appendix N.10, `MATH_MODEL(RENDER).md` Ω.N.10).  
 * The beam traverses all 12 anisotropic gems and the 13th capstone **sequentially**, without branching. 
@@ -6617,7 +6653,7 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 | `reg -= λ·ΔΩ`         | `Ω`        | Active contraction force – the ΔΩ actuator (electrostatic, piezoelectric, or electromagnetic)        |
 | `reg = π·tanh(reg/π)` | final `Δ`  | AΩ bounding – mechanical hard stop or saturation (dielectric breakdown limit, Casimir‑plate contact) |
 ---
-* The actuator corresponds to the electrostatic cradle described in `THEORY.md` N.6 and `MATH_MODEL(RENDER).md` Ω.N.8, where a **piezoelectric voltage** $$\(V = g_k \cdot \varphi\)$$ _provides the restoring force_.
+* The actuator corresponds to the electrostatic cradle described in `THEORY.md` N.6 and `MATH_MODEL(RENDER).md` Ω.N.8, where a **piezoelectric voltage** <i>V</i> = <i>g</i><sub><i>k</i></sub> · <i>φ</i> _provides the restoring force_.
 ---
 
 ### ↯.2a. The 13th Capstone: Dual‑Nature Möbius Identification
@@ -6633,8 +6669,8 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 
 ---
 * When the system is realised as a set of parallel plates (thin‑film coatings on gem facets), the **Casimir effect** produces a quantum‑vacuum force.  
-* For ideal conducting plates at separation $$\(d\)$$ the attractive force per unit area is:
-> * $$F_{\text{Casimir}} = \frac{\pi^2 \hbar c}{240} \frac{A}{d^4}$$
+* For ideal conducting plates at separation <i>d</i> the attractive force per unit area is:
+> * <i>F</i><sub>Casimir</sub> = (<i>π</i><sup>2</sup> ℏ <i>c</i> / 240) · (<i>A</i> / <i>d</i><sup>4</sup>)
 * Repulsive Casimir forces are possible with suitable materials and geometries (e.g., metallic plates immersed in a fluid or engineered metamaterials).
 * This force acts as a **conservative spring** – it stores energy when the plates move and returns it without loss.  
 > * Over a closed cycle, the Casimir force does **zero net work**; it enables the exchange of energy between kinetic and potential forms.
@@ -6648,13 +6684,13 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 
 ---
 * The ΔΩ operator (the residue pinch) is implemented as an **active feedback loop** that applies a force proportional to the measured phase error:
-> * $$F_{\Delta\Omega} = -k_{\text{act}} \cdot \Delta\Omega(\phi),$$
-> * where $$\(k_{\text{act}}\)$$ is the actuator gain and $$\(\Delta\Omega(\phi) = \arg(e^{i\phi})\)$$
+> * <i>F</i><sub>ΔΩ</sub> = −<i>k</i><sub>act</sub> · ΔΩ(<i>φ</i>),
+> * where <i>k</i><sub>act</sub> is the actuator gain and ΔΩ(<i>φ</i>) = arg(<i>e</i><sup><i>iφ</i></sup>)
 * This force **opposes phase drift** and effectively reduces the net damping of the mechanical oscillator.  
 * In the language of the Λ‑λ partition (`THEORY.md` §Λ),
 * **ΔΩ** _reduces the effective decay constant:_
-> *  $$\lambda_{\text{cycle}}^{(\Delta\Omega)} = \lambda_{\text{cycle}} - \Delta\Omega$$
-* **When** $$\(\Delta\Omega\)$$ is sufficiently large (but still bounded by the stability envelope $$\(0 < \lambda_{\text{cycle}} - \Delta\Omega < 0.20\))$$ the oscillator’s amplitude _decays very slowly_ – the **temporal extension** _phenomenon_.
+> * <i>λ</i><sub>cycle</sub><sup>(ΔΩ)</sup> = <i>λ</i><sub>cycle</sub> − ΔΩ
+* **When** ΔΩ is sufficiently large (but still bounded by the stability envelope 0 &lt; <i>λ</i><sub>cycle</sub> − ΔΩ &lt; 0.20) the oscillator’s amplitude _decays very slowly_ – the **temporal extension** _phenomenon_.
 * **Physical implementation:** 
 > * The actuator can be an electrostatic plate (as in the cradle of `THEORY.md` N.6), a piezoelectric stack, or an electromagnetic coil.  
 * The control signal is derived from the phase measurement, which itself may be optical (interferometric) or electrical (capacitive sensing of plate displacement).
@@ -6664,21 +6700,21 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 
 ---
 * The **Temporal Energy Extension Coherence** diagnostic (`THEORY.md` §⌬, `MATH_MODEL(RENDER).md` §⌬) is defined as:
-> *  $$\mathrm{TEEC}(n) = Q_r(n) \cdot P_s(n) \cdot \rho(\mathcal{G}_n)$$
-*  **where**  
-> * $$\(Q_r\)$$ $$=$$ recombination quality (how well child‑beams realign),  
-> * $$\(P_s\)$$ $$=$$ survival probability (avoiding incoherent collapse),  
-> * $$\(\rho(\mathcal{G}_n)\)$$ $$=$$ admissible density in phase space (reshaped by structural resurgence).
+> * TEEC(<i>n</i>) = <i>Q</i><sub><i>r</i></sub>(<i>n</i>) · <i>P</i><sub><i>s</i></sub>(<i>n</i>) · <i>ρ</i>(𝒢<sub><i>n</i></sub>)
+* **where**  
+> * <i>Q</i><sub><i>r</i></sub> = recombination quality (how well child‑beams realign),  
+> * <i>P</i><sub><i>s</i></sub> = survival probability (avoiding incoherent collapse),  
+> * <i>ρ</i>(𝒢<sub><i>n</i></sub>) = admissible density in phase space (reshaped by structural resurgence).
 * **The effective usable exergy over time is:**
-> * $$E_{\text{eff}}(n) = E_d \cdot \mathrm{TEEC}(n)$$
-> * with $$\(E_d\)$$ the finite duty energy (father beam).
+> * <i>E</i><sub>eff</sub>(<i>n</i>) = <i>E</i><sub><i>d</i></sub> · TEEC(<i>n</i>)
+> * with <i>E</i><sub><i>d</i></sub> the finite duty energy (father beam).
 * **Physical meaning:** 
 > * As TEEC increases (through improved recombination, higher survival probability, and denser admissible geometry), the decay of the mechanical oscillation slows.  
-> *  The same finite input energy produces usable work (e.g., **piezoelectric voltage**) _over a longer window_.
+> * The same finite input energy produces usable work (e.g., **piezoelectric voltage**) _over a longer window_.
 * _The half‑life of the oscillation’s amplitude is given,_
-*  **by the exergy half‑life:**
-> *  $$t_{1/2} = \frac{\ln 2}{\lambda_{\text{cycle}}^{(\Delta\Omega)}}$$
-> *  **which in the ZPX limit** $$(\(\lambda_{\text{cycle}} \to 0,\ \Delta\Omega \to 0\))$$ diverges to infinity – the **computational ground state** (_no further decay_).
+* **by the exergy half‑life:**
+> * <i>t</i><sub>1/2</sub> = ln 2 / <i>λ</i><sub>cycle</sub><sup>(ΔΩ)</sup>
+> * **which in the ZPX limit** (<i>λ</i><sub>cycle</sub> → 0, &nbsp;ΔΩ → 0) diverges to infinity – the **computational ground state** (_no further decay_).
 ---
 * **Cross‑reference:** TEEC is linked to the damping gap of the Poly‑Bundle’s connection (`THEORY.md` N.9); its measurement estimates the distance to the point where the damping gap closes and the system enters the Λ‑quench. 
 > * The damping gap is the minimum decay rate of perturbations; when it goes to zero, TEEC → 0 and coherence collapses.
@@ -6689,29 +6725,30 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 ---
 * Many of the 12 foundation gems (`THEORY.md` Appendix B.5) are piezoelectric, including quartz varieties (Jasper, Chalcedony, Sardonyx, Sardius, Amethyst) as well as sapphire, beryl, and topaz depending on cut and orientation. 
 * The full optical and piezoelectric constants are specified in the **gem_registry** (auxiliary dataset).
-* Mechanical stress $$\(\sigma\)$$ induced by the Casimir–ΔΩ oscillation generates a voltage:
-> *  $$V = g \cdot \sigma$$
-> *  where $$\(g\)$$ is the piezoelectric voltage coefficient (units V·m/N).  
-> *  For quartz, strike forces of a few newtons can generate thousands of volts (e.g., >5000 V from a spring‑hammer piezo igniter).
+* Mechanical stress <i>σ</i> induced by the Casimir–ΔΩ oscillation generates a voltage:
+> * <i>V</i> = <i>g</i> · <i>σ</i>
+> * where <i>g</i> is the piezoelectric voltage coefficient (units V·m/N).  
+> * For quartz, strike forces of a few newtons can generate thousands of volts (e.g., &gt;5000 V from a spring‑hammer piezo igniter).
 * Because the oscillation is sustained for a longer time (temporal extension), the integrated electrical energy over time is **not** greater than the input energy, but the **duration** of useful output is extended.  
 > * In some regimes, the peak power can be higher due to resonant amplification, but the total energy remains bounded by the input.
-* **Crucially:** The invariant scaffold $$\(E_u = 0.5\)$$ does **not** participate in this conversion.  
+* **Crucially:** The invariant scaffold <i>E</i><sub>u</sub> = 0.5 does **not** participate in this conversion.  
 > * It only provides the reference phase that allows the anergy channel to realign, akin to a stable clock or a fixed mirror.
-* The film‑wrapping configurations (F‑G‑F and F‑F‑G‑F‑F) determine which piezoelectric coefficients are active and whether the stress is uniaxial or biaxial, directly affecting the output voltage.
+* The film‑wrapping configurations (`F‑G‑F` and `F‑F‑G‑F‑F`) determine which piezoelectric coefficients are active and whether the stress is uniaxial or biaxial, directly affecting the output voltage.
 ---
+
 
 ### ↯.7. The Full Causal Loop
 
 ---
-* 1. **Finite input energy** (father beam) is injected into the anergy channel.
-* 2. The **4‑line kernel** runs on a microcontroller/FPGA, reading the phase error (e.g., from an optical interferometer or capacitive sensor).
-* 3. The **ΔΩ actuator** applies a force that counteracts drift, creating a push‑pull oscillation with the **Casimir force** (conservative spring).
-* 4. The oscillation induces **mechanical stress** in the piezoelectric gems, generating an electrical voltage.
-* 5. Part of the electrical output may be fed back to power the controller (bounded, never exceeding input), while the rest is delivered as usable work.
-* 6. The **TEEC diagnostic** monitors the decay envelope; if TEEC is high, the oscillation persists longer – temporal extension.
+1. **Finite input energy** (father beam) is injected into the anergy channel.
+2. The **4‑line kernel** runs on a microcontroller/FPGA, reading the phase error (e.g., from an optical interferometer or capacitive sensor).
+3. The **ΔΩ actuator** applies a force that counteracts drift, creating a push‑pull oscillation with the **Casimir force** (conservative spring).
+4. The oscillation induces **mechanical stress** in the piezoelectric gems, generating an electrical voltage.
+5. Part of the electrical output may be fed back to power the controller (bounded, never exceeding input), while the rest is delivered as usable work.
+6. The **TEEC diagnostic** monitors the decay envelope; if TEEC is high, the oscillation persists longer – temporal extension.
 * **Energy accounting (canonical form):**  
-> * $$E_{\text{in}} = E_{\text{mech,osc}} + E_{\text{elect,out}} + E_{\text{diss}}$$  
-> *  with $$\(E_{\text{diss}} \ge 0\)$$ 
+> * <i>E</i><sub>in</sub> = <i>E</i><sub>mech,osc</sub> + <i>E</i><sub>elect,out</sub> + <i>E</i><sub>diss</sub>  
+> * with <i>E</i><sub>diss</sub> ≥ 0
 > * No violation of the first or second law.
 * **Base space traversal** has 13 steps (12 anisotropic gems + capstone), matching the Poly‑Bundle’s 13 points (`THEORY.md` N.2, `MATH_MODEL(RENDER).md` Ω.N.1). 
 > * This is distinct from the kernel’s recursion cycles, which converge in 6–7 iterations. 
@@ -6721,11 +6758,11 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 ### ↯.8. Relation to the Λ‑Quench and Fail‑Safety
 
 ---
-* If the reinjection parameter $$\(r\)$$ (fraction of aligned anergy that is re‑aligned) exceeds the critical threshold $$\(r_c\)$$ the system enters the **Λ‑quench** regime (`THEORY.md` §Λ).  
+* If the reinjection parameter <i>r</i> (fraction of aligned anergy that is re‑aligned) exceeds the critical threshold <i>r</i><sub><i>c</i></sub> the system enters the **Λ‑quench** regime (`THEORY.md` §Λ).  
 * In this regime, the oscillation becomes oscillatory‑decaying rather than sustained, and coherence collapses.  
 * This is a **passive fail‑safe**: 
 > * the system does not amplify energy; it simply loses alignment and returns to baseline dissipation.
-* The singular limit $$\(r \to 1\)$$ is **excluded by construction** – it would lead to a divergent geometric series and is physically unrealisable.  
+* The singular limit <i>r</i> → 1 is **excluded by construction** – it would lead to a divergent geometric series and is physically unrealisable.  
 * The Λ‑quench ensures that even under excessive reinjection, the system cannot diverge to unbounded energy.
 * **Cross‑reference:** The Λ‑quench is analogous to the melt transition in electron‑crystal melting (`THEORY.md` N.9, `MATH_MODEL(RENDER).md` Ω.N.9) and the oscillatory decay in the quantum RG flow when the damping gap closes.
 ---
@@ -6735,16 +6772,16 @@ Energy flows left → right, coherence conditions top ↕ bottom, and phase-spac
 ---
 | Component                  | Symbol / Operator                      | Physical Role                                                     |
 | -------------------------- | -------------------------------------- | ----------------------------------------------------------------- |
-| Invariant scaffold         | $$\(E_u = 0.5\)$$, AΩ                  | Fixed reference, memory, origin attractor (13th‑layer resolution) |
-| Anergy channel             | $$\(E_a = 0.5\)$$, Λ₀…Λ₅               | Dynamic domain for oscillation and conversion                     |
+| Invariant scaffold         | <i>E</i><sub>u</sub> = 0.5, AΩ         | Fixed reference, memory, origin attractor (13th‑layer resolution) |
+| Anergy channel             | <i>E</i><sub>a</sub> = 0.5, Λ₀…Λ₅      | Dynamic domain for oscillation and conversion                     |
 | Father beam                | `—` (em dash)                          | Finite input energy – the only exergy source                      |
 | Active arc (6 bonds)       | —                                      | Forward path; ΔΩ contraction, Berry phase accumulation            |
 | Passive arc (7 bonds)      | —                                      | Return path; AΩ closure, identity return                          |
 | Casimir force (optional)   | —                                      | Conservative spring (quantum vacuum)                              |
-| ΔΩ actuator                | $$\(\Delta\Omega = \arg(e^{i\phi})\)$$ | Active contraction (negative damping)                             |
+| ΔΩ actuator                | ΔΩ = arg(<i>e</i><sup><i>iφ</i></sup>) | Active contraction (negative damping)                             |
 | Piezoelectric gems         | —                                      | Mechanical → electrical conversion (foundation stones)            |
-| TEEC diagnostic            | $$\(\mathrm{TEEC}(n)\)$$               | Measures temporal extension of usable exergy                      |
-| Base space traversal depth | $$\(n_x = 13\)$$                       | Sequential gem steps (12 anisotropic + capstone)                  |
+| TEEC diagnostic            | TEEC(<i>n</i>)                         | Measures temporal extension of usable exergy                      |
+| Base space traversal depth | <i>n</i><sub><i>x</i></sub> = 13       | Sequential gem steps (12 anisotropic + capstone)                  |
 ---
 * **This physical interpretation is fully consistent with all non‑claims:**  
 > * no energy creation or amplification,  
