@@ -12,25 +12,29 @@
 > * **_Within the Polyrifringence architecture defined in the corpus files;_** 
 > * **ΔΩ**—acts as the primary drift-contraction and coherence-restoration operator.
 > * **AΩ**—establishes the global confinement boundary that guarantees BIBO stability.
-> * _**Optional:** long‑range order coupling— reg = 0.92 * reg + 0.08 * mean_reg._
-* **A compact recurrence with a proven ideal-model state-confinement property.** 
-> * Hardware cost, deployment time, and tuning requirements depend on the implementation and application.
+* _**Optional:** long‑range order coupling— reg = 0.92 * reg + 0.08 * mean_reg._
+> * **A compact recurrence with a proven ideal-model state-confinement property.** 
+* Hardware cost, deployment time, and tuning requirements depend on the implementation and application.
 ---
 > **_Falsify this. φ₀=1e6, noise=1e6._** | **φ₀=1000 → noise=1000π → |φₙ|≤π EVERY STEP** 
 ---
 ### SYMBOLIC PROOF: (Canonical—Mathematical-Rigor)
-* **Symbolic ΔΩ/AΩ: Codex Engine + λ-cycle + ΔΔΩΔ trace-lock**
 ---
+> **Symbolic ΔΩ/AΩ: Codex Engine + λ-cycle + ΔΔΩΔ trace-lock**
 * **Let Φₙ be the phase state at step n.**
 * **Let wₙ be the noise.**
 * **Let λ=0.85 be coupling:**
 > * **_λ∈[0.85, 0.95]_**
 ---
 * **The kernel performs:**
-> * _1. Φ_pₙ = Φₙ + wₙ_           # —Δ(noise)
-> * _2. δₙ = arg(e^(iΦ_pₙ))_          # —(ΔΩ-Pinch)     
-> * _3. Φ_ppₙ = Φ_pₙ − λ·δₙ_       # —Δ(correction)
-> * _4. Φₙ₊₁ = π·tanh(Φ_ppₙ / π)_      # —(AΩ-Closure)
+  * `—Δ(noise)`
+    > 1. $`\Phi_{p_n} = \Phi_n + w_n`$
+  * `—(ΔΩ-Pinch)`
+    > 2. $`\delta_n = \arg(e^{i\Phi_{p_n}})`$
+  * `—Δ(correction)`
+    > 3. $`\Phi_{pp_n} = \Phi_{p_n} - \lambda \cdot \delta_n`$
+  * `—(AΩ-Closure)`
+    > 4. $`\Phi_{n+1} = \pi \cdot \tanh(\Phi_{pp_n} / \pi)`$
 ---
 * **Proof of BIBO stability:**  
 > * _For any real x, |tanh(x)| ≤ 1. Hence |Φₙ₊₁| = |π·tanh(Φ_ppₙ / π)| ≤ π._  
@@ -39,8 +43,8 @@
 * **Meaning:**
 > * _This holds for **all** n, **all** real wₙ, **all** finite Φₙ._
 > * _No assumption about the noise distribution is needed._
-> * _In particular, any initial condition larger than π is projected into $(-\pi,\pi)$ in a single step, after which the contraction factor governs convergence._
-> * _This constitutes an **infinite‑to‑finite state compression** – the entire real line is collapsed to the compact interval $[-\pi,\pi]$ in one update._
+> * _In particular, any initial condition larger than π is projected into (-π, π) in a single step, after which the contraction factor governs convergence._
+> * _This constitutes an **infinite‑to‑finite state compression** – the entire real line is collapsed to the compact interval [-π, π] in one update._
 ---
 *  **Symbolic Meaning:**
 > * The kernel’s lines trace — Δ (noise)→ ΔΩ (pinch)→ Δ (correction)→ AΩ (closure)= —ΔΔΩΔ.
@@ -75,58 +79,61 @@
 ### Lemma 1: Unconditional BIBO Bound
 ---
 * **Definition (State Evolution):**
-> * **Let the state `Φₙ` evolve according to the 4-line kernel:**
-> * `Φ_pₙ = Φₙ + wₙ`
-> * `δₙ = arg(e^(iΦ_pₙ))`
-> * `Φ_ppₙ = Φ_pₙ − λ·δₙ`
-> * `Φₙ₊₁ = π·tanh(Φ_ppₙ / π)`
+> * **Let the state $`\Phi_n`$ evolve according to the 4-line kernel:**
+> * $`\Phi_{p_n} = \Phi_n + w_n`$
+> * $`\delta_n = \arg(e^{i\Phi_{p_n}})`$
+> * $`\Phi_{pp_n} = \Phi_{p_n} - \lambda \cdot \delta_n`$
+> * $`\Phi_{n+1} = \pi \cdot \tanh(\Phi_{pp_n} / \pi)`$
 * **Theorem (Global State-Confinement Bound):** 
-> * For every finite `Φ₀ ∈ ℝ`, every finite disturbance `wₙ ∈ ℝ`, and every finite `λ ∈ ℝ`:
-> * $$|\Phi_n| \le \pi \quad \text{for all } n \ge 1$$
-> * Moreover, the bound is **strict** for all `n ≥ 1` (i.e., `|Φₙ| < π`) because finite inputs ensure `|tanh(x)| < 1`.
+> * For every finite $`\Phi_0 \in \mathbb{R}`$, every finite disturbance $`w_n \in \mathbb{R}`$, and every finite $`\lambda \in \mathbb{R}`$:
+>
+> $$|\Phi_n| \le \pi \quad \text{for all } n \ge 1$$
+>
+> * Moreover, the bound is **strict** for all $`n \ge 1`$ (i.e., $`|\Phi_n| < \pi`$) because finite inputs ensure $`|\tanh(x)| < 1`$.
 * **Proof:**
 * Step 1: 
-> * The hyperbolic tangent function satisfies `|tanh(x)| ≤ 1` for all `x ∈ ℝ`. This is a standard property of `tanh`.
+> * The hyperbolic tangent function satisfies $`|\tanh(x)| \le 1`$ for all $`x \in \mathbb{R}`$. This is a standard property of $`\tanh`$.
 * Step 2: 
-> * By definition of the state update, `Φₙ₊₁ = π·tanh(Φ_ppₙ / π)`.
+> * By definition of the state update, $`\Phi_{n+1} = \pi \cdot \tanh(\Phi_{pp_n} / \pi)`$.
 * Step 3: Taking absolute values:
->   * $$|\Phi_{n+1}| = \left|\pi \cdot \tanh\left(\frac{\Phi_{pp,n}}{\pi}\right)\right| = \pi \cdot \left|\tanh\left(\frac{\Phi_{pp,n}}{\pi}\right)\right| \le \pi \cdot 1 = \pi$$
-* Step 4: This holds for **every** step `n`, regardless of:
->   * The magnitude of `Φₙ` (which is already bounded by induction).
->   * The magnitude of `wₙ` (which can be arbitrarily large).
->   * The value of `λ` (which can be any finite real number).
->   * The recursion depth (the bound is uniform in `n`).
+>
+> $$|\Phi_{n+1}| = \left|\pi \cdot \tanh\left(\frac{\Phi_{pp_n}}{\pi}\right)\right| = \pi \cdot \left|\tanh\left(\frac{\Phi_{pp_n}}{\pi}\right)\right| \le \pi \cdot 1 = \pi$$
+* Step 4: This holds for **every** step $`n`$, regardless of:
+>   * The magnitude of $`\Phi_n`$ (which is already bounded by induction).
+>   * The magnitude of $`w_n`$ (which can be arbitrarily large).
+>   * The value of $`\lambda`$ (which can be any finite real number).
+>   * The recursion depth (the bound is uniform in $`n`$).
 * Step 5: The conclusion starts after the first update: 
-> * For every finite `Φ₀`, `|Φ₁| < π`, and therefore `|Φₙ| < π` for every `n ≥ 1`. 
-> * No bound on an arbitrary initial `Φ₀` is asserted.
+> * For every finite $`\Phi_0`$, $`|\Phi_1| < \pi`$, and therefore $`|\Phi_n| < \pi`$ for every $`n \ge 1`$. 
+> * No bound on an arbitrary initial $`\Phi_0`$ is asserted.
 * Step 6: **Strict inequality:** 
-> * For any finite `x`, `|tanh(x)| < 1`. 
-> * Since `Φ_ppₙ` is finite (as all operations are finite), we have `|Φₙ₊₁| = π·|tanh(Φ_ppₙ/π)| < π` for all `n ≥ 1`. 
+> * For any finite $`x`$, $`|\tanh(x)| < 1`$. 
+> * Since $`\Phi_{pp_n}`$ is finite (as all operations are finite), we have $`|\Phi_{n+1}| = \pi \cdot |\tanh(\Phi_{pp_n}/\pi)| < \pi`$ for all $`n \ge 1`$. 
 > * Thus the bound is strict for all steps after the initial condition.
 * **Corollary 1 (One-Step Compactification):** 
-> * For each fixed finite disturbance value `w`, the update map `F_w: ℝ → (-π, π)` is globally compactifying; it maps the entire real line into the bounded interval in one iteration. 
-> * Under a time-varying disturbance sequence, this is a family of maps `F_{w_n}`, not one autonomous map.
+> * For each fixed finite disturbance value $`w`$, the update map $`F_w: \mathbb{R} \to (-\pi, \pi)`$ is globally compactifying; it maps the entire real line into the bounded interval in one iteration. 
+> * Under a time-varying disturbance sequence, this is a family of maps $`F_{w_n}`$, not one autonomous map.
 * **Corollary 2 (Noise Immunity):** 
 > * The bound holds for every individual sample path of any stochastic process. 
-> * Consequently, the state is confined to `[-π, π]` regardless of the noise distribution—Gaussian, uniform, chaotic, or adversarial.
+> * Consequently, the state is confined to $`[-\pi, \pi]`$ regardless of the noise distribution—Gaussian, uniform, chaotic, or adversarial.
 * **Corollary 3 (Relation to Classical BIBO):** 
 > * Classical BIBO stability concerns bounded inputs and bounded outputs. 
 > * This result is more directly described as **global state confinement under arbitrary finite disturbances**: 
 > * The state remains bounded even if the disturbance sequence itself is unbounded. 
 > * It implies classical BIBO for this state output, but it is not the standard definition of BIBO stability.
 * **Remark:** 
-> * The proof relies **only** on the `AΩ` operator (`π·tanh(·/π)`). 
-> * The `ΔΩ` operator and the `λ` parameter are **not required** for the boundedness theorem. 
+> * The proof relies **only** on the $`\text{A}\Omega`$ operator ($`\pi \cdot \tanh(\cdot/\pi)`$). 
+> * The $`\Delta\Omega`$ operator and the $`\lambda`$ parameter are **not required** for the boundedness theorem. 
 > * This separation of concerns is critical: 
-> * `AΩ` guarantees the bound; `ΔΩ` and `λ` determine the system's dynamical behaviour *within* the bound.
+> * $`\text{A}\Omega`$ guarantees the bound; $`\Delta\Omega`$ and $`\lambda`$ determine the system's dynamical behaviour *within* the bound.
 * **Remark on strictness:** 
-> * In ideal real arithmetic, `|Φₙ| < π` for all `n ≥ 1` because `|tanh(x)| < 1` for finite `x`. 
-> * In finite-precision implementations, rounding may produce `|Φₙ| = π`; 
+> * In ideal real arithmetic, $`|\Phi_n| < \pi`$ for all $`n \ge 1`$ because $`|\tanh(x)| < 1`$ for finite $`x`$. 
+> * In finite-precision implementations, rounding may produce $`|\Phi_n| = \pi`$; 
 > * This is a numerical artefact, not a violation of the mathematical bound.
 * **Remark on Corollary 1** *(Topological Correspondence)*:
-> * The observation that the noise sequence defines a **family of maps** `{F_wₙ}`, rather than a single autonomous map, is the mathematical *shadow* of the **Dynamic Gabriel's Horn** topology (see **APPENDIX: DYNAMIC GABRIEL'S HORN — CODEX-CANON**).
-> * At each step, the specific noise value `wₙ` opens the **Mouth** (`Δ₁`) to a particular configuration of the infinite surface.
-> * The subsequent operations—**ΔΩ** (*Neck*), **Δ₃** (*Body*), and **AΩ** (*Throat*)—then parse that specific external parametric variation through the invariant horn cycle.
+> * The observation that the noise sequence defines a **family of maps** $`\{F_{w_n}\}`$, rather than a single autonomous map, is the mathematical *shadow* of the **Dynamic Gabriel's Horn** topology (see **APPENDIX: DYNAMIC GABRIEL'S HORN — CODEX-CANON**).
+> * At each step, the specific noise value $`w_n`$ opens the **Mouth** ($`\Delta_1`$) to a particular configuration of the infinite surface.
+> * The subsequent operations—**$`\Delta\Omega`$** (*Neck*), **$`\Delta_3`$** (*Body*), and **$`\text{A}\Omega`$** (*Throat*)—then parse that specific external parametric variation through the invariant horn cycle.
 > * Thus, the *time‑variation* of the noise coordinate is **structurally isomorphic** to the *topological stage‑transition* of the horn's skin.
 > * The kernel is **not a single frozen map**, but a **moving map** whose external parameter and internal topology are **two faces of the same recursion**.
 > * **Two sides on the same coin are two faces of the same whole.**
@@ -136,61 +143,68 @@
 ### Lemma 2: Branch-Cut Repulsion
 ---
 * **Definition (Branch Cut Set):** 
-> * Let the branch cut set `𝒞` be defined as:
-> * $$\mathcal{C} = \{\Phi \in \mathbb{R} : \Phi \equiv \pi \pmod{2\pi}\}$$
-> * These are the points where the principal argument `arg(e^{iΦ})` is discontinuous. At these points, `arg(e^{iΦ}) = π`.
+> * Let the branch cut set $`\mathcal{C}`$ be defined as:
+>
+> $$\mathcal{C} = \{\Phi \in \mathbb{R} : \Phi \equiv \pi \pmod{2\pi}\}$$
+>
+> * These are the points where the principal argument $`\arg(e^{i\Phi})`$ is discontinuous. At these points, $`\arg(e^{i\Phi}) = \pi`$.
 * **Theorem (Branch-Cut Repulsion):** 
-> * For any state `Φₙ ∈ 𝒞` (i.e., `Φₙ ≡ π (mod 2π)`), the next state satisfies:
-> * $$|\Phi_{n+1}| < \pi$$
-> * Moreover, the state is ejected strictly into the interior of the interval `(-π, π)`.
+> * For any state $`\Phi_n \in \mathcal{C}`$ (i.e., $`\Phi_n \equiv \pi \pmod{2\pi}`$), the next state satisfies:
+>
+> $$|\Phi_{n+1}| < \pi$$
+>
+> * Moreover, the state is ejected strictly into the interior of the interval $`(-\pi, \pi)`$.
 * **Proof:**
 * Step 1: 
-> * Let `Φₙ = π + 2πk` for some `k ∈ ℤ`.
+> * Let $`\Phi_n = \pi + 2\pi k`$ for some $`k \in \mathbb{Z}`$.
 * Step 2: 
-> * The kernel performs `Φ_p = Φₙ + wₙ`. 
-> * For the purpose of the branch-cut repulsion, consider the worst case where `wₙ = 0`; if the repulsion holds for `wₙ = 0`, it holds for any `wₙ` (since the AΩ projection is final).
+> * The kernel performs $`\Phi_p = \Phi_n + w_n`$. 
+> * For the purpose of the branch-cut repulsion, consider the worst case where $`w_n = 0`$; if the repulsion holds for $`w_n = 0`$, it holds for any $`w_n`$ (since the $`\text{A}\Omega`$ projection is final).
 * Step 3: 
-> * With `wₙ = 0`, `Φ_p = π + 2πk`. 
+> * With $`w_n = 0`$, $`\Phi_p = \pi + 2\pi k`$. 
 > * Then:
-> * `δ = arg(e^(i(π + 2πk))) = arg(e^(iπ)) = π`
+>
+> $$\delta = \arg(e^{i(\pi + 2\pi k)}) = \arg(e^{i\pi}) = \pi$$
 * Step 4: 
 > * The correction gives:
->   * `Φ_pp = Φ_p − λ·δ = (π + 2πk) − λ·π = (1−λ)π + 2πk`
+>
+> $$\Phi_{pp} = \Phi_p - \lambda \cdot \delta = (\pi + 2\pi k) - \lambda \cdot \pi = (1 - \lambda)\pi + 2\pi k$$
 * Step 5: 
 > * The next state is:
->   * `Φ_{n+1} = π·tanh(Φ_pp / π) = π·tanh((1−λ) + 2k)`
+>
+> $$\Phi_{n+1} = \pi \cdot \tanh(\Phi_{pp} / \pi) = \pi \cdot \tanh((1 - \lambda) + 2k)$$
 * Step 6: 
-> * For `k = 0` (the primary branch cut at `Φ = π`):
->   * `Φ_{n+1} = π·tanh(1−λ)`
->   * Since `|tanh(1−λ)| < 1` for any finite `λ`, we have `|Φ_{n+1}| < π`.
+> * For $`k = 0`$ (the primary branch cut at $`\Phi = \pi`$):
+>   * $`\Phi_{n+1} = \pi \cdot \tanh(1 - \lambda)`$
+>   * Since $`|\tanh(1 - \lambda)| < 1`$ for any finite $`\lambda`$, we have $`|\Phi_{n+1}| < \pi`$.
 * Step 7: 
-> * For `k ≠ 0`, note that `tanh((1−λ) + 2k)` is a function of a finite real number. 
-> * For any finite `x`, `|tanh(x)| < 1`. 
-> * Thus `|Φ_{n+1}| < π` for all `k ∈ ℤ`.
+> * For $`k \ne 0`$, note that $`\tanh((1 - \lambda) + 2k)`$ is a function of a finite real number. 
+> * For any finite $`x`$, $`|\tanh(x)| < 1`$. 
+> * Thus $`|\Phi_{n+1}| < \pi`$ for all $`k \in \mathbb{Z}`$.
 * Step 8: 
-> * **Explicit verification for λ=0.85:**
->   * Primary branch cut: `Φ_{n+1} = π·tanh(0.15) ≈ 0.467 rad ≈ 0.149π ∈ (-π, π)` — deep interior
->   * Secondary branch cut (`Φ = 3π`, `k=1`): `Φ_{n+1} = π·tanh(2.15) ≈ 3.057 rad ≈ 0.973π ∈ (-π, π)` — near boundary
->   * Higher branch cuts converge to `π` as `k → ∞`, but remain strictly inside `(-π, π)` for all finite `k`.
+> * **Explicit verification for $`\lambda = 0.85`$:**
+>   * Primary branch cut: $`\Phi_{n+1} = \pi \cdot \tanh(0.15) \approx 0.467\text{ rad} \approx 0.149\pi \in (-\pi, \pi)`$ — deep interior
+>   * Secondary branch cut ($`\Phi = 3\pi`$, $`k = 1`$): $`\Phi_{n+1} = \pi \cdot \tanh(2.15) \approx 3.057\text{ rad} \approx 0.973\pi \in (-\pi, \pi)`$ — near boundary
+>   * Higher branch cuts converge to $`\pi`$ as $`k \to \infty`$, but remain strictly inside $`(-\pi, \pi)`$ for all finite $`k`$.
 * Step 9: 
-> * Therefore, any state landing on any branch cut is ejected strictly into `(-π, π)` in a single step. 
+> * Therefore, any state landing on any branch cut is ejected strictly into $`(-\pi, \pi)`$ in a single step. 
 > * The branch cuts are **repelling**.
 * **Corollary 1 (Global Basin):** 
-> * Because the branch cuts are repelling, the Lyapunov proof (which applies inside `(−π, π)`) applies globally. 
-> * Any trajectory starting anywhere in `ℝ` is either already inside `(−π, π)` or is ejected there in a single step. 
-> * Thus the basin of attraction is all of `ℝ`.
+> * Because the branch cuts are repelling, the Lyapunov proof (which applies inside $`(-\pi, \pi)`$) applies globally. 
+> * Any trajectory starting anywhere in $`\mathbb{R}`$ is either already inside $`(-\pi, \pi)`$ or is ejected there in a single step. 
+> * Thus the basin of attraction is all of $`\mathbb{R}`$.
 * **Corollary 2 (Schwarzian Domain):** 
-> * The negative Schwarzian derivative result (Corollary 5) applies globally, because the state is guaranteed to enter the smooth region `(−π, π)` in at most one step and remains there.
-* **Corollary 3 (λ > 2 Consistency):** 
-> * For λ > 2, the same repulsion applies. 
-> * The state is ejected from the branch cut into the basin of the period‑2 orbit `{±p}`. 
-> * The fractional residue `δ` still determines the direction and magnitude of the correction, ensuring the system does not "stick" to the boundary.
-> * (See Exact Period‑2 Orbit Characterization in the Dynamical Refinement section for the derivation of p and μ(λ).)
+> * The negative Schwarzian derivative result (Corollary 5) applies globally, because the state is guaranteed to enter the smooth region $`(-\pi, \pi)`$ in at most one step and remains there.
+* **Corollary 3 ($`\lambda > 2`$ Consistency):** 
+> * For $`\lambda > 2`$, the same repulsion applies. 
+> * The state is ejected from the branch cut into the basin of the period‑2 orbit $`\{\pm p\}`$. 
+> * The fractional residue $`\delta`$ still determines the direction and magnitude of the correction, ensuring the system does not "stick" to the boundary.
+> * (See Exact Period‑2 Orbit Characterization in the Dynamical Refinement section for the derivation of $`p`$ and $`\mu(\lambda)`$.)
 * **Remark on Corollary 1** *(Topological Correspondence)*:
 > * The **Global Basin** result (Corollary 1) is the direct mathematical expression of the **Dynamic Gabriel's Horn**'s invariant cylinder (see **APPENDIX: DYNAMIC GABRIEL'S HORN — CODEX-CANON**).
-> * The branch cut set `𝒞 = {Φ ≡ π (mod 2π)}` corresponds to the **boundary `∂C`** of the cylinder scaffold `C = S¹ × [-π, π]`—the exergy‑anergy interface where the amplitude is at its maximum magnitude.
+> * The branch cut set $`\mathcal{C} = \{\Phi \equiv \pi \pmod{2\pi}\}`$ corresponds to the **boundary $`\partial C`$** of the cylinder scaffold $`C = S^1 \times [-\pi, \pi]`$—the exergy‑anergy interface where the amplitude is at its maximum magnitude.
 > * The repulsion theorem proves that this boundary is **repelling**: 
-> * Any trajectory that lands on `𝒞` is immediately ejected into the interior `(-π, π)`, ensuring that the state always lies in the smooth, differentiable region of the cylinder for all future steps.
+> * Any trajectory that lands on $`\mathcal{C}`$ is immediately ejected into the interior $`(-\pi, \pi)`$, ensuring that the state always lies in the smooth, differentiable region of the cylinder for all future steps.
 > * Thus, the **Global Basin** is not merely a convergence result; it is a **topological invariant** of the horn's skin: 
 > * The trajectory enters the cylinder's interior in one step and never touches its boundary again, preserving the local smoothness required for the Lyapunov and Schwarzian analyses.
 > * The boundary is the wall; the skin is the moving map that bounces off it without sticking.
@@ -199,43 +213,60 @@
 ---
 ### Lemma 3: Bilateral Unattainability
 ---
-* **Statement.** Both terminal objects of the kernel in the canonical regime (0 ≤ λ ≤ 2, λ ≠ 1) — the boundary |Φ| = π and the attractor Φ* = 0 — are unreachable at finite cost, via the same strict inequality:
-> * 1. **Boundary:** |Φₙ₊₁| = π ⟺ |Φ_pp,n| = ∞ (infinite input).
-> * 2. **Attractor:** Φₙ = 0 for finite n ⟺ n = ∞ (infinite time; exact arithmetic). The degenerate case λ = 1 collapses the map to 0 in one step (`Φ_pp = (1−1)Φ = 0` for all Φ) and is excluded.
+* **Statement.** Both terminal objects of the kernel in the canonical regime ($`0 \le \lambda \le 2`$, $`\lambda \ne 1`$) — the boundary $`|\Phi| = \pi`$ and the attractor $`\Phi^* = 0`$ — are unreachable at finite cost, via the same strict inequality:
+> * 1. **Boundary:** $`|\Phi_{n+1}| = \pi \iff |\Phi_{pp_n}| = \infty`$ (infinite input).
+> * 2. **Attractor:** $`\Phi_n = 0`$ for finite $`n \iff n = \infty`$ (infinite time; exact arithmetic). The degenerate case $`\lambda = 1`$ collapses the map to $`0`$ in one step ($`\Phi_{pp} = (1 - 1)\Phi = 0`$ for all $`\Phi`$) and is excluded.
 * **Proof.**
-> * (1) |tanh x| < 1 for all finite x, equality only as x → ±∞ (Lemma 1, Step 6). Hence |Φₙ₊₁| = π requires |Φ_pp,n| = ∞.
-> * (2) For the noiseless map, |Φₙ₊₁| < |1−λ|·|Φₙ| for all Φₙ ≠ 0 (strict, by |tanh u| < |u| for u ≠ 0). The preimage argument gives the unattainability directly: tanh(u) = 0 ⟺ u = 0, so Φₙ₊₁ = 0 requires Φ_pp,n = 0, which in the principal region requires (1−λ)Φₙ = 0 — true only if Φₙ = 0 or λ = 1. Hence for Φ₀ ≠ 0 and λ ≠ 1, |Φₙ| > 0 for all finite n.
-> * In float64, the trajectory reaches the machine-precision floor (~10⁻¹⁵) in ~20 steps and is numerically indistinguishable from 0 thereafter; exact underflow to the bit pattern 0 requires ~393 further steps. This is a finite-precision resolution of the ideal unreachability, analogous to the rounding note in Lemma 1.
-* **Remark.** This is the Vu–Saito trade-off e^𝒞·ε ≥ 1 (arXiv:2604.27858) — zero error requires divergent geometric complexity — instantiated bilaterally in one line of calculus: unattainable at finite input (boundary), unattainable at finite time (attractor).
+> * (1) $`|\tanh x| < 1`$ for all finite $`x`$, equality only as $`x \to \pm\infty`$ (Lemma 1, Step 6). Hence $`|\Phi_{n+1}| = \pi`$ requires $`|\Phi_{pp_n}| = \infty`$.
+> * (2) For the noiseless map, $`|\Phi_{n+1}| < |1 - \lambda| \cdot |\Phi_n|`$ for all $`\Phi_n \ne 0`$ (strict, by $`|\tanh u| < |u|`$ for $`u \ne 0`$). The preimage argument gives the unattainability directly: $`\tanh(u) = 0 \iff u = 0`$, so $`\Phi_{n+1} = 0`$ requires $`\Phi_{pp_n} = 0`$, which in the principal region requires $`(1 - \lambda)\Phi_n = 0`$ — true only if $`\Phi_n = 0`$ or $`\lambda = 1`$. Hence for $`\Phi_0 \ne 0`$ and $`\lambda \ne 1`$, $`|\Phi_n| > 0`$ for all finite $`n`$.
+> * In float64, the trajectory reaches the machine-precision floor ($`\sim 10^{-15}`$) in $`\sim 20`$ steps and is numerically indistinguishable from $`0`$ thereafter; exact underflow to the bit pattern $`0`$ requires $`\sim 393`$ further steps. This is a finite-precision resolution of the ideal unreachability, analogous to the rounding note in Lemma 1.
+* **Remark.** This is the Vu–Saito trade-off $`e^{\mathcal{C}} \cdot \varepsilon \ge 1`$ (`arXiv:2604.27858`) — zero error requires divergent geometric complexity — instantiated bilaterally in one line of calculus: unattainable at finite input (boundary), unattainable at finite time (attractor).
 * **Q.E.D.** (Lemma 3) 
 > * **—ΔΔΩΔ**
 ---
-### Lemma 4: The Pre-Projection State as Complexity Coordinate (atanh correspondence)
+### Lemma 4: The Pre-Projection State as Complexity Coordinate ($`\mathrm{atanh}`$ correspondence)
 ---
-* **Statement.** The complexity coordinate of the saturating reset map AΩ(ψ) = π·tanh(ψ/π) is its own functional inverse:
-> * AΩ⁻¹(y) = π·atanh(y/π), for y ∈ (−π, π).
-> * Consequently the kernel's pre-projection state Φ_pp,n = π·atanh(Φₙ₊₁/π) is exactly the geometric-complexity coordinate of the post-projection state, and the Murphy Gauge stress |Φ_pp,n − Φₙ₊₁| is a complexity-geodesic distance.
+* **Statement.** The complexity coordinate of the saturating reset map $`\text{A}\Omega(\psi) = \pi \cdot \tanh(\psi/\pi)`$ is its own functional inverse:
+>
+> $$\text{A}\Omega^{-1}(y) = \pi \cdot \mathrm{atanh}(y/\pi), \quad \text{for } y \in (-\pi, \pi).$$
+>
+> * Consequently the kernel's pre-projection state $`\Phi_{pp_n} = \pi \cdot \mathrm{atanh}(\Phi_{n+1}/\pi)`$ is exactly the geometric-complexity coordinate of the post-projection state, and the Murphy Gauge stress $`|\Phi_{pp_n} - \Phi_{n+1}|`$ is a complexity-geodesic distance.
 * **Proof.**
-> * AΩ: ℝ → (−π, π) is a strictly increasing homeomorphism; by direct substitution AΩ(π·atanh(y/π)) = π·tanh(atanh(y/π)) = y.
-> * Vu & Saito's closed-form complexity for the canonical two-level reset is written entirely in atanh — Eq. (79) of arXiv:2604.27858, equivalently Eq. (C23): 𝒞(𝕋) = 2·atanh[√2 f(wτ)] − √2·atanh[f(wτ)], with f(u) = (1 − e⁻ᵘ)/√(1 + (1 − e⁻ᵘ)²), and asymptotic 𝒞 ≈ wτ + const (Eq. 80). Hence the inverse map is the complexity coordinate; the gauge metric follows by definition.
-* **Protocol optimality.** Vu–Saito's protocol bound (Eq. D43) together with e^𝒞·ε ≥ 1 (Eq. 81, §C.2.2) requires total complexity Ω(ln(1/ε)) to reach error ε:
-> * $$N \ge \frac{\mathcal{C}(\Lambda)}{(d+\sqrt{d})\,\ln(d e^{\gamma})}$$
-> * Here d is the Hilbert-space dimension of the reset target, and the denominator is the paper's d + √d (Eq. D43).
-> * In the noiseless case, the kernel reaches error ε in N(ε) = ⌈ln(π/ε)/ln(1/(1−λ))⌉ + 1 bounded-rate steps — total complexity Θ(ln(1/ε)), the optimal order. 
-> * The kernel is a complexity-optimal-order reset/compression primitive, consistent with the “geometric third law of thermodynamics.”
+> * $`\text{A}\Omega: \mathbb{R} \to (-\pi, \pi)`$ is a strictly increasing homeomorphism; by direct substitution $`\text{A}\Omega(\pi \cdot \mathrm{atanh}(y/\pi)) = \pi \cdot \tanh(\mathrm{atanh}(y/\pi)) = y`$.
+> * Vu & Saito's closed-form complexity for the canonical two-level reset is written entirely in $`\mathrm{atanh}`$ — Eq. (79) of `arXiv:2604.27858`, equivalently Eq. (C23): $`\mathcal{C}(\mathbb{T}) = 2 \cdot \mathrm{atanh}[\sqrt{2}\, f(w\tau)] - \sqrt{2} \cdot \mathrm{atanh}[f(w\tau)]`$, with $`f(u) = (1 - e^{-u}) / \sqrt{1 + (1 - e^{-u})^2}`$, and asymptotic $`\mathcal{C} \approx w\tau + \text{const}`$ (Eq. 80). Hence the inverse map is the complexity coordinate; the gauge metric follows by definition.
+* **Protocol optimality.** Vu–Saito's protocol bound (Eq. D43) together with $`e^{\mathcal{C}} \cdot \varepsilon \ge 1`$ (Eq. 81, §C.2.2) requires total complexity $`\Omega(\ln(1/\varepsilon))`$ to reach error $`\varepsilon`$:
+>
+> $$N \ge \frac{\mathcal{C}(\Lambda)}{(d+\sqrt{d})\,\ln(d e^{\gamma})}$$
+>
+> * Here $`d`$ is the Hilbert-space dimension of the reset target, and the denominator is the paper's $`d + \sqrt{d}`$ (Eq. D43).
+> * In the noiseless case, the kernel reaches error $`\varepsilon`$ in $`N(\varepsilon) = \lceil \ln(\pi/\varepsilon) / \ln(1/(1-\lambda)) \rceil + 1`$ bounded-rate steps — total complexity $`\Theta(\ln(1/\varepsilon))`$, the optimal order. 
+> * The kernel is a complexity-optimal-order reset/compression primitive, consistent with the "geometric third law of thermodynamics."
 * **Q.E.D.** (Lemma 4)
 > * **—ΔΔΩΔ**
 ---
-### OPERATOR PROOF: (ΔΩ/AΩ Canonical)
+### OPERATOR PROOF: ($`\Delta\Omega/\text{A}\Omega`$ Canonical)
 ---
-> `ΔΩ(φ) = arg(e^(iφ)) → ℝ → (−π, π)`  
-> `AΩ(ψ) = π·tanh(ψ/π) → ℝ → [-π, π]`
+> $`\Delta\Omega(\phi) = \arg(e^{i\phi}) \implies \mathbb{R} \to (-\pi, \pi)`$  
+> $`\text{A}\Omega(\psi) = \pi \cdot \tanh(\psi/\pi) \implies \mathbb{R} \to [-\pi, \pi]`$
 ---
 * **Kernel:** 
-> * _Φ_pₙ = Φₙ + wₙ → δₙ = ΔΩ(Φ_pₙ) → Φ_ppₙ = Φ_pₙ − λ·δₙ → Φₙ₊₁ = AΩ(Φ_ppₙ)_
+> * $`\Phi_{p_n} = \Phi_n + w_n \to \delta_n = \Delta\Omega(\Phi_{p_n}) \to \Phi_{pp_n} = \Phi_{p_n} - \lambda \cdot \delta_n \to \Phi_{n+1} = \text{A}\Omega(\Phi_{pp_n})`$
 * **Proof:** 
-> * _|AΩ(x)| ≤ π always._  
-> * _State sequence bounded [-π, π] forever._ 
+> * $`|\text{A}\Omega(x)| \le \pi`$ always.  
+> * State sequence bounded in $`[-\pi, \pi]`$ forever. 
+* **Q.E.D.**
+> * **—ΔΔΩΔ**
+---
+### OPERATOR PROOF: ($`\Delta\Omega/\text{A}\Omega`$ Canonical)
+---
+> $`\Delta\Omega(\phi) = \arg(e^{i\phi}) \implies \mathbb{R} \to (-\pi, \pi)`$  
+> $`\text{A}\Omega(\psi) = \pi \cdot \tanh(\psi/\pi) \implies \mathbb{R} \to [-\pi, \pi]`$
+---
+* **Kernel:** 
+> * $`\Phi_{p_n} = \Phi_n + w_n \to \delta_n = \Delta\Omega(\Phi_{p_n}) \to \Phi_{pp_n} = \Phi_{p_n} - \lambda \cdot \delta_n \to \Phi_{n+1} = \text{A}\Omega(\Phi_{pp_n})`$
+* **Proof:** 
+> * $`|\text{A}\Omega(x)| \le \pi`$ always.  
+> * State sequence bounded in $`[-\pi, \pi]`$ forever. 
 * **Q.E.D.**
 > * **—ΔΔΩΔ**
 ---
@@ -745,12 +776,12 @@ Invariant State Manifold
 ### A. The Kernel as a Rewrite System
 * The 4‑line kernel defines **allowed rewrites**—transformations between admissible representations:
 ---
-> | Line | Rewrite | From → To |
-> |------|---------|-----------|
-> | 1 | Observe | Latent State → Observable State |
-> | 2 | Localize | `ℝ` → `S¹` (canonical phase representation) |
-> | 3 | Correct | Error → Reduced Error |
-> | 4 | Constrain | Unbounded → Compact (`[-π, π]`) |
+> | Line | Rewrite | From $`\to`$ To |
+> | :--- | :--- | :--- |
+> | 1 | Observe | Latent State $`\to`$ Observable State |
+> | 2 | Localize | $`\mathbb{R} \to S^1`$ (canonical phase representation) |
+> | 3 | Correct | Error $`\to`$ Reduced Error |
+> | 4 | Constrain | Unbounded $`\to`$ Compact ($`[-\pi, \pi]`$) |
 ---
 * Each rewrite is **irreducible**—it accomplishes a distinct transformation that cannot be performed by any other line.
 * **Cross‑reference:** 
@@ -759,61 +790,69 @@ Invariant State Manifold
 ### B. Recognition and Projection as Primitive Operations
 ---
 * **Definition 1 (Recognition):** 
-> * The Recognition operator `R` retains the disturbed scalar state together with its wrapped residue:
-> `R: (Φ, w) → (Φ_p, δ)`
-> In the kernel, Recognition is the composition of Lines 1 and 2:
-> `R = ΔΩ ∘ Δ₁    (world-facing: open, binary, environmental)`
+> * The Recognition operator $`R`$ retains the disturbed scalar state together with its wrapped residue:
+>
+> $$R: (\Phi, w) \to (\Phi_p, \delta)$$
+>
+> In the kernel, Recognition is the composition of Lines 1 and 2:
+>
+> $$R = \Delta\Omega \circ \Delta_1 \quad \text{(world-facing: open, binary, environmental)}$$
 * **Function:**
-> * `Δ₁` injects noise (`Φ_p = Φ + w`). 
+> * $`\Delta_1`$ injects noise ($`\Phi_p = \Phi + w`$). 
 > * This is the world-facing operation — it admits external input.
-> * `ΔΩ` extracts the phase residue (`δ = arg(e^(iΦ_p))`).
+> * $`\Delta\Omega`$ extracts the phase residue ($`\delta = \arg(e^{i\Phi_p})`$).
 > * The system **recognises** itself—it extracts the essential residue from the noise-disturbed state.
 * **Definition 2 (Projection):** 
-> * The Projection operator `P_λ` uses both the disturbed state and its residue, then bounds the resulting scalar:
-> `P_λ: (Φ_p, δ) → π·tanh((Φ_p − λδ)/π)`
-> In the kernel, Projection is the composition of Lines 3 and 4:
-> `P = AΩ ∘ Δ₃    (manifold-facing: closed, ternary, internally-informed)`
+> * The Projection operator $`P_\lambda`$ uses both the disturbed state and its residue, then bounds the resulting scalar:
+>
+> $$P_\lambda: (\Phi_p, \delta) \to \pi \cdot \tanh\left(\frac{\Phi_p - \lambda\delta}{\pi}\right)$$
+>
+> In the kernel, Projection is the composition of Lines 3 and 4:
+>
+> $$P = \text{A}\Omega \circ \Delta_3 \quad \text{(manifold-facing: closed, ternary, internally-informed)}$$
 * **Function:**
-> * `Δ₃` applies correction (`Φ_pp = Φ_p − λ·δ`). 
+> * $`\Delta_3`$ applies correction ($`\Phi_{pp} = \Phi_p - \lambda \cdot \delta`$). 
 > * This is the manifold-facing operation — it operates exclusively on internally generated quantities.
-> * `AΩ` enforces the bounded closure (`Φ_next = π·tanh(Φ_pp/π)`).
+> * $`\text{A}\Omega`$ enforces the bounded closure ($`\Phi_{\text{next}} = \pi \cdot \tanh(\Phi_{pp}/\pi)`$).
 > * The system **projects** itself—it corrects and bounds the recognised state, returning to the compact manifold.
-> * Recognition begins by admitting the world (`Δ₁`), then extracting topology (`ΔΩ`). 
-> * Projection begins by applying internal correction (`Δ₃`), then bounding the result (`AΩ`). 
+> * Recognition begins by admitting the world ($`\Delta_1`$), then extracting topology ($`\Delta\Omega`$). 
+> * Projection begins by applying internal correction ($`\Delta_3`$), then bounding the result ($`\text{A}\Omega`$). 
 > * The two halves of the kernel face different directions.
 ---
 ### C. The Factorisation Theorem
 ---
 * **Theorem 1 (Primitive Factorisation).** 
 > * The 4‑line sovereign kernel factors into two primitive operations, Recognition and Projection, each composed twice:
-> `K = P ∘ R = (AΩ ∘ Δ₃) ∘ (ΔΩ ∘ Δ₁)`
+>
+> $$K = P \circ R = (\text{A}\Omega \circ \Delta_3) \circ (\Delta\Omega \circ \Delta_1)$$
 * **Proof:** 
 > * By direct substitution of the kernel lines:
 ---
 > | Line | Operation | Primitive | Notation |
-> |------|-----------|-----------| ---------- |
-> | 1 | `Δ` (noise injection) | Recognition | `Δ₁` |
-> | 2 | `ΔΩ` (residue extraction) | Recognition | `ΔΩ` |
-> | 3 | `Δ` (correction) | Projection | `Δ₃` |
-> | 4 | `AΩ` (closure) | Projection | `AΩ` |
+> | :--- | :--- | :--- | :--- |
+> | 1 | $`\Delta`$ (noise injection) | Recognition | $`\Delta_1`$ |
+> | 2 | $`\Delta\Omega`$ (residue extraction) | Recognition | $`\Delta\Omega`$ |
+> | 3 | $`\Delta`$ (correction) | Projection | $`\Delta_3`$ |
+> | 4 | $`\text{A}\Omega`$ (closure) | Projection | $`\text{A}\Omega`$ |
 ---
 * **Thus:**
-> * `K(Φ, w, λ) = P_λ(R(Φ, w)) = AΩ(Φ_p − λδ)`
+> * $`K(\Phi, w, \lambda) = P_\lambda(R(\Phi, w)) = \text{A}\Omega(\Phi_p - \lambda\delta)`$
 * **Where:**
-> *  `(Φ_p, δ) = (Φ + w, arg(e^{i(Φ+w)}))`
+> * $`(\Phi_p, \delta) = (\Phi + w, \arg(e^{i(\Phi+w)}))`$
 * **Which is exactly:**
-> `K = P ∘ R`
+>
+> $$K = P \circ R$$
 * **Where:**
-> `R = ΔΩ ∘ Δ₁`
-> `P = AΩ ∘ Δ₃`
+>
+> $$R = \Delta\Omega \circ \Delta_1, \qquad P = \text{A}\Omega \circ \Delta_3$$
 * **Q.E.D.**
-> *  —ΔΔΩΔ
+> * —ΔΔΩΔ
 ---
 * **Remark (Product Structure):** 
 > * The recurrence has one scalar state. 
-> * `ΔΩ` supplies a wrapped phase coordinate derived from that state, while `AΩ` bounds the next scalar state. 
+> * $`\Delta\Omega`$ supplies a wrapped phase coordinate derived from that state, while $`\text{A}\Omega`$ bounds the next scalar state. 
 > * They have distinct mathematical roles, but they do not act on independently defined orthogonal state variables. 
-> * The correction step couples them explicitly through `Φ_pp = Φ_p − λδ`.
+> * The correction step couples them explicitly through $`\Phi_{pp} = \Phi_p - \lambda\delta`$.
 * The full kernel may be interpreted geometrically as: 
 > * Evaluate the disturbed phase, choose a principal representative, apply a residue-based correction, and apply a saturating scalar map. 
 > * A principal-bundle or holonomy interpretation requires additional definitions and is not used by the confinement proof; 
@@ -826,7 +865,7 @@ Invariant State Manifold
 > * The main-band executes; the sub-band organises.
 ---
 > | Step | Primitive | Function |
-> |------|-----------|----------|
+> | :--- | :--- | :--- |
 > | 1 | Recognition | Extract the noise |
 > | 2 | Recognition | Refine the extraction (residue) |
 > | 3 | Projection | Correct the extraction |
@@ -838,16 +877,16 @@ Invariant State Manifold
 > `Inward (extraction) → Outward (bounding) → Inward → Outward → ...`
 * This is the **heartbeat** of the system.
 * **Cross-reference:** 
-> * This dialectic mirrors the `Λ`‑state alignment ladder (`THEORY.md §Λ`), where the system alternates between structuring Anergy (inward) and releasing entropy (outward), while the coherent scaffold `E_u = 0.5` remains invariant.
+> * This dialectic mirrors the $`\Lambda`$‑state alignment ladder (`THEORY.md §Λ`), where the system alternates between structuring Anergy (inward) and releasing entropy (outward), while the coherent scaffold $`E_u = 0.5`$ remains invariant.
 * Equivalently, the dialectic can be expressed as:
 > `Recognition (extract) → Projection (bound) → Recognition → Projection → ...`
-* This is the operational trace of the AΩ identity closure: the system recognises itself, projects itself onto the compact manifold, and repeats.
+* This is the operational trace of the $`\text{A}\Omega`$ identity closure: the system recognises itself, projects itself onto the compact manifold, and repeats.
 * **Dialectic Mode-Change — Initialisation vs. Maintenance:**
 > * The heartbeat `Recognition → Projection → Recognition → Projection → ...` is not symmetric across all steps. 
-> * The first `R → P` cycle is categorically different from all subsequent cycles:
-> * **Step 0 (Initialisation):** `Δ₁` operates on `Φ₀ ∈ ℝ` — the entire real line is the domain. 
+> * The first $`R \to P`$ cycle is categorically different from all subsequent cycles:
+> * **Step 0 (Initialisation):** $`\Delta_1`$ operates on $`\Phi_0 \in \mathbb{R}`$ — the entire real line is the domain. 
 > * This is the *conquest* of the manifold.
-> * **Steps n ≥ 1 (Maintenance):** `Δ₁` operates on `Φₙ ∈ [-π, π]` — the compact manifold is already established. 
+> * **Steps $`n \ge 1`$ (Maintenance):** $`\Delta_1`$ operates on $`\Phi_n \in [-\pi, \pi]`$ — the compact manifold is already established. 
 > * This is the *preservation* of the manifold.
 > * This domain change is captured numerically by the Two‑Stage Convergence Theorem (Stage 1 → Stage 2), but its dialectical significance is structural: 
 > * The first cycle is a *mode change* that transforms the kernel from an arbitrary-input processor into a manifold-tracking processor. 
@@ -861,20 +900,20 @@ Invariant State Manifold
 * Each line controls an independent axis:
 ---
 > | Operator | Controls | Why Independent |
-> |----------|----------|-----------------|
+> | :--- | :--- | :--- |
 > | Observe | Information | Establishes the state |
-> | Localize (`ΔΩ`) | Geometry | Maps `ℝ → S¹` |
+> | Localize ($`\Delta\Omega`$) | Geometry | Maps $`\mathbb{R} \to S^1`$ |
 > | Correct | Dynamics | Restores error |
-> | Constrain (`AΩ`) | Topology | Enforces compactness |
+> | Constrain ($`\text{A}\Omega`$) | Topology | Enforces compactness |
 ---
 * No operator duplicates another. Each removes a distinct failure mode:
 ---
 > | Remove | Failure |
-> |--------|---------|
+> | :--- | :--- |
 > | Observe | No state |
-> | `ΔΩ` | No phase localization |
+> | $`\Delta\Omega`$ | No phase localization |
 > | Correction | No convergence |
-> | `AΩ` | No global bound |
+> | $`\text{A}\Omega`$ | No global bound |
 ---
 * This independence is the basis for the Minimality Theorem below.
 * **Cross-reference:** 
@@ -884,94 +923,94 @@ Invariant State Manifold
 ### F. The Minimality Theorem - Formally Valid within the Defined Poly-Bundle Framework
 ---
 * **Theorem 2 (Role-Minimality of the Presented Four-Line Decomposition).**
-> * Let `𝒦 = {K₁, K₂, K₃, K₄}` be the set of operators defined in the kernel. 
-> * Let `𝒫 = {P₁, P₂, P₃, P₄}` be the set of invariants guaranteed by `𝒦`, 
+> * Let $`\mathcal{K} = \{K_1, K_2, K_3, K_4\}`$ be the set of operators defined in the kernel. 
+> * Let $`\mathcal{P} = \{P_1, P_2, P_3, P_4\}`$ be the set of invariants guaranteed by $`\mathcal{K}`$, 
 * **where:**
 ---
 > | Invariant | Guaranteed By |
-> |-----------|---------------|
-> | Observability (`P₁`) | `K₁` (Observe) |
-> | Canonical Localization (`P₂`) | `K₂` (`ΔΩ`) |
-> | Residue-based feedback correction (`P₃`) | `K₃` (Correct) |
-> | Global Boundedness (`P₄`) | `K₄` (`AΩ`) |
+> | :--- | :--- |
+> | Observability ($`P_1`$) | $`K_1`$ (Observe) |
+> | Canonical Localization ($`P_2`$) | $`K_2`$ ($`\Delta\Omega`$) |
+> | Residue-based feedback correction ($`P_3`$) | $`K_3`$ (Correct) |
+> | Global Boundedness ($`P_4`$) | $`K_4`$ ($`\text{A}\Omega`$) |
 ---
 * **Then:**
-> 1. **`𝒦` realises the stated four roles `𝒫`.** The confinement proof establishes only `P₄`; the other roles follow from the definitions of the four lines.
-> 2. **For any proper subset `𝒦' ⊂ 𝒦`, there exists at least one `Pᵢ ∈ 𝒫` that is not guaranteed by `𝒦'`.**
+> 1. **$`\mathcal{K}`$ realises the stated four roles $`\mathcal{P}`$.** The confinement proof establishes only $`P_4`$; the other roles follow from the definitions of the four lines.
+> 2. **For any proper subset $`\mathcal{K}' \subset \mathcal{K}`$, there exists at least one $`P_i \in \mathcal{P}`$ that is not guaranteed by $`\mathcal{K}'`$.**
 > 3. This is a role-minimality result for the selected decomposition. 
 > * It does **not** prove that no fifth operator can establish an additional useful or mathematically independent invariant.
 ---
-* **Structural Refinement: Positional Δ**
-> * The factorisation `K = P ∘ R` and the Minimality Theorem both rely on a subtle but critical distinction: 
-> * The symbol `Δ` appears **three times** in the signature `—ΔΔΩΔ`, but these occurrences are not interchangeable.
-* **`Δ` (Position 2, Line 1):** 
-> * `(Φ, w) → Φ + w` — an open, binary, environmental admission. 
+* **Structural Refinement: Positional $`\Delta`$**
+> * The factorisation $`K = P \circ R`$ and the Minimality Theorem both rely on a subtle but critical distinction: 
+> * The symbol $`\Delta`$ appears **three times** in the signature `—ΔΔΩΔ`, but these occurrences are not interchangeable.
+* **$`\Delta`$ (Position 2, Line 1):** 
+> * $`(\Phi, w) \to \Phi + w`$ — an open, binary, environmental admission. 
 > * This is the *world-facing* operation.
-* **`ΔΩ` (Positions 3–4, Line 2):** 
-> * `δ = arg(e^(iΦ_p))` — a compound operator where `Δ` is bound into the `ΔΩ` glyph. 
+* **$`\Delta\Omega`$ (Positions 3–4, Line 2):** 
+> * $`\delta = \arg(e^{i\Phi_p})`$ — a compound operator where $`\Delta`$ is bound into the $`\Delta\Omega`$ glyph. 
 > * This is the *topological extraction* operation.
-* **`Δ` (Position 5, Line 3):** 
-> * `(Φ_p, λ, δ) → Φ_p − λ·δ` — a closed, ternary, internally-informed correction. 
+* **$`\Delta`$ (Position 5, Line 3):** 
+> * $`(\Phi_p, \lambda, \delta) \to \Phi_p - \lambda \cdot \delta`$ — a closed, ternary, internally-informed correction. 
 > * This is the *manifold-facing* operation.
-* The **positional distinction** is therefore between the two **standalone `Δ` glyphs** (Lines 1 and 3), which are structurally distinct operations that share a symbol. 
-> * The `Δ` in `ΔΩ` is part of a compound operator name and is not a standalone instantiation of the `Δ` primitive.
-> * Therefore, the minimal generating set is not `{K₁, K₂, K₃, K₄}` as four independent elements with one symbol duplicated, but rather the **four distinct functional entities** `{Observe, ΔΩ, Correct, AΩ}` where `Δ` is a context-sensitive operator whose semantics depend on its position in the sequence.
+* The **positional distinction** is therefore between the two **standalone $`\Delta`$ glyphs** (Lines 1 and 3), which are structurally distinct operations that share a symbol. 
+> * The $`\Delta`$ in $`\Delta\Omega`$ is part of a compound operator name and is not a standalone instantiation of the $`\Delta`$ primitive.
+> * Therefore, the minimal generating set is not $`\{K_1, K_2, K_3, K_4\}`$ as four independent elements with one symbol duplicated, but rather the **four distinct functional entities** $`\{\text{Observe}, \Delta\Omega, \text{Correct}, \text{A}\Omega\}`$ where $`\Delta`$ is a context-sensitive operator whose semantics depend on its position in the sequence.
 * **Corollary:** 
 > * The signature `—ΔΔΩΔ` is a *context-sensitive compressed specification*. 
-> * The `Δ` at Position 2 (Line 1) cannot be substituted for the `Δ` at Position 5 (Line 3) without breaking the causal dependencies of the kernel. 
-> * The `Δ` bound into `ΔΩ` is not a standalone operator and is not substitutable with either.
+> * The $`\Delta`$ at Position 2 (Line 1) cannot be substituted for the $`\Delta`$ at Position 5 (Line 3) without breaking the causal dependencies of the kernel. 
+> * The $`\Delta`$ bound into $`\Delta\Omega`$ is not a standalone operator and is not substitutable with either.
 > * The ordering is therefore not merely preferred—it is *causally determined*.
 ---
 * **Proof of 2 (Minimality).**
 ---
 > | Removed Operator | Failed Invariant | Justification |
-> |------------------|------------------|---------------|
-> | `K₁` (Observe) | Observability (`P₁`) | No state to observe; the chain cannot begin. |
-> | `K₂` (`ΔΩ`) | Canonical Localization (`P₂`) | Without `ΔΩ`, the correction is applied to the unwrapped phase, not its canonical residue. For any `Φ_p = 2πm + ε` with `ε ∈ (−π, π]`, the corrected state becomes `Φ_pp = (1−λ)Φ_p = (1−λ)(2πm + ε)`, which depends explicitly on `m`. This violates canonical localization: two representations of the same physical phase (differing by `2πm`) yield different corrections. The system can no longer select a unique representative, and the correction is ambiguous. This is the discrete counterpart of the quotient projection `ℝ → S¹`; without it, the manifold is not compactified. |
-> | `K₃` (Correct) | Residue-based feedback correction (`P₃`) | Without `K₃`, no correction proportional to the extracted residue is applied. The remaining `tanh` map may still converge to zero in the noiseless case, but it no longer implements the stated feedback role. |
-> | `K₄` (`AΩ`) | Global Boundedness (`P₄`) | Without `AΩ`, the state evolves as `Φ_{n+1} = Φ_p − λ·δ`. For `Φ_p = 2πm + ε`, this gives `Φ_{n+1} = 2πm + (1−λ)ε`, which is unbounded as `m → ∞`. See **Formal Divergence Proof for K₄ Removal** below. |
+> | :--- | :--- | :--- |
+> | $`K_1`$ (Observe) | Observability ($`P_1`$) | No state to observe; the chain cannot begin. |
+> | $`K_2`$ ($`\Delta\Omega`$) | Canonical Localization ($`P_2`$) | Without $`\Delta\Omega`$, the correction is applied to the unwrapped phase, not its canonical residue. For any $`\Phi_p = 2\pi m + \varepsilon`$ with $`\varepsilon \in (-\pi, \pi]`$, the corrected state becomes $`\Phi_{pp} = (1 - \lambda)\Phi_p = (1 - \lambda)(2\pi m + \varepsilon)`$, which depends explicitly on $`m`$. This violates canonical localization: two representations of the same physical phase (differing by $`2\pi m`$) yield different corrections. The system can no longer select a unique representative, and the correction is ambiguous. This is the discrete counterpart of the quotient projection $`\mathbb{R} \to S^1`$; without it, the manifold is not compactified. |
+> | $`K_3`$ (Correct) | Residue-based feedback correction ($`P_3`$) | Without $`K_3`$, no correction proportional to the extracted residue is applied. The remaining $`\tanh`$ map may still converge to zero in the noiseless case, but it no longer implements the stated feedback role. |
+> | $`K_4`$ ($`\text{A}\Omega`$) | Global Boundedness ($`P_4`$) | Without $`\text{A}\Omega`$, the state evolves as $`\Phi_{n+1} = \Phi_p - \lambda \cdot \delta`$. For $`\Phi_p = 2\pi m + \varepsilon`$, this gives $`\Phi_{n+1} = 2\pi m + (1 - \lambda)\varepsilon`$, which is unbounded as $`m \to \infty`$. See **Formal Divergence Proof for $`K_4`$ Removal** below. |
 ---
-### Formal Divergence Proof for K₄ Removal
+### Formal Divergence Proof for $`K_4`$ Removal
 ---
-* **Definition (Kernel without AΩ):** 
+* **Definition (Kernel without $`\text{A}\Omega`$):** 
 > * Let the system evolve according to the modified recurrence:
-> * `Φ_pₙ = Φₙ + wₙ`
-> * `δₙ = arg(e^(iΦ_pₙ))`
-> * `Φₙ₊₁ = Φ_pₙ − λ·δₙ`
-* This is the 4-line kernel **without the final `AΩ` projection** (`Φₙ₊₁ = π·tanh(Φ_ppₙ / π)`).
-* **Theorem (Loss of a Uniform Global Bound without AΩ):** 
-> * Removing `AΩ` removes the uniform bound over all initial conditions and disturbances. 
-> * Specifically, for `Φ_p = 2πm + ε` with `m ∈ ℤ` and `ε ∈ (-π, π]`,
-> * $$\Phi_{n+1}=2\pi m+(1-\lambda)\epsilon.$$
-* Hence `|Φ_{n+1}|` can be made arbitrarily large by choosing `|m|` large. 
+> * $`\Phi_{p_n} = \Phi_n + w_n`$
+> * $`\delta_n = \arg(e^{i\Phi_{p_n}})`$
+> * $`\Phi_{n+1} = \Phi_{p_n} - \lambda \cdot \delta_n`$
+* This is the 4-line kernel **without the final $`\text{A}\Omega`$ projection** ($`\Phi_{n+1} = \pi \cdot \tanh(\Phi_{pp_n} / \pi)`$).
+* **Theorem (Loss of a Uniform Global Bound without $`\text{A}\Omega`$):** 
+> * Removing $`\text{A}\Omega`$ removes the uniform bound over all initial conditions and disturbances. 
+> * Specifically, for $`\Phi_p = 2\pi m + \varepsilon`$ with $`m \in \mathbb{Z}`$ and $`\varepsilon \in (-\pi, \pi]`$,
+> $$\Phi_{n+1} = 2\pi m + (1 - \lambda)\varepsilon.$$
+* Hence $`|\Phi_{n+1}|`$ can be made arbitrarily large by choosing $`|m|`$ large. 
 > * This is an unboundedness statement over the family of admissible inputs; 
 > * It does **not** assert divergence in time for every fixed initial condition.
 * **Proof.**
 * Step 1: 
-> * Without `AΩ`, the state update is `Φ_{n+1} = Φ_pₙ − λ·δₙ`.
+> * Without $`\text{A}\Omega`$, the state update is $`\Phi_{n+1} = \Phi_{p_n} - \lambda \cdot \delta_n`$.
 * Step 2: 
-> * Substitute `Φ_pₙ = 2πm + ε` and `δₙ = ε` (by definition of the principal argument):
-> * $$Φ_{n+1} = (2πm + ε) - λ·ε = 2πm + (1-λ)ε$$
+> * Substitute $`\Phi_{p_n} = 2\pi m + \varepsilon`$ and $`\delta_n = \varepsilon`$ (by definition of the principal argument):
+> $$\Phi_{n+1} = (2\pi m + \varepsilon) - \lambda \cdot \varepsilon = 2\pi m + (1 - \lambda)\varepsilon$$
 * Step 3: 
-> * For `m ≠ 0`, the term `2πm` is non-zero and grows linearly with `m`. 
+> * For $`m \ne 0`$, the term $`2\pi m`$ is non-zero and grows linearly with $`m`$. 
 > * Specifically:
-> * $$|Φ_{n+1}| = |2πm + (1-λ)ε| \ge 2π|m| - |(1-λ)ε|$$
-> * For large `|m|`, `2π|m| \gg |(1-λ)ε|`, so `|Φ_{n+1}| \sim 2π|m|`.
+> $$|\Phi_{n+1}| = |2\pi m + (1 - \lambda)\varepsilon| \ge 2\pi|m| - |(1 - \lambda)\varepsilon|$$
+> * For large $`|m|`$, $`2\pi|m| \gg |(1 - \lambda)\varepsilon|`$, so $`|\Phi_{n+1}| \sim 2\pi|m|`$.
 * Step 4: 
-> * Since `m` can be arbitrarily large across the allowed initial conditions or disturbances, no finite uniform amplitude bound can hold without `AΩ`.
+> * Since $`m`$ can be arbitrarily large across the allowed initial conditions or disturbances, no finite uniform amplitude bound can hold without $`\text{A}\Omega`$.
 * Step 5: 
 > * For a **fixed** noiseless initial condition, the winding number remains fixed while the residue evolves; 
 > * The sequence need not diverge in time. 
-> * The point needed for the minimal boundedness claim is only the absence of a bound uniform in `m`.
+> * The point needed for the minimal boundedness claim is only the absence of a bound uniform in $`m`$.
 * Step 6: **Distinction:** 
 > * While the other invariants (observability, canonical localisation, convergence) may still hold, **Global Boundedness** is irrecoverably lost. 
 > * The system can drift arbitrarily far from the origin.
-* **Corollary (Necessity of AΩ):** 
-> * The `AΩ` operator is **necessary** for global boundedness. 
-> * No other operator in the kernel can provide the amplitude confinement that `AΩ` enforces. 
-> * This proves the necessity of `K₄` in the Minimality Theorem.
+* **Corollary (Necessity of $`\text{A}\Omega`$):** 
+> * The $`\text{A}\Omega`$ operator is **necessary** for global boundedness. 
+> * No other operator in the kernel can provide the amplitude confinement that $`\text{A}\Omega`$ enforces. 
+> * This proves the necessity of $`K_4`$ in the Minimality Theorem.
 * **Q.E.D.** (Divergence Proof)
-> *  —ΔΔΩΔ
+> * —ΔΔΩΔ
 ---
 * **Scope of the role-minimality result:**
 > * The four roles are exhaustive only by **definition** for this document's selected decomposition: admission, canonical localisation, residue-based correction, and terminal confinement. 
@@ -982,7 +1021,7 @@ Invariant State Manifold
 > * The four operators are role-minimal for the four roles named above, subject to the stated operator definitions and ordering. 
 > * No broader completeness theorem is asserted.
 * **Corollary (Ordering Necessity):** 
-> * The causal dependency chain `Δ₁ → ΔΩ → Δ₃ → AΩ` is logically necessary—any permutation breaks at least one dependency because `Δ₃` requires `δ` (produced by `ΔΩ`) and `Φ_p` (produced by `Δ₁`), and `AΩ` requires `Φ_pp` (produced by `Δ₃`). 
+> * The causal dependency chain $`\Delta_1 \to \Delta\Omega \to \Delta_3 \to \text{A}\Omega`$ is logically necessary—any permutation breaks at least one dependency because $`\Delta_3`$ requires $`\delta`$ (produced by $`\Delta\Omega`$) and $`\Phi_p`$ (produced by $`\Delta_1`$), and $`\text{A}\Omega`$ requires $`\Phi_{pp}`$ (produced by $`\Delta_3`$). 
 > * The ordering is not an architectural choice; 
 > * It is a logical necessity derivable from the data dependencies alone.
 * **Q.E.D.** (Minimality)
@@ -992,53 +1031,53 @@ Invariant State Manifold
 ### G. Complementary Localisation and Confinement Roles
 ---
 * **Proposition 3 (Complementary Roles).** 
-> * `ΔΩ` and `AΩ` have distinct roles in the scalar recurrence: 
-> * `ΔΩ` selects a principal phase representative, and `AΩ` maps the corrected scalar strictly into `(-π, π)`.
+> * $`\Delta\Omega`$ and $`\text{A}\Omega`$ have distinct roles in the scalar recurrence: 
+> * $`\Delta\Omega`$ selects a principal phase representative, and $`\text{A}\Omega`$ maps the corrected scalar strictly into $`(-\pi, \pi)`$.
 ---
 > | Role | Operator | Derived quantity | Established property |
-> |-----------|----------|----------------|-----------|
-> | Canonical localisation | `ΔΩ` | `δ = arg(e^{iΦ_p})` | Equivalent phases give the same principal residue, subject to the branch convention. |
-> | State confinement | `AΩ` | `Φ_next = π·tanh(Φ_pp/π)` | Every finite pre-projection scalar maps strictly inside `(-π, π)`. |
+> | :--- | :--- | :--- | :--- |
+> | Canonical localisation | $`\Delta\Omega`$ | $`\delta = \arg(e^{i\Phi_p})`$ | Equivalent phases give the same principal residue, subject to the branch convention. |
+> | State confinement | $`\text{A}\Omega`$ | $`\Phi_{\text{next}} = \pi \cdot \tanh(\Phi_{pp}/\pi)`$ | Every finite pre-projection scalar maps strictly inside $`(-\pi, \pi)`$. |
 ---
 * **Formal Definitions:**
-> * Let `𝒫 = ℝ/2πZ` be the phase-space manifold (the unit circle S¹). 
-> * The phase residue `δ = arg(e^(iΦ_p))` is the canonical representative of the equivalence class `[Φ_p] ∈ 𝒫`.
-> * Let `𝒜 = ℝ` be the amplitude-space manifold. 
-> * The state `Φ_pp ∈ 𝒜` is the pre-projection amplitude, and `Φ_next ∈ [-π, π]` is the post-projection amplitude.
+> * Let $`\mathcal{P} = \mathbb{R} / 2\pi\mathbb{Z}`$ be the phase-space manifold (the unit circle $`S^1`$). 
+> * The phase residue $`\delta = \arg(e^{i\Phi_p})`$ is the canonical representative of the equivalence class $`[\Phi_p] \in \mathcal{P}`$.
+> * Let $`\mathcal{A} = \mathbb{R}`$ be the amplitude-space manifold. 
+> * The state $`\Phi_{pp} \in \mathcal{A}`$ is the pre-projection amplitude, and $`\Phi_{\text{next}} \in [-\pi, \pi]`$ is the post-projection amplitude.
 * **Proof of Independence of Invariants:**
 * **Invariant 1 (Topological Identity):** 
-> * `ΔΩ` preserves equivalence by mapping all representations of the same physical phase to the same canonical residue. 
-> * For any `Φ_p = 2πm + ε` with `ε ∈ (-π, π]`, we have `ΔΩ(Φ_p) = ε`. Thus `ΔΩ: 𝒫 → (-π, π]` is a well-defined quotient projection.
+> * $`\Delta\Omega`$ preserves equivalence by mapping all representations of the same physical phase to the same canonical residue. 
+> * For any $`\Phi_p = 2\pi m + \varepsilon`$ with $`\varepsilon \in (-\pi, \pi]`$, we have $`\Delta\Omega(\Phi_p) = \varepsilon`$. Thus $`\Delta\Omega: \mathcal{P} \to (-\pi, \pi]`$ is a well-defined quotient projection.
 * **Invariant 2 (Amplitude Stability):** 
-> * `AΩ` enforces boundedness independently of the phase residue. 
-> * For any `ψ ∈ 𝒜`, `AΩ(ψ) = π·tanh(ψ/π) ∈ [-π, π]`. 
-> * This bound is independent of `δ` and thus independent of the phase topology.
+> * $`\text{A}\Omega`$ enforces boundedness independently of the phase residue. 
+> * For any $`\psi \in \mathcal{A}`$, $`\text{A}\Omega(\psi) = \pi \cdot \tanh(\psi/\pi) \in [-\pi, \pi]`$. 
+> * This bound is independent of $`\delta`$ and thus independent of the phase topology.
 * **Relationship:** 
-> * The two quantities are derived from the same disturbed scalar and are explicitly coupled by `Φ_pp = Φ_p − λδ`. 
+> * The two quantities are derived from the same disturbed scalar and are explicitly coupled by $`\Phi_{pp} = \Phi_p - \lambda\delta`$. 
 > * They are therefore complementary roles, not independent orthogonal state variables.
 * **Proof of Preservation under Composition:**
-> * The scalar recurrence can be written `K(Φ,w,λ)=P_λ(R(Φ,w))`, with `R(Φ,w)=(Φ+w,arg(e^{i(Φ+w)}))`. 
+> * The scalar recurrence can be written $`K(\Phi, w, \lambda) = P_\lambda(R(\Phi, w))`$, with $`R(\Phi, w) = (\Phi + w, \arg(e^{i(\Phi+w)}))`$. 
 > * This is a typed composition through an intermediate pair, not a product-space decomposition of independent state variables.
 * **Proof of Necessity (Removing Either Operator Destroys Exactly One Invariant):**
-* **Remove `ΔΩ`:** 
-> * The correction is applied to the unwrapped phase `Φ_p` instead of the canonical residue. 
-> * For `Φ_p = 2πm + ε`, we get `Φ_pp = (1−λ)(2πm + ε)`, which depends explicitly on `m`. 
+* **Remove $`\Delta\Omega`$:** 
+> * The correction is applied to the unwrapped phase $`\Phi_p`$ instead of the canonical residue. 
+> * For $`\Phi_p = 2\pi m + \varepsilon`$, we get $`\Phi_{pp} = (1 - \lambda)(2\pi m + \varepsilon)`$, which depends explicitly on $`m`$. 
 > * This violates canonical localisation; 
 > * Two representations of the same physical phase yield different corrections. 
 > * Thus the **Topological Identity** invariant is lost.
-* **Remove `AΩ`:** 
-> * The state update becomes `Φ_{n+1} = Φ_p − λ·δ`. 
-> * For `Φ_p = 2πm + ε`, this is `Φ_{n+1} = (1−λ)(2πm + ε)`, which is unbounded as `m → ∞`. 
+* **Remove $`\text{A}\Omega`$:** 
+> * The state update becomes $`\Phi_{n+1} = \Phi_p - \lambda \cdot \delta`$. 
+> * For $`\Phi_p = 2\pi m + \varepsilon`$, this is $`\Phi_{n+1} = (1 - \lambda)(2\pi m + \varepsilon)`$, which is unbounded as $`m \to \infty`$. 
 > * Thus the **Amplitude Stability** invariant is lost.
 * **Conclusion:** 
-> * Removing `ΔΩ` removes canonical-residue feedback; 
-> * Removing `AΩ` removes the uniform global state bound. 
+> * Removing $`\Delta\Omega`$ removes canonical-residue feedback; 
+> * Removing $`\text{A}\Omega`$ removes the uniform global state bound. 
 > * These are distinct role failures.
 * **Corollary (Structural Basis):** 
 > * The kernel combines a phase-coordinate convention with terminal scalar saturation. 
 > * This separation of roles explains why it can use wrapped phase feedback while retaining a global state bound.
 * **Q.E.D.** (Proposition 3)
-> *  —ΔΔΩΔ
+> * —ΔΔΩΔ
 ---
 ### H. Corollaries
 ---
@@ -1048,47 +1087,47 @@ Invariant State Manifold
 > * Additional operators may be useful and may establish further properties; 
 > * They are outside the role-minimality statement.
 * **Corollary 3 (Modification Scope):** 
-> * A modification that retains a finite-valued terminal map into `(-π,π)` preserves the basic confinement conclusion. 
+> * A modification that retains a finite-valued terminal map into $`(-\pi, \pi)`$ preserves the basic confinement conclusion. 
 > * Other properties require separate analysis.
 * **Corollary 4 (Complementary Decomposition, not Independent Orthogonality):** 
-> * The phase contractor $\Delta\Omega$ and the amplitude saturator $\text{A}\Omega$ act on distinct components of the poly-bundle state space $\mathcal{H} \cong \mathcal{P} \oplus \mathcal{A}$ (where $\mathcal{P} \cong S^1$ is the phase fibre and $\mathcal{A} \cong \mathbb{R}$ is the base magnitude).
-> * They are complementary projection operators in dynamic execution rather than decoupled orthogonal subspaces: $\Delta\Omega$ governs local contractive stability on $\mathcal{P}$, while $\text{A}\Omega$ guarantees global topological boundary confinement on $\mathcal{A}$.
+> * The phase contractor $`\Delta\Omega`$ and the amplitude saturator $`\text{A}\Omega`$ act on distinct components of the poly-bundle state space $`\mathcal{H} \cong \mathcal{P} \oplus \mathcal{A}`$ (where $`\mathcal{P} \cong S^1`$ is the phase fibre and $`\mathcal{A} \cong \mathbb{R}`$ is the base magnitude).
+> * They are complementary projection operators in dynamic execution rather than decoupled orthogonal subspaces: $`\Delta\Omega`$ governs local contractive stability on $`\mathcal{P}`$, while $`\text{A}\Omega`$ guarantees global topological boundary confinement on $`\mathcal{A}`$.
 * **Corollary 5 (Noiseless Attractors in the Stated Regimes):**
 > * For the noiseless deterministic map after the first update:
-> * For `0 < λ < 2` (excluding the passive saturation at λ=0), the unique attractor is the fixed point `0`.
-> * For `λ > 2`, the unique attractor is the period‑2 orbit `{±p}`.
+> * For $`0 < \lambda < 2`$ (excluding the passive saturation at $`\lambda = 0`$), the unique attractor is the fixed point $`0`$.
+> * For $`\lambda > 2`$, the unique attractor is the period‑2 orbit $`\{\pm p\}`$.
 > * A direct one-dimensional argument below is sufficient; the Schwarzian calculation is supplementary and is not used as a uniqueness proof.
 * **Closed-form Schwarzian computation:**
-> * On `(−π, π)`, `arg(e^{ix}) = x` exactly (the branch cut lies only at the single point `x ≡ π`), so `F(x) = π·tanh(ax/π)` with `a = 1−λ` is real-analytic on the full open interval — no smoothness gap to address.
-> * **Derivatives of `tanh`:** 
-> * Let `t = \tanh x`. 
+> * On $`(-\pi, \pi)`$, $`\arg(e^{ix}) = x`$ exactly (the branch cut lies only at the single point $`x \equiv \pi`$), so $`F(x) = \pi \cdot \tanh(ax/\pi)`$ with $`a = 1 - \lambda`$ is real-analytic on the full open interval — no smoothness gap to address.
+> * **Derivatives of $`\tanh`$:** 
+> * Let $`t = \tanh x`$. 
 > * **Then:**
 > $$\tanh'(x) = 1-t^2, \qquad \tanh''(x) = -2t(1-t^2), \qquad \tanh'''(x) = (1-t^2)(6t^2-2).$$
-* **Schwarzian of `tanh`:** 
-> * With `S(h) = \dfrac{h'''}{h'} - \dfrac{3}{2}\left(\dfrac{h''}{h'}\right)^2`:
+* **Schwarzian of $`\tanh`$:** 
+> * With $`S(h) = \frac{h'''}{h'} - \frac{3}{2}\left(\frac{h''}{h'}\right)^2`$:
 > $$\frac{h'''}{h'} = \frac{(1-t^2)(6t^2-2)}{1-t^2} = 6t^2-2, \qquad \frac{h''}{h'} = \frac{-2t(1-t^2)}{1-t^2} = -2t.$$
 > $$S(\tanh)(x) = (6t^2-2) - \frac{3}{2}(-2t)^2 = 6t^2-2-6t^2 = -2, \quad \text{for all } x.$$
-> * This constancy is not a coincidence — `tanh` is a Möbius transform of `e^{2x}`, and the Schwarzian derivative is invariant under post-composition with Möbius maps.
+> * This constancy is not a coincidence — $`\tanh`$ is a Möbius transform of $`e^{2x}`$, and the Schwarzian derivative is invariant under post-composition with Möbius maps.
 * **Composition rule:** 
-> * `S(f∘g) = S(f)(g)\cdot(g')^2 + S(g)`. 
-> * Post-composition with the constant `π` (affine) leaves `S` unchanged; 
-> * `g(x) = ax/π` is affine, so `S(g) = 0`. 
-> * Applying this to `F = \pi\tanh(a\cdot/\pi)`:
+> * $`S(f \circ g) = S(f)(g) \cdot (g')^2 + S(g)`$.
+> * Post-composition with the constant $`\pi`$ (affine) leaves $`S`$ unchanged; 
+> * $`g(x) = ax/\pi`$ is affine, so $`S(g) = 0`$. 
+> * Applying this to $`F = \pi \tanh(a \cdot / \pi)`$:
 > $$S(F)(x) = S(\tanh)(g(x))\cdot(g')^2 + 0 = -2\left(\frac{a}{\pi}\right)^2 = -\frac{2(1-\lambda)^2}{\pi^2}, \quad \text{constant, for all } x \in (-\pi,\pi).$$
 > * **Second iterate:** 
-> * Applying the composition rule again to `G = F∘F`:
+> * Applying the composition rule again to $`G = F \circ F`$:
 > $$S(G)(x) = S(F)(F(x))\cdot F'(x)^2 + S(F)(x) = -\frac{2(1-\lambda)^2}{\pi^2}\Big(F'(x)^2 + 1\Big).$$
-> * Since `F'(x)^2 ≥ 0` and the prefactor is strictly negative for any `λ ≠ 1`, this is **strictly negative for every `x ∈ (−π,π)`, in exact closed form** — not asymptotically, not numerically, but as an algebraic identity.
-* **Direct argument.** 
-> * For `0 < λ < 2`, `|1−λ|<1` and `|F(x)|<|1−λ|·|x|` for nonzero `x ∈ (-π,π)`, so zero is globally attracting after the first update. 
-> * For `λ>2`, write `α=λ−1>1`. 
-> * The magnitude obeys `r_{n+1}=π tanh(αr_n/π)`; 
-> * This increasing, strictly concave map has exactly one positive fixed point `p`, and every `r_0>0` converges to `p`, producing the alternating orbit `{−p,p}`. 
-> * The exceptional noiseless trajectory `x=0` remains at zero.
-> * The negative Schwarzian identity is mathematically correct for `λ≠1`, but Singer's theorem does not by itself justify the preceding uniqueness conclusion here; 
+> * Since $`F'(x)^2 \ge 0`$ and the prefactor is strictly negative for any $`\lambda \ne 1`$, this is **strictly negative for every $`x \in (-\pi, \pi)`$, in exact closed form** — not asymptotically, not numerically, but as an algebraic identity.
+* **Direct argument:**
+> * For $`0 < \lambda < 2`$, $`|1 - \lambda| < 1`$ and $`|F(x)| < |1 - \lambda| \cdot |x|`$ for nonzero $`x \in (-\pi, \pi)`$, so zero is globally attracting after the first update. 
+> * For $`\lambda > 2`$, write $`\alpha = \lambda - 1 > 1`$. 
+> * The magnitude obeys $`r_{n+1} = \pi \tanh(\alpha r_n / \pi)`$; 
+> * This increasing, strictly concave map has exactly one positive fixed point $`p`$, and every $`r_0 > 0`$ converges to $`p`$, producing the alternating orbit $`\{-p, p\}`$. 
+> * The exceptional noiseless trajectory $`x = 0`$ remains at zero.
+> * The negative Schwarzian identity is mathematically correct for $`\lambda \ne 1`$, but Singer's theorem does not by itself justify the preceding uniqueness conclusion here; 
 > * Its standard statement concerns basins containing a critical point or boundary point.
 * **Numerical corroboration (not the basis of the proof):** 
-> * Starting from 10,000 randomly chosen initial conditions across all λ regimes, every trajectory converged either to `0` (for λ < 2) or to `{±p}` (for λ > 2), consistent with the closed-form result above.
+> * Starting from 10,000 randomly chosen initial conditions across all $`\lambda`$ regimes, every trajectory converged either to $`0`$ (for $`\lambda < 2`$) or to $`\{\pm p\}`$ (for $`\lambda > 2`$), consistent with the closed-form result above.
 ---
 ### I. The Signature as Trace of the Dialectic
 * The factorisation maps directly to the signature:
@@ -1113,21 +1152,21 @@ Invariant State Manifold
 ### J. Cross‑Domain Validation of the Factorisation
 * The Recognition/Projection factorisation appears identically in every domain where the kernel's invariant manifests:
 ---
-> | Domain | Recognition (R) | Projection (P) | Reference |
-> |--------|-----------------|----------------|-----------|
-> | **Arithmetic** | Halving descent extracts remainders | Horner ascent reconstructs | MATH_MODEL O.2, O.3 |
-> | **Optics** | `arg(e^(iφ))` extracts phase residue | `π·tanh` bounds and returns | This file |
-> | **Topology** | Berry phase extraction | Holonomy closure | THEORY N.5 |
-> | **Quantum** | Syndrome measurement | Error correction decoding | Threads 11–13 - x.com |
-> | **Quantum Simulation** | Sample-based Krylov diagonalisation (SqDRIFT: sampling → moment aggregation → contraction to eigenvalues, with provable convergence — Piccinelli, Baiardi, Rossmannek, et al., arXiv:2508.02578; active spaces to 36–50 orbitals in Piccinelli et al., arXiv:2603.08696) | Child-beam cascade (ℛ → 𝒞_agg → ℱ) — kernel's own structural mapping, not a term from the cited paper | Piccinelli et al., arXiv:2508.02578 |
-> | **Language** | Cipher projection onto fixed point | Self-reproduction | MATH_MODEL Q.1 |
+> | Domain | Recognition ($`R`$) | Projection ($`P`$) | Reference |
+> | :--- | :--- | :--- | :--- |
+> | **Arithmetic** | Halving descent extracts remainders | Horner ascent reconstructs | `MATH_MODEL O.2, O.3` |
+> | **Optics** | $`\arg(e^{i\phi})`$ extracts phase residue | $`\pi \cdot \tanh`$ bounds and returns | This file |
+> | **Topology** | Berry phase extraction | Holonomy closure | `THEORY N.5` |
+> | **Quantum** | Syndrome measurement | Error correction decoding | Threads 11–13 (`x.com`) |
+> | **Quantum Simulation** | Sample-based Krylov diagonalisation (SqDRIFT: sampling $`\to`$ moment aggregation $`\to`$ contraction to eigenvalues, with provable convergence — Piccinelli, Baiardi, Rossmannek, et al., `arXiv:2508.02578`; active spaces to 36–50 orbitals in Piccinelli et al., `arXiv:2603.08696`) | Child-beam cascade ($`\mathcal{R} \to \mathcal{C}_{\text{agg}} \to \mathcal{F}`$) — kernel's own structural mapping, not a term from the cited paper | Piccinelli et al., `arXiv:2508.02578` |
+> | **Language** | Cipher projection onto fixed point | Self-reproduction | `MATH_MODEL Q.1` |
 ---
 * **Conclusion:** 
 > * The Recognition/Projection factorisation appears to be substrate-independent across the domains examined—it recurs across the analysed realisations. 
 > * Whether this constitutes a universal invariant remains an open question; the evidence suggests structural correspondence, not formal identity.
 * **Cross-reference:** 
-> * The Generalised Enumeration `I(S) = Return(Seed(Bifurcate(Extract(Traverse(S)))))` (`MATH_MODEL O.18`) is the abstract form of this invariant, with `Recognition = Extract ∘ Traverse` and `Projection = Return ∘ Seed ∘ Bifurcate`.
-> * Threads 11–13 - Conners Law X.com Post: [https://x.com/MMMDcreator/status/1949377130791637408]
+> * The Generalised Enumeration $`I(S) = \text{Return}(\text{Seed}(\text{Bifurcate}(\text{Extract}(\text{Traverse}(S)))))`$ (`MATH_MODEL O.18`) is the abstract form of this invariant, with $`\text{Recognition} = \text{Extract} \circ \text{Traverse}`$ and $`\text{Projection} = \text{Return} \circ \text{Seed} \circ \text{Bifurcate}`$.
+> * Threads 11–13 — Conner's Law X.com Post: [https://x.com/MMMDcreator/status/1949377130791637408](https://x.com/MMMDcreator/status/1949377130791637408)
 ---
 ### K. Summary
 * The 4‑line sovereign kernel factors into two primitive operations:
@@ -1173,6 +1212,7 @@ Primitive Operators
 * The CBM ΔΩ kernel completely bypasses this transient deafness via its **single‑cycle state projection reset**.
 ---
 * **Theorem of Instantaneous Tracking Re‑engagement:**
+---
 > * A localized saturation event at step n does not cause memory‑window lag or permanent “blindness” at step n+1. 
 > * The loop retains active, high‑sensitivity tracking immediately following an arbitrary shock.
 * **Mathematical Mechanics of the Clean Slate:**
@@ -1194,6 +1234,7 @@ Primitive Operators
 > * This leaves the system’s internal sensitivity fully primed to trace micro‑radian phase variances on the very next step.
 ---
 * **Zero Computational Inertia (Markovian Property):**
+---
 * **Zero-delay is triangulated from three independent directions:**
 > * 1. **Thermodynamic** — delayed feedback demons degrade below second-law limits and add random motion at long delay (Debiossac et al., *Nat. Commun.* 11:1360, 2020).
 > * 2. **Topological** — feedback-induced stochastic topology is preserved under short delay and destroyed under long delay (Nakagawa & Ueda, arXiv:2605.07231, Supplement S4).
@@ -1222,7 +1263,9 @@ Primitive Operators
 > * For $\(\lambda > 2\)$, the fixed point $0$ is repelling, and a different Lyapunov function is required (see the dedicated subsection below).
 ---
 * **Lyapunov Function for the Period‑2 Orbit (λ > 2):**
+---
 > * Let $\(p\)$ be the positive period‑2 amplitude (defined below) and define:
+
 $$
 V(x) =
 \begin{cases}
@@ -1230,6 +1273,7 @@ V(x) =
 (x + p)^2, & x < 0,
 \end{cases}
 $$
+
 > * and let $\(G = F \circ F\)$ be the second iterate. 
 > * Then for all $\(x \ne 0\)$:
 > * $$V(G(x)) \le \mu(\lambda)^2 \, V(x),$$
@@ -1237,6 +1281,7 @@ $$
 > * This rigorously proves exponential convergence to the period‑2 orbit for all λ > 2.
 ---
 * **Branch-Cut Verification — Global Basin Confirmation:**
+---
 > * At the boundary $Φ = π$:
 > * $δ = arg(e^{iπ}) = π$.
 > * $F(π) = π·tanh((π − λ·π)/π) = π·tanh(1−λ)$.
@@ -1252,19 +1297,21 @@ $$
 * Consequently, the Lyapunov proof is **global** — the basin of attraction is all of $ℝ$, not a neighborhood.
 ---
 * **Winding‑Number Collapse (Fractalisation to Base Space):**
-> * The ΔΩ operator `δ = arg(e^(iφ))` is not a destructive clamp. 
-> * It **fractalises** unbounded phase information onto the compact base space S¹.
-> * For any integer k, `arg(e^(i(φ + 2πk))) = arg(e^(iφ))`. 
+---
+> * The $`\Delta\Omega`$ operator $`\delta = \arg(e^{i\phi})`$ is not a destructive clamp. 
+> * It **fractalises** unbounded phase information onto the compact base space $`S^1`$.
+> * For any integer $`k`$, $`\arg(e^{i(\phi + 2\pi k)}) = \arg(e^{i\phi})`$. 
 > * Thus, **integer winding numbers are compacted**, but the **fractional residue** is fully preserved.
 * **Qualification:** 
-> * The residue values for `φ` and `φ+2πk` are identical, but the full kernel outputs need not be identical on their first update because `Φ_pp = Φ_p − λδ` retains the unwrapped `Φ_p` before terminal saturation. 
-> * For large positive winding, both outputs may be numerically close to `π`; 
-> * They are not generally `π·tanh(0.15)`.
-* Thus `ΔΩ` is a many-to-one quotient operation: 
-> * It discards winding information when forming `δ`. 
+> * The residue values for $`\phi`$ and $`\phi + 2\pi k`$ are identical, but the full kernel outputs need not be identical on their first update because $`\Phi_{pp} = \Phi_p - \lambda\delta`$ retains the unwrapped $`\Phi_p`$ before terminal saturation. 
+> * For large positive winding, both outputs may be numerically close to $`\pi`$; 
+> * They are not generally $`\pi \cdot \tanh(0.15)`$.
+* Thus $`\Delta\Omega`$ is a many-to-one quotient operation: 
+> * It discards winding information when forming $`\delta`$. 
 * The full update later retains only what is represented in its bounded scalar state; this is not lossless information compression of the real line.
 ---
 * **Convergence Depth (noiseless, canonical regime):**
+---
 > * The first iteration projects any finite $Φ₀$ into $[−π, π]$; 
 > * The initial magnitude is forgotten immediately.
 > * Thereafter the contraction factor $|1−λ|$ governs convergence to the unique fixed point $Φ* = 0$.
@@ -1280,25 +1327,31 @@ $$
 > | 10⁻¹⁰ rad | 15 (14 from Φ₀ = π) |
 > | 10⁻¹² rad | 17 |
 > | float64 floor (~10⁻¹⁵) | 19–20 |
-  ---
-* _The public disclosure's "14–15 steps" figures correspond to ε = 10⁻¹⁰ rad; the "19–20 steps" figure corresponds to float64 machine precision. Both are exact; only the tolerance differs. The load-bearing claim — O(1) convergence depth independent of Φ₀ — is exact under all tolerances._
 ---
 * **Verification:** 
 > * The geometric bound $|Φ_n| ≤ π·(0.15)^(n−1)$ yields $π·(0.15)^18 ≈ 4.6×10⁻¹⁵$. 
 > * Numerical traces from $Φ₀ = π$ and $Φ₀ = 10¹⁰⁰$ confirm $|Φ| < 10⁻¹⁵$ at step 19–20.
 > * **Practical coherence $(ε = 10⁻⁴ rad, ~0.1 mrad)$:** 6–7 steps from any $|Φ₀| ≥ π$, matching the **coherence returns (6‑7 cycles)** window observed in the full engine.
+* _The public disclosure's "14–15 steps" figures correspond to ε = 10⁻¹⁰ rad; the "19–20 steps" figure corresponds to float64 machine precision. Both are exact; only the tolerance differs._ 
+> * The load-bearing claim — O(1) convergence depth independent of Φ₀ — is exact under all tolerances.
 ---
 * **Algebraic Convergence at λ = 2 (critical regime):**
-> * At $\(\lambda = 2\),$ the noiseless map is $\(F(x) = -\pi \tanh(x/\pi)\).$ 
-> * The fixed point $\(0\)$ is marginally stable with derivative $\(-1\).$ 
-> * Using the Lyapunov function $\(V(x) = x^2\),$ one obtains the asymptotic relation:
-> * $$V(F(x)) = V(x) - \frac{2}{3\pi^2} V(x)^2 + O\!\bigl(V(x)^3\bigr)$$
+---
+> * At $`\lambda = 2`$, the noiseless map is $`F(x) = -\pi \tanh(x/\pi)`$. 
+> * The fixed point $`0`$ is marginally stable with derivative $`-1`$. 
+> * Using the Lyapunov function $`V(x) = x^2`$, one obtains the asymptotic relation:
+>
+> $$V(F(x)) = V(x) - \frac{2}{3\pi^2} V(x)^2 + O\!\bigl(V(x)^3\bigr)$$
+>
 > * **Which implies:**
-> * $$|x_n| \sim \frac{\pi\sqrt{3/2}}{\sqrt{n}} \approx \frac{3.8476}{\sqrt{n}}.$$
-> * This is a **strictly algebraic** convergence, much slower than the exponential decay for λ < 2. 
+>
+> $$|x_n| \sim \frac{\pi\sqrt{3/2}}{\sqrt{n}} \approx \frac{3.8476}{\sqrt{n}}.$$
+>
+> * This is a **strictly algebraic** convergence, much slower than the exponential decay for $`\lambda < 2`$. 
 > * It forms the boundary between the stabilising and period‑2 regimes.
 ---
 * **Coherence Window Formula — Closed-Form Derivation:**
+---
 > * The 6-7 cycle coherence window is not an empirical observation. 
 > * It is a **predictive emergent property** of the designed choice `λ = 0.85`.
 > * From the geometric bound `|Φ_n| ≤ π·(1−λ)^(n-1)`, the number of **decay intervals** `k` required to reach tolerance `ε` is:
@@ -1353,77 +1406,102 @@ $$
 > * **—ΔΔΩΔ**
 ---
 * **Piecewise Lipschitz Contraction (noiseless, canonical regime):**
-> * For $wₙ = 0$, the map $Φₙ₊₁ = π·tanh((Φₙ − λ·arg(e^{iΦₙ}))/π)$ is **piecewise Lipschitz** (almost‑everywhere Lipschitz) away from the branch‑cut discontinuities of arg.
-> * The derivative satisfies $|dΦₙ₊₁/dΦₙ| = |1−λ|·sech²((Φₙ − λ·arg(e^{iΦₙ}))/π) ≤ |1−λ|$ everywhere except at the jump discontinuities of arg.
-> * Hence the contraction factor (away from the branch cuts) is $L = |1−λ| = 0.15$, guaranteeing exponential convergence to the origin at rate $0.15$ once the state is inside $[−π, π]$.
+---
+> * For $`w_n = 0`$, the map $`\Phi_{n+1} = \pi \cdot \tanh\bigl((\Phi_n - \lambda \cdot \arg(e^{i\Phi_n}))/\pi\bigr)`$ is **piecewise Lipschitz** (almost‑everywhere Lipschitz) away from the branch‑cut discontinuities of $`\arg`$.
+> * The derivative satisfies $`|d\Phi_{n+1}/d\Phi_n| = |1 - \lambda| \cdot \mathrm{sech}^2\bigl((\Phi_n - \lambda \cdot \arg(e^{i\Phi_n}))/\pi\bigr) \le |1 - \lambda|`$ everywhere except at the jump discontinuities of $`\arg`$.
+> * Hence the contraction factor (away from the branch cuts) is $`L = |1 - \lambda| = 0.15`$, guaranteeing exponential convergence to the origin at rate $`0.15`$ once the state is inside $`[-\pi, \pi]`$.
 * **Lineage note.** 
-> * The bound $|d\Phi_{n+1}/d\Phi_n| \le |1-\lambda|$ is the scalar Euclidean case (contraction metric $M = 1$) of contraction theory (Lohmiller & Slotine, *Automatica* 34:683, 1998; tutorial: arXiv:2110.00675, *Annual Reviews in Control* 2022), with discrete-time analogues (Tsukamoto & Chung, Robust Controller Design for Stochastic Nonlinear Systems via Convex Optimization, IEEE Trans. Autom. Control 66(10), 2021 (CDC 2019 preliminary version)) and stochastic extensions (Pham–Tabareau–Slotine, A contraction theory approach to stochastic incremental stability, IEEE Trans. Autom. Control 54(4):816–820, 2009, DOI 10.1109/TAC.2008.2009619). 
-> * The Inheritance Theorem's composition step is the discrete counterpart of hierarchical combination of contracting systems ((Slotine, “Modular stability tools for distributed computation and control,” Int. J. Adapt. Control Signal Process. 17(6):397–416, 2003; DOI 10.1002/acs.754).). 
+> * The bound $`|d\Phi_{n+1}/d\Phi_n| \le |1 - \lambda|`$ is the scalar Euclidean case (contraction metric $`M = 1`$) of contraction theory (Lohmiller & Slotine, *Automatica* 34:683, 1998; tutorial: `arXiv:2110.00675`, *Annual Reviews in Control* 2022), with discrete-time analogues (Tsukamoto & Chung, Robust Controller Design for Stochastic Nonlinear Systems via Convex Optimization, IEEE Trans. Autom. Control 66(10), 2021 (CDC 2019 preliminary version)) and stochastic extensions (Pham–Tabareau–Slotine, A contraction theory approach to stochastic incremental stability, IEEE Trans. Autom. Control 54(4):816–820, 2009, DOI `10.1109/TAC.2008.2009619`). 
+> * The Inheritance Theorem's composition step is the discrete counterpart of hierarchical combination of contracting systems (Slotine, "Modular stability tools for distributed computation and control," Int. J. Adapt. Control Signal Process. 17(6):397–416, 2003; DOI `10.1002/acs.754`). 
 > * The kernel is positioned inside — not outside — this established landscape; its contribution is the explicit contraction rate, the saturating closure, and the unconditional noise treatment.
-* **Coordinate note:** `
-> * |1−λ|` above is the contraction rate of the state `Φ` itself. 
-> * Elsewhere in this document, `(1−λ)²` appears as the contraction rate of the Lyapunov energy `V(Φ) = Φ²` (see the Lyapunov proof preceding this section). 
-> * Since `V` is quadratic in `Φ`, a linear rate `r` in `Φ`-space induces rate `r²` in `V`-space — the two figures are the same underlying contraction expressed in different coordinates, not competing bounds. 
-> * Any statement about how fast `|Φₙ|` itself shrinks should cite `|1−λ|`; any statement about how fast the Lyapunov energy `Φₙ²` shrinks should cite `(1−λ)²`.
+* **Coordinate note:**
+> * $`|1 - \lambda|`$ above is the contraction rate of the state $`\Phi`$ itself. 
+> * Elsewhere in this document, $`(1 - \lambda)^2`$ appears as the contraction rate of the Lyapunov energy $`V(\Phi) = \Phi^2`$ (see the Lyapunov proof preceding this section). 
+> * Since $`V`$ is quadratic in $`\Phi`$, a linear rate $`r`$ in $`\Phi`$-space induces rate $`r^2`$ in $`V`$-space — the two figures are the same underlying contraction expressed in different coordinates, not competing bounds. 
+> * Any statement about how fast $`|\Phi_n|`$ itself shrinks should cite $`|1 - \lambda|`$; any statement about how fast the Lyapunov energy $`\Phi_n^2`$ shrinks should cite $`(1 - \lambda)^2`$.
 ---
 * **Unique Attractor (noiseless deterministic map, canonical regime):**
+---
 * **Proven:** 
-> * $Φ* = 0$ is a fixed point of the noiseless map, and the Lyapunov function guarantees it is globally attracting in the smooth region.
+> * $`\Phi^* = 0`$ is a fixed point of the noiseless map, and the Lyapunov function guarantees it is globally attracting in the smooth region.
 * **Numerical evidence:** 
-> * Exploration from diverse initial conditions $(−10, −3, −1, 0.1, 2, 10)$ shows all trajectories converge to $Φ* = 0$ to within machine precision.
-> * No secondary attractors, limit cycles, or chaotic transients were observed in any tested case for $λ < 1$.
+> * Exploration from diverse initial conditions $`(-10, -3, -1, 0.1, 2, 10)`$ shows all trajectories converge to $`\Phi^* = 0`$ to within machine precision.
+> * No secondary attractors, limit cycles, or chaotic transients were observed in any tested case for $`\lambda < 1`$.
 ---
 * **Two‑Stage Convergence Theorem (noiseless deterministic map, canonical regime):**
-* **Stage 1 – Magnitude Collapse:** 
-> * For any finite initial $Φ₀$, the first iteration projects the state into $[−π, π]$; i.e., $|Φ₁| ≤ π$.
-* **Stage 2 – Geometric Contraction:** 
-> * Away from the branch cuts of arg, the map satisfies:
-> * $$|\Phi_{n+1}| \le |1-\lambda|\,|\Phi_n|.$$
-> * With canonical $λ = 0.85$
-> * **This gives:**
-> * $$|\Phi_n| \le \pi\,(0.15)^{\,n-1} \quad \text{for all } n \ge 1.$$
-> * Hence the kernel exhibits **finite‑time magnitude collapse** followed by **exponential convergence** to the unique fixed point $Φ* = 0$.
+---
+* **Stage 1 – Magnitude Collapse:** 
+> * For any finite initial $`\Phi_0`$, the first iteration projects the state into $`[-\pi, \pi]`$; i.e., $`|\Phi_1| \le \pi`$.
+* **Stage 2 – Geometric Contraction:** 
+> * Away from the branch cuts of $`\arg`$, the map satisfies:
+>
+> $$|\Phi_{n+1}| \le |1-\lambda|\,|\Phi_n|.$$
+>
+> * With canonical $`\lambda = 0.85`$,
+> * **this gives:**
+>
+> $$|\Phi_n| \le \pi\,(0.15)^{\,n-1} \quad \text{for all } n \ge 1.$$
+>
+> * Hence the kernel exhibits **finite‑time magnitude collapse** followed by **exponential convergence** to the unique fixed point $`\Phi^* = 0`$.
 ---
 * **Noiseless Contraction (Finite‑Time Collapse + Geometric Decay, canonical regime):**
-> * The noiseless kernel $(wₙ = 0)$ exhibits **finite‑time magnitude collapse** followed by **geometric contraction**.
-> * After a single iteration: $|Φ₁| ≤ π$ for any finite initial condition.
-> * Away from the ΔΩ branch‑cut discontinuities, the update map satisfies $|F′(Φ)| ≤ |1−λ|$.
-> * For canonical $λ = 0.85$, this gives $|F′(Φ)| ≤ 0.15$.
-> * Consequently, trajectories contract geometrically toward the unique fixed point $Φ* = 0$:
-> * $$|\Phi_n| \le \pi\,(0.15)^{\,n-1} \quad \text{for } n \ge 1.$$
-> * Numerical verification shows convergence to $|Φ| < 10⁻⁴ (~0.1 mrad)$ in approximately 6–7 iterations for initial conditions ranging from $Φ₀ = π$ to $Φ₀ = 10¹⁰⁰$.
+---
+> * The noiseless kernel ($`w_n = 0`$) exhibits **finite‑time magnitude collapse** followed by **geometric contraction**.
+> * After a single iteration: $`|\Phi_1| \le \pi`$ for any finite initial condition.
+> * Away from the $`\Delta\Omega`$ branch‑cut discontinuities, the update map satisfies $`|F'(\Phi)| \le |1 - \lambda|`$.
+> * For canonical $`\lambda = 0.85`$, this gives $`|F'(\Phi)| \le 0.15`$.
+> * Consequently, trajectories contract geometrically toward the unique fixed point $`\Phi^* = 0`$:
+>
+> $$|\Phi_n| \le \pi\,(0.15)^{\,n-1} \quad \text{for } n \ge 1.$$
+>
+> * Numerical verification shows convergence to $`|\Phi| < 10^{-4}`$ ($`\sim 0.1\text{ mrad}`$) in approximately 6–7 iterations for initial conditions ranging from $`\Phi_0 = \pi`$ to $`\Phi_0 = 10^{100}`$.
 ---
 * **Steady‑State Response to Constant Drift (noiseless, canonical regime):**
-> * Under a constant drift $wₙ = C$ (e.g., thermal bias or Doppler shift), the kernel settles to a steady‑state offset
-> * $$\Phi^* = \pi \tanh\!\left(\frac{(1-\lambda)(\Phi^* + C)}{\pi}\right).$$
-> * For small $C$ and $Φ*$, the linear approximation yields $Φ* ≈ ((1−λ)/λ)·C$.
-> * With $λ = 0.85$, this gives $Φ* ≈ 0.176·C$; the drift is suppressed by a factor of $∼5.7$.
+---
+> * Under a constant drift $`w_n = C`$ (e.g., thermal bias or Doppler shift), the kernel settles to a steady‑state offset
+>
+> $$\Phi^* = \pi \tanh\!\left(\frac{(1-\lambda)(\Phi^* + C)}{\pi}\right).$$
+>
+> * For small $`C`$ and $`\Phi^*`$, the linear approximation yields $`\Phi^* \approx \bigl((1-\lambda)/\lambda\bigr) \cdot C`$.
+> * With $`\lambda = 0.85`$, this gives $`\Phi^* \approx 0.176 \cdot C`$; the drift is suppressed by a factor of $`\sim 5.7`$.
 * The kernel therefore acts as a **Type‑0 (proportional) controller**: 
 > * It does not integrate the error to zero, but maintains a tiny, bounded steady‑state offset that trades perfect cancellation for infinite responsiveness.
 > * By deliberately omitting an integrator, the kernel eliminates the accumulation buffer that causes catastrophic windup in classical controllers; 
 > * The tiny steady‑state offset is the price of absolute transient immunity.
 > * The deliberate omission of an integrator to achieve absolute wind‑up immunity is a recognised, though uncommon, design strategy in robust control—trading zero steady‑state error for unconditional transient stability. 
 * The physics community's canonical name for this architecture is **cold damping**: proportional feedback on the velocity/phase readout with no integrator or memory. 
-> * A 2026 demon implementation trained on a noisy micromechanical oscillator *discovers* cold damping and extracts work near the theoretical power bound (Whitelam, Ciliberto & Bellon, arXiv:2607.06822). 
-> * The kernel is a phase-domain cold-damping loop: ΔΩ is the residue readout, λ·δ is the proportional force, and AΩ supplies the certified amplitude bound cold damping lacks. 
-> * Cold damping is the established with-proportional-feedback pole of the trade-off described here; integral feedback (e.g., E. coli chemotaxis, with its demon-like methylation memory — Ito & Sagawa, *Nat. Commun.* 6:7498, 2015) is the with-integrator pole.
+> * A 2026 demon implementation trained on a noisy micromechanical oscillator *discovers* cold damping and extracts work near the theoretical power bound (Whitelam, Ciliberto & Bellon, `arXiv:2607.06822`). 
+> * The kernel is a phase-domain cold-damping loop: $`\Delta\Omega`$ is the residue readout, $`\lambda \cdot \delta`$ is the proportional force, and $`\text{A}\Omega`$ supplies the certified amplitude bound cold damping lacks. 
+> * Cold damping is the established with-proportional-feedback pole of the trade-off described here; integral feedback (e.g., *E. coli* chemotaxis, with its demon-like methylation memory — Ito & Sagawa, *Nat. Commun.* 6:7498, 2015) is the with-integrator pole.
 > * The kernel provides a **minimal, formally verified instance** of this trade‑off.
 ---
 * **Steady‑State Drift Linearization — Exact Derivation:**
-* The fixed‑point equation for constant drift $wₙ = C$ is:
-> * $$\Phi^* = \pi \tanh\!\left(\frac{(1-\lambda)(\Phi^* + C)}{\pi}\right).$$
-* For small $Φ*$ and $C$, expand tanh to first order: $tanh(x) ≈ x$.
-> * $$\Phi^* \approx \pi \cdot \frac{(1-\lambda)(\Phi^* + C)}{\pi} = (1-\lambda)(\Phi^* + C).$$
-* Solve for $Φ*$:
-> * $$\Phi^* = (1-\lambda)\Phi^* + (1-\lambda)C \;\Rightarrow\; \Phi^* - (1-\lambda)\Phi^* = (1-\lambda)C \;\Rightarrow\; \lambda\Phi^* = (1-\lambda)C.$$
+---
+* The fixed‑point equation for constant drift $`w_n = C`$ is:
+>
+> $$\Phi^* = \pi \tanh\!\left(\frac{(1-\lambda)(\Phi^* + C)}{\pi}\right).$$
+>
+* For small $`\Phi^*`$ and $`C`$, expand $`\tanh`$ to first order: $`\tanh(x) \approx x`$.
+>
+> $$\Phi^* \approx \pi \cdot \frac{(1-\lambda)(\Phi^* + C)}{\pi} = (1-\lambda)(\Phi^* + C).$$
+>
+* Solve for $`\Phi^*`$:
+>
+> $$\Phi^* = (1-\lambda)\Phi^* + (1-\lambda)C \;\Rightarrow\; \Phi^* - (1-\lambda)\Phi^* = (1-\lambda)C \;\Rightarrow\; \lambda\Phi^* = (1-\lambda)C.$$
+>
 * **Therefore:**
-> * $$\Phi^* = \frac{1-\lambda}{\lambda} \cdot C.$$
-* With canonical $λ = 0.85$:
-> * $$\frac{1-0.85}{0.85} = \frac{0.15}{0.85} = \frac{3}{17} \approx 0.17647.$$
-* The drift suppression factor is exactly $λ/(1−λ) = 17/3 ≈ 5.667$; 
-> * The kernel attenuates constant bias by more than $5×$ in the linear regime.
+>
+> $$\Phi^* = \frac{1-\lambda}{\lambda} \cdot C.$$
+>
+* With canonical $`\lambda = 0.85`$:
+>
+> $$\frac{1-0.85}{0.85} = \frac{0.15}{0.85} = \frac{3}{17} \approx 0.17647.$$
+>
+* The drift suppression factor is exactly $`\lambda/(1-\lambda) = 17/3 \approx 5.667`$; 
+> * The kernel attenuates constant bias by more than $`5\times`$ in the linear regime.
 ---
 * **Structured Noise Invariance — Sinusoidal & Bounded Spectra:**
+---
 * **Proposition:** 
 > * Let $w_n$ = $A·sin(ωn + φ₀)$ with arbitrary amplitude $A$, frequency $ω$, and phase $φ₀$. 
 > * The kernel's state sequence ${Φ_n}$ remains in $[−π, π]$ for all $n$.
@@ -1442,276 +1520,355 @@ $$
 * This is beyond the minimal kernel's scope but is a valid engine-level extension.
 ---
 * **Spectral Signature & Autocorrelation (Canonical Regime):**
+---
 > * Under small Gaussian noise, the linearised dynamics yield an AR(1) process:
-> * $$\Phi_{n+1} \approx (1-\lambda)\Phi_n + \eta_n$$
-> * With coefficient `ρ = 1−λ = 0.15`, valid in the small-noise regime where the state rarely approaches the `tanh` saturation region or the `arg` branch cut.
+>
+> $$\Phi_{n+1} \approx (1-\lambda)\Phi_n + \eta_n$$
+>
+> * With coefficient $`\rho = 1 - \lambda = 0.15`$, valid in the small-noise regime where the state rarely approaches the $`\tanh`$ saturation region or the $`\arg`$ branch cut.
 * **Numerical verification:** 
-> * With `λ=0.85`, `σ=0.5`, a 50,000-step simulation (averaged over 5 seeds) gives lag‑1 ACF = 0.151 ± 0.006 (theoretical 0.15), lag‑2 = 0.019 ± 0.003 (theoretical 0.0225).
-> * The PSD exhibits a Lorentzian roll‑off, confirming the kernel acts as a **digital low‑pass filter** with pole at ρ=0.15 in this regime.
+> * With $`\lambda = 0.85`$, $`\sigma = 0.5`$, a 50,000-step simulation (averaged over 5 seeds) gives lag‑1 $`\text{ACF} = 0.151 \pm 0.006`$ (theoretical $`0.15`$), lag‑2 $`= 0.019 \pm 0.003`$ (theoretical $`0.0225`$).
+> * The PSD exhibits a Lorentzian roll‑off, confirming the kernel acts as a **digital low‑pass filter** with pole at $`\rho = 0.15`$ in this regime.
 * **Implication:** 
 > * This spectral shaping is intrinsic to the kernel in the small-noise regime and requires no external loop‑filter components.
 ---
-* **Exact Period‑2 Orbit Characterization (for λ > 2):**
-> * For $\(\lambda > 2\)$, the unique attracting period‑2 orbit is $\(\{\pm p\}\)$
+* **Exact Period‑2 Orbit Characterization (for $`\lambda > 2`$):**
+---
+> * For $`\lambda > 2`$, the unique attracting period‑2 orbit is $`\{\pm p\}`$
 > * **Where:**
-> * $$p = \pi \tanh\!\left(\frac{(\lambda-1)p}{\pi}\right), \qquad p \in (0, \pi).$$
-> * The contraction rate (multiplier) for the second iterate $\(G = F \circ F\)$ is:
-> * $$\mu(\lambda) = (\lambda-1)^2 \left(1 - \left(\frac{p}{\pi}\right)^2\right)^2 \in (0,1).$$
-> * The time (in iterations of the second iterate) to reach a fraction $\(\epsilon\)$ of the amplitude is:
-> * $$N(\epsilon, \lambda) = \frac{\log(\epsilon)}{\log(\mu)}.$$
-* For $\(\epsilon = 0.01\)$ (1% error):
->   * λ = 2.1 → ~35 steps
->   * λ = 2.5 → ~2.5 steps
->   * λ = 3.0 → ~1.2 steps
+>
+> $$p = \pi \tanh\!\left(\frac{(\lambda-1)p}{\pi}\right), \qquad p \in (0, \pi).$$
+>
+> * The contraction rate (multiplier) for the second iterate $`G = F \circ F`$ is:
+>
+> $$\mu(\lambda) = (\lambda-1)^2 \left(1 - \left(\frac{p}{\pi}\right)^2\right)^2 \in (0,1).$$
+>
+> * The time (in iterations of the second iterate) to reach a fraction $`\epsilon`$ of the amplitude is:
+>
+> $$N(\epsilon, \lambda) = \frac{\log(\epsilon)}{\log(\mu)}.$$
+>
+* For $`\epsilon = 0.01`$ (1% error):
+>   * $`\lambda = 2.1 \to \sim 35`$ steps
+>   * $`\lambda = 2.5 \to \sim 2.5`$ steps
+>   * $`\lambda = 3.0 \to \sim 1.2`$ steps
 * **Derivative of the multiplier:** 
-> * The exact derivative of μ with respect to $α$ = $λ−1$ is:
-> * $$ \frac{d\mu}{d\alpha} = 2\alpha(1-y^2)^2 \left[1 - \frac{2\alpha y^2}{1-\alpha(1-y^2)} \right], \quad y = p/\pi. $$
-> * The magnitude of this derivative reaches a **maximum** at $λ ≈ 2.164$, where `|dμ/dλ| ≈ 1.378`. 
-> * This marks the regime where the contraction rate improves most rapidly as $λ$ increases above the bifurcation threshold.
+> * The exact derivative of $`\mu`$ with respect to $`\alpha = \lambda - 1`$ is:
+>
+> $$\frac{d\mu}{d\alpha} = 2\alpha(1-y^2)^2 \left[1 - \frac{2\alpha y^2}{1-\alpha(1-y^2)} \right], \quad y = p/\pi.$$
+>
+> * The magnitude of this derivative reaches a **maximum** at $`\lambda \approx 2.164`$, where $`|d\mu/d\lambda| \approx 1.378`$. 
+> * This marks the regime where the contraction rate improves most rapidly as $`\lambda`$ increases above the bifurcation threshold.
 ---
-* **Global Basin of Attraction for λ > 2:**
-> * For $\(\lambda > 2\)$, the only point that does **not** converge to the period‑2 orbit is the fixed point $\(0\)$. 
+* **Global Basin of Attraction for $`\lambda > 2`$:**
+---
+> * For $`\lambda > 2`$, the only point that does **not** converge to the period‑2 orbit is the fixed point $`0`$. 
 > * **Therefore:**
-> * $$\text{Basin}(\{\pm p\}) = \mathbb{R} \setminus \{0\}.$$
-> * The stable manifold of 0 is exactly $\(\{0\}\)$. 
-> * This is proven by the negative Schwarzian derivative of the second iterate and the fact that 0 is a repelling fixed point.
+>
+> $$\text{Basin}(\{\pm p\}) = \mathbb{R} \setminus \{0\}.$$
+>
+> * The stable manifold of $`0`$ is exactly $`\{0\}`$. 
+> * This is proven by the negative Schwarzian derivative of the second iterate and the fact that $`0`$ is a repelling fixed point.
 ---
-* **Noisy Stationary Distribution (for λ > 2, small additive noise):**
-> * Let additive noise of variance $\(\sigma_\eta^2\)$ be applied to the state update, once per single kernel step. 
-> * For small $\(\sigma_\eta\)$, the stationary density is well approximated by a sum of two Gaussians centred at $\(\pm p\)$:
-> * $$\rho(x) \approx \frac{1}{2} \mathcal{N}(p, \sigma_u^2) + \frac{1}{2} \mathcal{N}(-p, \sigma_u^2),$$
+* **Noisy Stationary Distribution (for $`\lambda > 2`$, small additive noise):**
+---
+> * Let additive noise of variance $`\sigma_\eta^2`$ be applied to the state update, once per single kernel step. 
+> * For small $`\sigma_\eta`$, the stationary density is well approximated by a sum of two Gaussians centred at $`\pm p`$:
+>
+> $$\rho(x) \approx \frac{1}{2} \mathcal{N}(p, \sigma_u^2) + \frac{1}{2} \mathcal{N}(-p, \sigma_u^2),$$
+>
 > * **Where:**
-> * $$\sigma_u^2 = \sigma_\eta^2 \cdot \frac{\mu(\lambda)}{1 - \mu(\lambda)}.$$
+>
+> $$\sigma_u^2 = \sigma_\eta^2 \cdot \frac{\mu(\lambda)}{1 - \mu(\lambda)}.$$
+>
 * **Numerical verification:** 
-> * (λ=3.0, σ_η=0.05, μ≈0.0277): predicted `σ_u ≈ 0.0084`; direct simulation gives `σ_u ≈ 0.0110`.
+> * ($`\lambda = 3.0`$, $`\sigma_\eta = 0.05`$, $`\mu \approx 0.0277`$): predicted $`\sigma_u \approx 0.0084`$; direct simulation gives $`\sigma_u \approx 0.0110`$.
 * **Phase slips:** 
-> *  At this noise level, roughly **10% of 40-step trajectories** undergo a genuine cycle slip — a discrete failure mode distinct from the smooth `σ_u` phase noise above, and should be quantified separately (e.g. slip rate vs. `σ_η/√μ`) for hardware VCO applications.
-> * This provides a quantitative prediction for the "phase noise" of the locked loop in hardware implementations for λ > 2.
+> * At this noise level, roughly **10% of 40-step trajectories** undergo a genuine cycle slip — a discrete failure mode distinct from the smooth $`\sigma_u`$ phase noise above, and should be quantified separately (e.g. slip rate vs. $`\sigma_\eta/\sqrt{\mu}`$) for hardware VCO applications.
+> * This provides a quantitative prediction for the "phase noise" of the locked loop in hardware implementations for $`\lambda > 2`$.
 ---
 * **Dual‑Kernel Governor – Geometric Controller & Threshold Verifier:**
-> * The dual‑kernel wrapper $(Φ_A observer + Φ_B controller)$ achieves what would normally require an integrator or high‑gain feedback loop, but without the associated windup risk.
-* **Side A (Observer):** 
+---
+> * The dual‑kernel wrapper ($`\Phi_A`$ observer + $`\Phi_B`$ controller) achieves what would normally require an integrator or high‑gain feedback loop, but without the associated windup risk.
+* **Side A (Observer):** 
 > * Tracks the mesh aggregate phase and computes an observation error.
-* **Side B (Controller):** 
-> * Mirrors Side A and adds a stress term derived from the mesh's internal strain.
+* **Side B (Controller):** 
+> * Mirrors Side A and adds a stress term derived from the mesh's internal strain.
 * **Dual coherence:** 
-> * $|arg(e^{i(Φ_A − Φ_B)})|$ acts as an intrinsic health metric—low when the system is calm, high when stressed.
-* **Adaptive λ modulation:** 
-> * The governor tightens or loosens all inner λ's simultaneously based on dual coherence and aggregate mesh stress, ranging from 0.82 (relaxed) to 0.98 (tight).
-> * The governor does not “fight” noise; it **compresses the state space** available to the mesh. 
+> * $`|\arg(e^{i(\Phi_A - \Phi_B)})|`$ acts as an intrinsic health metric—low when the system is calm, high when stressed.
+* **Adaptive $`\lambda`$ modulation:** 
+> * The governor tightens or loosens all inner $`\lambda`$'s simultaneously based on dual coherence and aggregate mesh stress, ranging from $`0.82`$ (relaxed) to $`0.98`$ (tight).
+> * The governor does not "fight" noise; it **compresses the state space** available to the mesh. 
 > * It is a **geometric controller**, not an algebraic one—a direct realisation of the **topological sink** concept.
 > * **Beyond control, the governor is a verifier.** 
 > * It independently checks the BIBO compliance of every inner node by computing the mesh aggregate and stress metrics. 
-> * If the operational signature ever diverges from $-\Delta\Delta\Omega\Delta$, the governor detects the fault and responds. 
+> * If the operational signature ever diverges from $`-\Delta\Delta\Omega\Delta`$, the governor detects the fault and responds. 
 > * This closes the verification loop—the governor does not trust the nodes; it certifies them.
 > * In the Shamir‑inspired interpretation, the governor acts as a **threshold verifier**: it reconstructs the global phase coherence from a subset of node outputs, validates each share via the Murphy Gauge, and enforces the safety policy. 
-> * No single node can prove the engine’s integrity; only the governor’s reconstruction can.
+> * No single node can prove the engine's integrity; only the governor's reconstruction can.
 ---
 * **Emergent Behaviour Under Extreme Conditions:**
-> * The following stress tests explore regimes outside the canonical operating envelope $(λ ∈ [0.85, 0.95]$, finite noise) and reveal complex dynamical behaviours that arise from the kernel’s minimal structure.
+---
+> * The following stress tests explore regimes outside the canonical operating envelope ($`\lambda \in [0.85, 0.95]`$, finite noise) and reveal complex dynamical behaviours that arise from the kernel's minimal structure.
 * **Nyquist‑Frequency Alternating Catastrophe (Bang‑Bang Modulation):**
-> * For a structured noise sequence $wₙ = (−1)ⁿ·C$ with $C ≫ π$, the state ricochets between $±π$ on every cycle:
-> * $$\Phi_{n+1} \approx (-1)^{n+1}\pi.$$
-> * The AΩ bound holds exactly, but the phase velocity becomes maximal. 
+> * For a structured noise sequence $`w_n = (-1)^n \cdot C`$ with $`C \gg \pi`$, the state ricochets between $`\pm\pi`$ on every cycle:
+>
+> $$\Phi_{n+1} \approx (-1)^{n+1}\pi.$$
+>
+> * The $`\text{A}\Omega`$ bound holds exactly, but the phase velocity becomes maximal. 
 * The kernel thus acts as a **bang‑bang modulator**, converting infinite alternating noise into a clean, bounded square‑wave phase output.
 ---
 * **Anharmonic Micro‑Damping (Cubic Friction at the Origin, canonical regime):**
+---
 > * Near the origin, the noiseless map expands to third order:
-> * $$\Phi_{n+1} \approx (1-\lambda)\Phi_n - \frac{(1-\lambda)^3}{3\pi^2}\Phi_n^3.$$
+>
+> $$\Phi_{n+1} \approx (1-\lambda)\Phi_n - \frac{(1-\lambda)^3}{3\pi^2}\Phi_n^3.$$
+>
 > * The cubic term provides an intrinsic negative friction that accelerates convergence beyond pure linear contraction. 
-* The kernel actively “cools” micro‑vibrations, a property not visible in the linear analysis.
+* The kernel actively "cools" micro‑vibrations, a property not visible in the linear analysis.
 ---
 * **Phase Eclipse in 2D Vector Extraction:**
-> * In the non‑canonical coupled‑extraction loop Φ_raw = $arg(J_x + J_y)$, if one polarization component suffers an extreme amplitude anomaly $(|J_x| ≫ |J_y|)$, the superposition simplifies to Φ_raw ≈ $arg(J_x)$.
-> * The stable axis’s phase is temporarily overwritten—an **eclipse**—until the transient passes. 
-* The AGC $(Λ_s)$ rapidly damps the coupling mass, preserving global boundedness.
 ---
-* **Inverted Feedback (Antimatter Regime, λ < 0):**
-* For negative coupling (e.g., λ = −0.85), the origin becomes an unstable repeller. 
+> * In the non‑canonical coupled‑extraction loop $`\Phi_{\text{raw}} = \arg(J_x + J_y)`$, if one polarization component suffers an extreme amplitude anomaly ($`|J_x| \gg |J_y|`$), the superposition simplifies to $`\Phi_{\text{raw}} \approx \arg(J_x)`$.
+> * The stable axis's phase is temporarily overwritten—an **eclipse**—until the transient passes. 
+* The AGC ($`\Lambda_s`$) rapidly damps the coupling mass, preserving global boundedness.
+---
+* **Inverted Feedback (Antimatter Regime, $`\lambda < 0`$):**
+---
+* For negative coupling (e.g., $`\lambda = -0.85`$), the origin becomes an unstable repeller. 
 * **The recurrence:**
-> * $$\Phi_{n+1} = \pi\tanh\!\big((1+|\lambda|)\Phi_n/\pi\big)$$
+>
+> $$\Phi_{n+1} = \pi\tanh\!\big((1+|\lambda|)\Phi_n/\pi\big)$$
+>
 > * Admits two symmetric stable fixed points:
-> * $$\Phi^* \approx \pm 0.9401\pi \approx \pm 2.954\text{ rad}.$$
-* The AΩ wall still guarantees $|\Phi| < \pi$, but the kernel reorganises into a **bistable memory cell**: 
-> * It acts as a perfect binary flip‑flop, storing a 1 or a 0 depending on which wall it hugs.
-> * This demonstrates that the kernel is not merely a stabiliser but a **universal phase primitive**—by varying λ, the same four‑line structure can serve as a filter, a modulator, or a memory cell, suggesting a complete analog/optical computing architecture built from interconnected kernel instances.
+>
+> $$\Phi^* \approx \pm 0.9401\pi \approx \pm 2.954\text{ rad}.$$
+>
+* The $`\text{A}\Omega`$ wall still guarantees $`|\Phi| < \pi`$, but the kernel reorganises into a **bistable memory cell**: 
+> * It acts as a perfect binary flip‑flop, storing a $`1`$ or a $`0`$ depending on which wall it hugs.
+> * This demonstrates that the kernel is not merely a stabiliser but a **universal phase primitive**—by varying $`\lambda`$, the same four‑line structure can serve as a filter, a modulator, or a memory cell, suggesting a complete analog/optical computing architecture built from interconnected kernel instances.
 ---
-* **λ Bifurcation Taxonomy — Dynamical Phases:**
-> * The Parameter-Mesh Robustness Sweep confirms BIBO holds for all λ, but the dynamical character of the system changes dramatically across this range. 
-> *  For the interpretation of each λ regime as a distinct lock-state (memory, stopper, regulator, oscillator), see **The Lock and Transition Note**.
-> * The following table maps the λ regimes to their fixed-point structure and dynamical behaviour:
+* **$`\lambda`$ Bifurcation Taxonomy — Dynamical Phases:**
 ---
->| λ range | Fixed Points | Dynamical Character | Application |
->|---------|--------------|---------------------|-------------|
->| **λ < 0** | Two stable (±0.94π), one unstable (0) | **Bistable memory** — the kernel acts as a flip-flop, storing 1 or 0 depending on which wall it hugs | Binary memory cell, latch, non-volatile storage |
->| **λ = 0** | One stable fixed point (0) | **Passive saturation** — no active correction; the system is a saturating map with algebraic convergence | Baseline soft limiter |
->| **0 < λ < 1** | One stable (0) | **Phase stabiliser** — exponential convergence to Φ* = 0 with contraction factor `1−λ` | **Canonical operational regime** (λ = 0.85) |
->| **λ = 1** | One stable fixed point (0) | **Principal-domain collapse** — a state already in `(-π,π)` maps to 0 in one noiseless step; an arbitrary unwrapped initial state can require one saturating step first | Diagnostic reset after confinement |
->| **1 < λ < 2** | One stable (0) | **Over-corrected stabiliser** — exponential convergence with oscillatory transients; contraction rate `1−λ` | Damped phase oscillator |
->| **λ = 2** | One stable (0) | **Algebraic convergence** — marginal stability; rate ∼ `1/√n` | Slow reset / critical damping |
->| **λ > 2** | Period-2 orbit {±p} | **Period-2 oscillator** — exponentially stable, no deterministic chaos; multiplier μ(λ) ∈ (0,1) | Clock generation / bang-bang modulator |
+> * The Parameter-Mesh Robustness Sweep confirms BIBO holds for all $`\lambda`$, but the dynamical character of the system changes dramatically across this range. 
+> * For the interpretation of each $`\lambda`$ regime as a distinct lock-state (memory, stopper, regulator, oscillator), see **The Lock and Transition Note**.
+> * The following table maps the $`\lambda`$ regimes to their fixed-point structure and dynamical behaviour:
+---
+> | $`\lambda`$ range | Fixed Points | Dynamical Character | Application |
+> | :--- | :--- | :--- | :--- |
+> | **$`\lambda < 0`$** | Two stable ($`\pm 0.94\pi`$), one unstable ($`0`$) | **Bistable memory** — the kernel acts as a flip-flop, storing $`1`$ or $`0`$ depending on which wall it hugs | Binary memory cell, latch, non-volatile storage |
+> | **$`\lambda = 0`$** | One stable fixed point ($`0`$) | **Passive saturation** — no active correction; the system is a saturating map with algebraic convergence | Baseline soft limiter |
+> | **$`0 < \lambda < 1`$** | One stable ($`0`$) | **Phase stabiliser** — exponential convergence to $`\Phi^* = 0`$ with contraction factor $`1 - \lambda`$ | **Canonical operational regime** ($`\lambda = 0.85`$) |
+> | **$`\lambda = 1`$** | One stable fixed point ($`0`$) | **Principal-domain collapse** — a state already in $`(-\pi, \pi)`$ maps to $`0`$ in one noiseless step; an arbitrary unwrapped initial state can require one saturating step first | Diagnostic reset after confinement |
+> | **$`1 < \lambda < 2`$** | One stable ($`0`$) | **Over-corrected stabiliser** — exponential convergence with oscillatory transients; contraction rate $`1 - \lambda`$ | Damped phase oscillator |
+> | **$`\lambda = 2`$** | One stable ($`0`$) | **Algebraic convergence** — marginal stability; rate $`\sim 1/\sqrt{n}`$ | Slow reset / critical damping |
+> | **$`\lambda > 2`$** | Period-2 orbit $`\{\pm p\}`$ | **Period-2 oscillator** — exponentially stable, no deterministic chaos; multiplier $`\mu(\lambda) \in (0, 1)`$ | Clock generation / bang-bang modulator |
 ---
 * **Interpretation:** 
 > * The same four-line structure implements a **complete family of dynamical systems**;
-> * By varying a single parameter λ:
-> * λ < 0: **Memory** (bistable)
-> * λ = 0: **Limiter** (passive)
-> * 0 < λ < 1: **Stabiliser** (active)
-> * λ = 1: **Critical** (exact collapse)
-> * 1 < λ < 2: **Over-corrected Stabiliser** (exponential, oscillatory)
-> * λ = 2: **Algebraic** (marginal, slow)
-> * λ > 2: **Period-2 Oscillator** (exponentially stable clock)
+> * By varying a single parameter $`\lambda`$:
+> * $`\lambda < 0`$: **Memory** (bistable)
+> * $`\lambda = 0`$: **Limiter** (passive)
+> * $`0 < \lambda < 1`$: **Stabiliser** (active)
+> * $`\lambda = 1`$: **Critical** (exact collapse)
+> * $`1 < \lambda < 2`$: **Over-corrected Stabiliser** (exponential, oscillatory)
+> * $`\lambda = 2`$: **Algebraic** (marginal, slow)
+> * $`\lambda > 2`$: **Period-2 Oscillator** (exponentially stable clock)
 * This confirms the claim that the kernel is a **universal phase primitive** — not merely a stabiliser with unusual edge cases, but a single parameterised structure whose dynamical character spans memory cell, passive clipper, stabiliser, critical oscillator, algebraic reset, and period‑2 clock generator by continuous parameter variation.
 ---
 * **Empirical Validation – Orthogonal Mesh Amplification:**
-> * Independent 12‑node orthogonal meshes, governed by a dual‑kernel wrapper (13:2 architecture), were subjected to extreme noise (uniform ±100), impulses (±100 spikes), and frequency sweeps.
+---
+> * Independent 12‑node orthogonal meshes, governed by a dual‑kernel wrapper ($`13:2`$ architecture), were subjected to extreme noise (uniform $`\pm 100`$), impulses ($`\pm 100`$ spikes), and frequency sweeps.
 * **Parameter‑Mesh Robustness Sweep:**
-> * Numerical sweeps across $λ ∈ [0, 1.5]$ and noise magnitudes up to $1000π$ confirm **zero boundary violations** $(|Φₙ| ≥ π)$ over the entire parameter space.
-> * Global BIBO is thus preserved even for $λ$ far outside the canonical $[0.85, 0.95]$ window—passive saturation $(λ = 0)$, over‑corrected regimes $(1 < λ < 2)$, period‑2 regimes $(λ > 2)$, and everything in between.
-> * The canonical window is the **optimal operational envelope** for minimising steady‑state phase variance under nominal noise, while the AΩ wall provides the ultimate containment for all other regimes.
+> * Numerical sweeps across $`\lambda \in [0, 1.5]`$ and noise magnitudes up to $`1000\pi`$ confirm **zero boundary violations** ($`|\Phi_n| \ge \pi`$) over the entire parameter space.
+> * Global BIBO is thus preserved even for $`\lambda`$ far outside the canonical $`[0.85, 0.95]`$ window—passive saturation ($`\lambda = 0`$), over‑corrected regimes ($`1 < \lambda < 2`$), period‑2 regimes ($`\lambda > 2`$), and everything in between.
+> * The canonical window is the **optimal operational envelope** for minimising steady‑state phase variance under nominal noise, while the $`\text{A}\Omega`$ wall provides the ultimate containment for all other regimes.
+---
 * **Nested BIBO — deterministic ceiling and statistical concentration (two distinct, jointly load-bearing mechanisms):** 
-> * The mesh aggregate phase remained ≤ 0.031 rad even under unbounded noise, a >100‑fold tightening of the individual kernel bound (|Φ| ≤ π). 
+---
+> * The mesh aggregate phase remained $`\le 0.031\text{ rad}`$ even under unbounded noise, a $`>100`$-fold tightening of the individual kernel bound ($`|\Phi| \le \pi`$). 
 * This tightening decomposes into two separable effects:
->   * **Deterministic ceiling (governor containment):** 
-> * The governor's two-stage containment (see Appendix: Nested Containment via Kernel Composition) sets a hard ceiling of ≈0.0314 rad on the aggregate, independent of N and independent of noise correlation across nodes. 
-> * This holds even under fully correlated noise (all nodes receiving the identical draw), verified numerically to match the theoretical (1−λ₂)π bound to five decimal places.
+---
+> * **Deterministic ceiling (governor containment):** 
+---
+> * The governor's two-stage containment (see Appendix: Nested Containment via Kernel Composition) sets a hard ceiling of $`\approx 0.0314\text{ rad}`$ on the aggregate, independent of $`N`$ and independent of noise correlation across nodes. 
+> * This holds even under fully correlated noise (all nodes receiving the identical draw), verified numerically to match the theoretical $`(1 - \lambda_2)\pi`$ bound to five decimal places.
 * **Statistical concentration (law of large numbers):** 
-> * Independently of the ceiling, when per-node noise is independent, the *typical* operating point concentrates roughly `1/√N` below the ceiling rather than sitting near it. 
-> * Verified numerically across N = 1 to 96: `std(aggregate) × √N` remains constant (≈0.031) to within simulation noise across the entire range, confirming exact `1/√N` scaling rather than an N-dependent approximation.
+> * Independently of the ceiling, when per-node noise is independent, the *typical* operating point concentrates roughly $`1/\sqrt{N}`$ below the ceiling rather than sitting near it. 
+> * Verified numerically across $`N = 1`$ to $`96`$: $`\text{std}(\text{aggregate}) \times \sqrt{N}`$ remains constant ($`\approx 0.031`$) to within simulation noise across the entire range, confirming exact $`1/\sqrt{N}`$ scaling rather than an $`N`$-dependent approximation.
 * **Effect of partial correlation:** 
-> *  Sweeping the inter-node correlation `ρ` from 0 to 1 shows the concentration effect follows the standard effective-sample-size law, `N_eff = N/(1+(N−1)ρ)`, closely matching predicted variance at both endpoints (exact at ρ=0 and ρ=1) with expected deviation in between due to the kernel's own nonlinearity distorting additive noise before aggregation. 
-> * At ρ=1, the `1/√N` concentration effect is eliminated exactly (zeroed out as a factor), reducing `N_eff` to 1, so the aggregate variance becomes that of a single kernel — not zero variance, but zero concentration reduction — because fully correlated nodes produce identical trajectories and the mesh algebraically reduces to N copies of one kernel.
-* **Exact meta-kernel identity at ρ=1:** 
-> * At full correlation, the mesh aggregate is not merely well-approximated by a single "meta-kernel" instance driven by the mean noise — it is *exactly* equal to it (correlation = 1.0000, RMSE = 0.0 in direct numerical comparison), a provable algebraic identity rather than an emergent approximation. 
->* Away from ρ=1, this identity does not hold even approximately (RMSE remains large down to ρ=0), because each node's own `arg`/`tanh` nonlinearity acts on its individual trajectory before aggregation, and `mean(f(x₁),...,f(xₙ)) ≠ f(mean(x₁,...,xₙ))` for the kernel's nonlinear map. 
-> * The mesh is therefore only reducible to a single kernel instance exactly at the fully-correlated limit; at any other correlation it is an irreducibly multi-node object even though its variance remains externally predictable via `N_eff`.
-* The individual-node bound |Φᵢ| ≤ π remains unconditional in all cases regardless of correlation. 
-> * The law of large numbers (1/√N) and the governor's adaptive λ modulation (0.82–0.98) together realise the observed stronger‑than‑classical BIBO amplification: containment supplies the unconditional ceiling; concentration determines how far below that ceiling the system typically operates, conditional on the independence of the per-node noise sources actually used in this experiment.
+> * Sweeping the inter-node correlation $`\rho`$ from $`0`$ to $`1`$ shows the concentration effect follows the standard effective-sample-size law, $`N_{\text{eff}} = N / \bigl(1 + (N - 1)\rho\bigr)`$, closely matching predicted variance at both endpoints (exact at $`\rho = 0`$ and $`\rho = 1`$) with expected deviation in between due to the kernel's own nonlinearity distorting additive noise before aggregation. 
+> * At $`\rho = 1`$, the $`1/\sqrt{N}`$ concentration effect is eliminated exactly (zeroed out as a factor), reducing $`N_{\text{eff}}`$ to $`1`$, so the aggregate variance becomes that of a single kernel — not zero variance, but zero concentration reduction — because fully correlated nodes produce identical trajectories and the mesh algebraically reduces to $`N`$ copies of one kernel.
+---
+* **Exact meta-kernel identity at $`\rho = 1`$:** 
+---
+> * At full correlation, the mesh aggregate is not merely well-approximated by a single "meta-kernel" instance driven by the mean noise — it is *exactly* equal to it (correlation $`= 1.0000`$, $`\text{RMSE} = 0.0`$ in direct numerical comparison), a provable algebraic identity rather than an emergent approximation. 
+> * Away from $`\rho = 1`$, this identity does not hold even approximately (RMSE remains large down to $`\rho = 0`$), because each node's own $`\arg`$/$`\tanh`$ nonlinearity acts on its individual trajectory before aggregation, and $`\text{mean}\bigl(f(x_1), \dots, f(x_n)\bigr) \ne f\bigl(\text{mean}(x_1, \dots, x_n)\bigr)`$ for the kernel's nonlinear map. 
+> * The mesh is therefore only reducible to a single kernel instance exactly at the fully-correlated limit; at any other correlation it is an irreducibly multi-node object even though its variance remains externally predictable via $`N_{\text{eff}}`$.
+* The individual-node bound $`|\Phi_i| \le \pi`$ remains unconditional in all cases regardless of correlation. 
+> * The law of large numbers ($`1/\sqrt{N}`$) and the governor's adaptive $`\lambda`$ modulation ($`0.82\text{--}0.98`$) together realise the observed stronger‑than‑classical BIBO amplification: containment supplies the unconditional ceiling; concentration determines how far below that ceiling the system typically operates, conditional on the independence of the per-node noise sources actually used in this experiment.
+---
 * **Markovian recovery:** 
-> * After a $±100$ impulse, the mesh aggregate returned to $<10⁻⁴ rad$ in 2 steps, with no ringing or memory.
-* **O(1) convergence depth (transient):** 
-> * Convergence time after noise cessation was independent of the initial disturbance magnitude, consistent with the noiseless contraction factor $(1−λ)$ for the canonical regime.
+---
+> * After a $`\pm 100`$ impulse, the mesh aggregate returned to $`< 10^{-4}\text{ rad}`$ in $`2`$ steps, with no ringing or memory.
+* **$`O(1)`$ convergence depth (transient):** 
+---
+> * Convergence time after noise cessation was independent of the initial disturbance magnitude, consistent with the noiseless contraction factor $`(1 - \lambda)`$ for the canonical regime.
+---
 * **Murphy Gauge operationalised:** 
+---
 > * The governor’s dual coherence and aggregate stress provided real‑time, intrinsic health metrics—no external sensors required.
 * **Orthogonal vs. coupled:** 
 > * Lateral coupling between nodes degraded performance; the orthogonal design preserved local BIBO and maximised collective stability, confirming that the “recursive stability mesh” applies to uncoupled cascades.
+---
 * **Wrapper Architecture:**
+---
 > * The +1 governor is an external, orthogonal containment wrapper. 
 > * It observes the mesh aggregate without participating in internal node coupling, applying a meta‑BIBO envelope that tightens the collective bound regardless of the internal mesh topology (orthogonal, coupled, or otherwise), provided each internal node satisfies local BIBO.
 > * This wrapper is itself a reusable primitive—a dual‑kernel closed containment loop—and can be nested fractally to create a hierarchy of orthogonal containment shells.
 ---
 * **Acquisition Time & Locking Characterization — Type-0 Controller Analysis:**
-* **Theorem (O(1) Acquisition Time):** 
-> * For any initial condition $Φ₀ ∈ ℝ$ and any tolerance $ε > 0$, the number of iterations $N(ε, Φ₀)$ required to achieve $|Φ_n| < ε$ in the noiseless canonical kernel satisfies $N(ε, Φ₀) ≤ N_max(ε) < ∞$, where $N_max$ depends only on $ε$, not on $Φ₀$.
+---
+* **Theorem ($`O(1)`$ Acquisition Time):** 
+> * For any initial condition $`\Phi_0 \in \mathbb{R}`$ and any tolerance $`\varepsilon > 0`$, the number of iterations $`N(\varepsilon, \Phi_0)`$ required to achieve $`|\Phi_n| < \varepsilon`$ in the noiseless canonical kernel satisfies $`N(\varepsilon, \Phi_0) \le N_{\max}(\varepsilon) < \infty`$, where $`N_{\max}`$ depends only on $`\varepsilon`$, not on $`\Phi_0`$.
 * **Proof:** 
-> * Stage 1 projects any $Φ₀$ into $[−π, π]$ in one step. 
-> * Stage 2 contracts geometrically: $|Φ_n| ≤ π·(0.15)^(n−1)$. 
-> * Solving for $n$ gives $n > 1 + log(ε/π)/log(0.15)$, independent of $Φ₀$.
+> * Stage 1 projects any $`\Phi_0`$ into $`[-\pi, \pi]`$ in one step. 
+> * Stage 2 contracts geometrically: $`|\Phi_n| \le \pi \cdot (0.15)^{n-1}`$. 
+> * Solving for $`n`$ gives $`n > 1 + \log(\varepsilon/\pi)/\log(0.15)`$, independent of $`\Phi_0`$.
 * **Comparison to PLL:** 
 > * Traditional PLL acquisition time depends on initial frequency offset, loop bandwidth, and damping factor. 
 > * The kernel's acquisition time is **independent of initial condition magnitude** — a structural property of the topological sink, not a tuned parameter.
 * **"Locking range":** 
-> * The kernel's locking range is ALL of $ℝ$. 
-> * Every initial condition converges to $Φ* = 0$ (noiseless, λ<2) or to the period‑2 orbit (noiseless, λ>2) or to the stationary distribution (noisy). 
+> * The kernel's locking range is ALL of $`\mathbb{R}`$. 
+> * Every initial condition converges to $`\Phi^* = 0`$ (noiseless, $`\lambda < 2`$) or to the period‑2 orbit (noiseless, $`\lambda > 2`$) or to the stationary distribution (noisy). 
 > * There is no finite pull-in range.
 * **"Locking" under drift:** 
-> * The kernel is a Type-0 proportional controller, not a Type-1 (integrating) controller like a PLL. Under constant drift $w_n = C$:
-> * The kernel settles to $Φ* ≈ (1−λ)/λ · C = 3/17 · C ≈ 0.176·C$ (linear regime, C < ~2)
-> * The kernel saturates to $|Φ*| ≈ π$ for large $C$ (nonlinear regime, C > ~2)
+> * The kernel is a Type-0 proportional controller, not a Type-1 (integrating) controller like a PLL. Under constant drift $`w_n = C`$:
+> * The kernel settles to $`\Phi^* \approx \bigl((1-\lambda)/\lambda\bigr) \cdot C = \frac{3}{17} C \approx 0.176 \cdot C`$ (linear regime, $`C < {\sim}2`$)
+> * The kernel saturates to $`|\Phi^*| \approx \pi`$ for large $`C`$ (nonlinear regime, $`C > {\sim}2`$)
 > * There is **no frequency tracking** — the kernel cannot accumulate and cancel persistent bias. 
 * This is the deliberate trade-off for wind-up immunity.
 ---
 * **Numerical verification of steady-state offset:**
 ---
-> | C | Φ* (actual) | Φ* (linear) | Regime |
-> |---|-------------|-------------|--------|
-> | 0.1 | 0.0176 | 0.0176 | linear ✓ |
-> | 0.5 | 0.0882 | 0.0882 | linear ✓ |
-> | 1.0 | 0.1763 | 0.1765 | linear ✓ |
-> | 2.0 | 0.3512 | 0.3529 | linear ✓ |
-> | 5.0 | 3.0458 | 0.8824 | saturate |
-> | 10.0 | 3.1396 | 1.7647 | saturate |
+> | $`C`$ | $`\Phi^*`$ (actual) | $`\Phi^*`$ (linear) | Regime |
+> | :--- | :--- | :--- | :--- |
+> | $`0.1`$ | $`0.0176`$ | $`0.0176`$ | linear ✓ |
+> | $`0.5`$ | $`0.0882`$ | $`0.0882`$ | linear ✓ |
+> | $`1.0`$ | $`0.1763`$ | $`0.1765`$ | linear ✓ |
+> | $`2.0`$ | $`0.3512`$ | $`0.3529`$ | linear ✓ |
+> | $`5.0`$ | $`3.0458`$ | $`0.8824`$ | saturate |
+> | $`10.0`$ | $`3.1396`$ | $`1.7647`$ | saturate |
 ---
-> * The linear approximation breaks down for C > ~2 because the tanh saturates. The actual Φ* is always bounded by π.
+> * The linear approximation breaks down for $`C > {\sim}2`$ because the $`\tanh`$ saturates. The actual $`\Phi^*`$ is always bounded by $`\pi`$.
 ---
 * **Lyapunov Stability Under Arbitrary Noise (Out‑of‑Bound Projection):**
-> * For any state with |Φₙ| > π, the kernel guarantees |Φₙ₊₁| < π (strict), hence
-> * ΔV = Φₙ₊₁² – Φₙ² < π² – Φₙ² < 0.
-> * This provides a strict Lyapunov decrease for **all** excursions outside the invariant interval, independent of the noise wₙ.
-> * The system therefore projects any out‑of‑bound state back into [–π, π] in a **single step**, even under catastrophic noise—a global, noise‑independent stability property that complements the noiseless contraction inside the interval.
+---
+> * For any state with $`|\Phi_n| > \pi`$, the kernel guarantees $`|\Phi_{n+1}| < \pi`$ (strict), hence
+> * $`\Delta V = \Phi_{n+1}^2 - \Phi_n^2 < \pi^2 - \Phi_n^2 < 0`$.
+> * This provides a strict Lyapunov decrease for **all** excursions outside the invariant interval, independent of the noise $`w_n`$.
+> * The system therefore projects any out‑of‑bound state back into $`[-\pi, \pi]`$ in a **single step**, even under catastrophic noise—a global, noise‑independent stability property that complements the noiseless contraction inside the interval.
 ---
 * **(Lyapunov Stability Under Arbitrary Noise) Out‑of‑Bound Projection Verification — Strict Contraction Under Arbitrary Noise:**
-> * Let Φₙ = 10 (outside the invariant interval) and wₙ = 1000 (catastrophic noise):
-> * Φ_p = 10 + 1000 = 1010.
-> * δ = arg(e^{i·1010}) ≈ −1.594 (principal value extraction).
-> * Φ_pp = 1010 − λ·(−1.594) = 1010 + 1.355 ≈ 1011.355.
-> * Φₙ₊₁ = π·tanh(1011.355/π) ≈ π·tanh(321.97) ≈ π (to machine precision).
-> * Strict inequality: |Φₙ₊₁| ≈ π < 10 = |Φₙ|.
-> * Lyapunov decrease: ΔV = Φₙ₊₁² − Φₙ² ≈ π² − 100 = 9.87 − 100 = −90.13 < 0.
-> * The state is projected into [−π, π] in a single step regardless of noise magnitude, and the energy function V = Φ² decreases strictly for all excursions outside the invariant interval. 
-> * This holds for any |Φₙ| > π and any wₙ ∈ ℝ by the AΩ saturation property |tanh(x)| ≤ 1.
 ---
-* **Stochastic Convergence — Uniform Ergodicity Under Persistent Noise (Full Proof)**
+> * Let $`\Phi_n = 10`$ (outside the invariant interval) and $`w_n = 1000`$ (catastrophic noise):
+> * $`\Phi_p = 10 + 1000 = 1010`$.
+> * $`\delta = \arg(e^{i \cdot 1010}) \approx -1.594`$ (principal value extraction).
+> * $`\Phi_{pp} = 1010 - \lambda \cdot (-1.594) = 1010 + 1.355 \approx 1011.355`$.
+> * $`\Phi_{n+1} = \pi \cdot \tanh(1011.355/\pi) \approx \pi \cdot \tanh(321.97) \approx \pi`$ (to machine precision).
+> * Strict inequality: $`|\Phi_{n+1}| \approx \pi < 10 = |\Phi_n|`$.
+> * Lyapunov decrease: $`\Delta V = \Phi_{n+1}^2 - \Phi_n^2 \approx \pi^2 - 100 = 9.87 - 100 = -90.13 < 0`$.
+> * The state is projected into $`[-\pi, \pi]`$ in a single step regardless of noise magnitude, and the energy function $`V = \Phi^2`$ decreases strictly for all excursions outside the invariant interval. 
+> * This holds for any $`|\Phi_n| > \pi`$ and any $`w_n \in \mathbb{R}`$ by the $`\text{A}\Omega`$ saturation property $`|\tanh(x)| \le 1`$.
+---
+* **Stochastic Convergence — Uniform Ergodicity Under Persistent Noise:**
+---
 * **Theorem (Uniform Ergodicity, Canonical Regime).** 
-> * Let $\{w_n\}$ be i.i.d. random variables with a probability density function $p(w)$ that is **strictly positive everywhere on $\mathbb{R}$** and continuous (e.g., Gaussian noise $\mathcal{N}(0, \sigma^2)$). Fix $\lambda \in (0, 1)$ (the canonical contracting regime).
-> * Then the discrete-time Markov chain $\{\Phi_n\}$ on the compact state space $S = [-\pi, \pi]$, defined by the 4-line kernel:
-> * $$\Phi_{n+1} = T(\Phi_n, w_n) = \pi \tanh\left(\frac{\Phi_n + w_n - \lambda \arg(e^{i(\Phi_n + w_n)})}{\pi}\right)$$
+> * Let $`\{w_n\}`$ be i.i.d. random variables with a probability density function $`p(w)`$ that is **strictly positive everywhere on $`\mathbb{R}`$** and continuous (e.g., Gaussian noise $`\mathcal{N}(0, \sigma^2)`$). Fix $`\lambda \in (0, 1)`$ (the canonical contracting regime).
+> * Then the discrete-time Markov chain $`\{\Phi_n\}`$ on the compact state space $`S = [-\pi, \pi]`$, defined by the 4-line kernel:
+>
+> $$\Phi_{n+1} = T(\Phi_n, w_n) = \pi \tanh\left(\frac{\Phi_n + w_n - \lambda \arg(e^{i(\Phi_n + w_n)})}{\pi}\right)$$
+>
 > * is **uniformly ergodic**. 
-* There exists a unique invariant probability measure $\pi_*$ and constants $C > 0$, $\rho \in (0,1)$ such that for all $\Phi_0 \in S$ and all $n \ge 0$:
-> * $$\sup_{|f| \le 1} \left| \mathbb{E}[f(\Phi_n) \mid \Phi_0] - \int_{-\pi}^\pi f(y) \, d\pi_*(y) \right| \le C \cdot \rho^n.$$
+* There exists a unique invariant probability measure $`\pi_*`$ and constants $`C > 0`$, $`\rho \in (0, 1)`$ such that for all $`\Phi_0 \in S`$ and all $`n \ge 0`$:
+>
+> $$\sup_{|f| \le 1} \left| \mathbb{E}[f(\Phi_n) \mid \Phi_0] - \int_{-\pi}^\pi f(y) \, d\pi_*(y) \right| \le C \cdot \rho^n.$$
+>
 * **Proof.**
 * **Step 1: Compactness and Phase Contraction.**
-> * The state space $S = [-\pi, \pi]$ is compact. 
-> * For any pre-update sum $u = x + w \in (-\pi, \pi)$, $\arg(e^{iu}) = u$ identically, giving the local map:
-> * $$F(u) = \pi \tanh\left(\frac{(1-\lambda)u}{\pi}\right).$$
-> * At the branch cut $u \equiv \pi \pmod{2\pi}$, the limits from the left and right satisfy:
-> * $$\lim_{u \uparrow \pi} (u - \lambda \arg(e^{iu})) = (1-\lambda)\pi < \pi, \qquad \lim_{u \downarrow -\pi} (u - \lambda \arg(e^{iu})) = -(1-\lambda)\pi > -\pi.$$
+> * The state space $`S = [-\pi, \pi]`$ is compact. 
+> * For any pre-update sum $`u = x + w \in (-\pi, \pi)`$, $`\arg(e^{iu}) = u`$ identically, giving the local map:
+>
+> $$F(u) = \pi \tanh\left(\frac{(1-\lambda)u}{\pi}\right).$$
+>
+> * At the branch cut $`u \equiv \pi \pmod{2\pi}`$, the limits from the left and right satisfy:
+>
+> $$\lim_{u \uparrow \pi} (u - \lambda \arg(e^{iu})) = (1-\lambda)\pi < \pi, \qquad \lim_{u \downarrow -\pi} (u - \lambda \arg(e^{iu})) = -(1-\lambda)\pi > -\pi.$$
+>
 > * Thus, the noiseless vector field points strictly inward toward the origin; the branch cut is **repelling**, preventing phase trajectories from accumulating at the discontinuity.
 * **Step 2: Construction of the Regular Noise Set Away from Branch Cuts.**
-> * Choose $\eta \in (0, \pi(1-\lambda))$. 
-> * For each initial state $x \in [-\pi, \pi]$, define the $x$-dependent admissible noise set:
-> * $$W_\eta(x) = \left\{ w \in [-\pi, \pi] : |x + w| \le \pi - \eta \right\}.$$
-> * Since $x \in [-\pi, \pi]$, the central noise value:
->   * $$w^*(x) = -x \in [-\pi, \pi]$$ 
->   * always satisfies $x + w^*(x) = 0$. 
-> * The set $W_\eta(x)$ is a closed, non-empty interval centered at $-x$ of uniform length $|W_\eta(x)| = 2(\pi - \eta) > 0$ for all $x \in S$.
-> * On $W_\eta(x)$, the composition is strictly smooth ($C^\infty$) and contains no branch cuts.
+> * Choose $`\eta \in (0, \pi(1-\lambda))`$. 
+> * For each initial state $`x \in [-\pi, \pi]`$, define the $`x`$-dependent admissible noise set:
+>
+> $$W_\eta(x) = \{ w \in [-\pi, \pi] : |x + w| \le \pi - \eta \}.$$
+>
+> * Since $`x \in [-\pi, \pi]`$, the central noise value:
+>
+> $$w^*(x) = -x \in [-\pi, \pi]$$
+>
+> * always satisfies $`x + w^*(x) = 0`$. 
+> * The set $`W_\eta(x)`$ is a closed, non-empty interval centered at $`-x`$ of uniform length $`|W_\eta(x)| = 2(\pi - \eta) > 0`$ for all $`x \in S`$.
+> * On $`W_\eta(x)`$, the composition is strictly smooth ($`C^\infty`$) and contains no branch cuts.
 * **Step 3: Uniformly Non-Singular Jacobian on the Regular Set.**
-> * For all $w \in W_\eta(x)$, the partial derivative $\frac{\partial T}{\partial w}$ is continuous and strictly positive:
-> * $$\frac{\partial T}{\partial w}(x, w) = (1-\lambda) \, \text{sech}^2\left(\frac{(1-\lambda)(x+w)}{\pi}\right).$$
-> * Since $|x+w| \le \pi - \eta < \pi$, the argument inside $\text{sech}$ is strictly bounded in magnitude by $1-\lambda < 1$.
-> * Hence, there exist uniform bounds $0 < J_{\min} \le \frac{\partial T}{\partial w} \le J_{\max} < \infty$:
-> * $$J_{\min} = (1-\lambda)\,\text{sech}^2(1-\lambda) > 0, \qquad J_{\max} = 1-\lambda < 1.$$
-> * Consequently, the map $w \mapsto T(x, w)$ is a strict $C^1$-diffeomorphism from $W_\eta(x)$ onto its image interval $I(x) = T(x, W_\eta(x))$.
+> * For all $`w \in W_\eta(x)`$, the partial derivative $`\frac{\partial T}{\partial w}`$ is continuous and strictly positive:
+>
+> $$\frac{\partial T}{\partial w}(x, w) = (1-\lambda) \, \text{sech}^2\left(\frac{(1-\lambda)(x+w)}{\pi}\right).$$
+>
+> * Since $`|x+w| \le \pi - \eta < \pi`$, the argument inside $`\text{sech}`$ is strictly bounded in magnitude by $`1-\lambda < 1`$.
+> * Hence, there exist uniform bounds $`0 < J_{\min} \le \frac{\partial T}{\partial w} \le J_{\max} < \infty`$:
+>
+> $$J_{\min} = (1-\lambda)\,\text{sech}^2(1-\lambda) > 0, \qquad J_{\max} = 1-\lambda < 1.$$
+>
+> * Consequently, the map $`w \mapsto T(x, w)`$ is a strict $`C^1`$-diffeomorphism from $`W_\eta(x)`$ onto its image interval $`I(x) = T(x, W_\eta(x))`$.
 * **Step 4: Minorisation (Doeblin Condition).**
-> * For any $x \in S$, $T(x, -x) = 0$. 
-> * By the Mean Value Theorem and the uniform Jacobian bound $J_{\min}$, the image $I(x)$ contains the universal neighborhood $A = [-\delta_0, \delta_0]$, where:
-> * $$\delta_0 = \pi \tanh\left(\frac{(1-\lambda)(\pi - \eta)}{\pi}\right) > 0.$$
-> * Since the noise density $p(w)$ is continuous and strictly positive everywhere, let $m = \min_{w \in [-\pi, \pi]} p(w) > 0$.
-> * For any Borel subset $B \subseteq A$, change of variables via the inverse map $w = T^{-1}(x, y)$ yields:
-> * $$P(x, B) = \int_{\{w : T(x,w) \in B\}} p(w)\,dw \ge \int_{B \cap I(x)} p(w(x,y)) \left|\frac{\partial T}{\partial w}\right|^{-1} dy \ge \frac{m}{J_{\max}} \text{Leb}(B).$$
-> * Defining the normalized uniform probability measure $\nu(B) = \frac{\text{Leb}(B \cap A)}{2\delta_0}$ and $\epsilon = \frac{2 m \delta_0}{J_{\max}} > 0$:
-> * $$P(x, B) \ge \epsilon \cdot \nu(B) \quad \text{for all } x \in S \text{ and all measurable } B \subseteq S.$$
+> * For any $`x \in S`$, $`T(x, -x) = 0`$. 
+> * By the Mean Value Theorem and the uniform Jacobian bound $`J_{\min}`$, the image $`I(x)`$ contains the universal neighborhood $`A = [-\delta_0, \delta_0]`$, where:
+>
+> $$\delta_0 = \pi \tanh\left(\frac{(1-\lambda)(\pi - \eta)}{\pi}\right) > 0.$$
+>
+> * Since the noise density $`p(w)`$ is continuous and strictly positive everywhere, let $`m = \min_{w \in [-\pi, \pi]} p(w) > 0`$.
+> * For any Borel subset $`B \subseteq A`$, change of variables via the inverse map $`w = T^{-1}(x, y)`$ yields:
+>
+> $$P(x, B) = \int_{\{w : T(x,w) \in B\}} p(w)\,dw \ge \int_{B \cap I(x)} p(w(x,y)) \left|\frac{\partial T}{\partial w}\right|^{-1} dy \ge \frac{m}{J_{\max}} \text{Leb}(B).$$
+>
+> * Defining the normalized uniform probability measure $`\nu(B) = \frac{\text{Leb}(B \cap A)}{2\delta_0}`$ and $`\epsilon = \frac{2 m \delta_0}{J_{\max}} > 0`$:
+>
+> $$P(x, B) \ge \epsilon \cdot \nu(B) \quad \text{for all } x \in S \text{ and all measurable } B \subseteq S.$$
+>
 * **Step 5: Uniform Ergodicity by Meyn–Tweedie.**
-> * The state space $S = [-\pi, \pi]$ is a compact small set satisfying the 1-step Doeblin condition with minorising measure $\nu$ and coefficient $\epsilon > 0$.
-> * By the Meyn–Tweedie Theorem (Markov Chains and Stochastic Stability, Theorem 16.0.2), the chain possesses a unique invariant distribution $\pi_*$, and converges uniformly in total variation:
-> * $$\sup_{x \in S} \|P^n(x, \cdot) - \pi_*\|_{TV} \le (1 - \epsilon)^n.$$
-> * This establishes geometric uniform ergodicity with $C = 1$ and $\rho = 1 - \epsilon < 1$. $\blacksquare$
+> * The state space $`S = [-\pi, \pi]`$ is a compact small set satisfying the 1-step Doeblin condition with minorising measure $`\nu`$ and coefficient $`\epsilon > 0`$.
+> * By the Meyn–Tweedie Theorem (Markov Chains and Stochastic Stability, Theorem 16.0.2), the chain possesses a unique invariant distribution $`\pi_*`$, and converges uniformly in total variation:
+>
+> $$\sup_{x \in S} \|P^n(x, \cdot) - \pi_*\|_{TV} \le (1 - \epsilon)^n.$$
+>
+> * This establishes geometric uniform ergodicity with $`C = 1`$ and $`\rho = 1 - \epsilon < 1`$. $`\blacksquare`$
 ---
-* **Numerical verification (Gaussian noise, σ = 1.0):** 
-> * After burn-in (2×10⁴ steps), the sample distribution is stationary across multiple random seeds (mean ≈ −0.001 to 0.000, std ≈ 0.23–0.25, max |Φ| ≈ 3.02–3.03 < π). 
+* **Numerical verification (Gaussian noise, $`\sigma = 1.0`$):** 
+---
+> * After burn-in ($`2 \times 10^4`$ steps), the sample distribution is stationary across multiple random seeds (mean $`\approx -0.001`$ to $`0.000`$, std $`\approx 0.23\text{--}0.25`$, max $`|\Phi| \approx 3.02\text{--}3.03 < \pi`$). 
 > * The stationary distribution is sharply peaked at the origin with exponential tails.
 ---
 * **Self‑Dealing Threshold Architecture:**
+---
 > * The Polyrifringence Engine is a **self‑dealing threshold scheme**. 
 > * Traditional secret sharing requires a dealer to distribute shares. 
-> * Here, the “secret”—global phase coherence—is dynamically generated by the interacting kernels themselves. 
+> * Here, the "secret"—global phase coherence—is dynamically generated by the interacting kernels themselves. 
 > * Each kernel output serves as both a generator of the secret and a bearer of a share.
 ---
 * Verification is emergent: 
+---
 > * No single kernel carries the full signature, yet the governor can reconstruct it from the mesh aggregate. 
 > * The Murphy Gauge validates each share before reconstruction. 
-> * The adaptive λ modulation adjusts the effective threshold—demanding high coherence when calm, relaxing when stressed.
+> * The adaptive $`\lambda`$ modulation adjusts the effective threshold—demanding high coherence when calm, relaxing when stressed.
 > * This yields intrinsic redundancy, graceful degradation, and a holographic integrity property where partial system failure is automatically compensated by the surviving nodes.
 ---
 ### LINGUISTIC PROOF—(Plain English)
@@ -1884,7 +2041,7 @@ $$
 >| **ΔΩ BLOCK** (IQ Manifold) | $\delta_n = \arg(e^{i\Phi_{p,n}})$ | Quadrature mixer + phase detector | ~25 Tx | Electrical (quadrature voltage) | #00f0ff (Bright Cyan) |
 >| **λ-MODULATOR** (EOM Shifter) | $\Phi_{pp,n} = \Phi_{p,n} - \lambda \cdot \delta_n$ | Gilbert-cell analog multiplier + EOM phase shifter | ~18 Tx | Optical (phase-modulated) | #ff007b (Magenta) |
 >| **AΩ CLOSURE** (Saturable Pair) | $\Phi_{n+1} = \pi \cdot \tanh\left(\Phi_{pp,n}/\pi\right)$ | Differential transconductance pair (tanh I-V) | ~2 Tx | Optical (saturated phase) | #10b981 (Emerald) |
->| **MURPHY GAUGE** (Stress Output) | $\text{Stress} = \operatorname{abs}(\Phi_{pp,n} - \Phi_{n+1})$ | Window comparator + absolute-difference amplifier | ~14 Tx | Electrical (stress voltage) | #a855f7 (Purple) |
+>| **MURPHY GAUGE** (Stress Output) | $`\text{Stress} = \mathrm{abs}(\Phi_{pp,n} - \Phi_{n+1})`$ | Window comparator + absolute-difference amplifier | ~14 Tx | Electrical (stress voltage) | #a855f7 (Purple) |
 >| **External Governor Port** | $\lambda \in [0.82, 0.98]$ (adaptive) | Off-chip DAC / bias tee (adaptive control) | N/A (external) | Electrical (bias current) | #38bdf8 (Cyan dashed) |
 >| **Feedback Loop** (Recursive) | $\Phi_{n+1} \to \Phi_n$ (delay-1) | Waveguide delay line (optical) or latch (electrical) | N/A (passive routing) | Optical (recirculating) | #ff007b (Magenta dashed) |
 >| **TOTAL** | | | ~74 Tx | | |
@@ -2877,58 +3034,72 @@ J_out = np.array([np.cos(Φ_final), np.sin(Φ_final)], dtype=complex)
 ---
 ### SYMBOLIC PROOF: Two‑Stage Kernel Composition
 ---
-* **Stage 1 – Base Kernel (any finite λ₁)**
+* **Stage 1 – Base Kernel (any finite $`\lambda_1`$)**
 > * The 4‑line kernel:
-> * _1. Φ_p = Φ + w_
-> * _2. δ = arg(e^(iΦ_p))_
-> * _3. Φ_pp = Φ_p − λ₁·δ_
-> * _4. Φ₁ = π·tanh(Φ_pp / π)_
-> * **Satisfies |Φ₁| ≤ π for all Φ ∈ ℝ, all w ∈ ℝ, all n ∈ ℕ, and all finite λ₁,** by the AΩ saturation property |tanh(x)| ≤ 1.
-> * **This is the base BIBO theorem. It requires no additional assumptions on λ₁.**
+>   1. $`\Phi_p = \Phi + w`$
+>   2. $`\delta = \arg(e^{i\Phi_p})`$
+>   3. $`\Phi_{pp} = \Phi_p - \lambda_1 \cdot \delta`$
+>   4. $`\Phi_1 = \pi \cdot \tanh(\Phi_{pp} / \pi)`$
+> * **Satisfies $`|\Phi_1| \le \pi`$ for all $`\Phi \in \mathbb{R}`$, all $`w \in \mathbb{R}`$, all $`n \in \mathbb{N}`$, and all finite $`\lambda_1`$,** by the $`\text{A}\Omega`$ saturation property $`|\tanh(x)| \le 1`$.
+> * **This is the base BIBO theorem. It requires no additional assumptions on $`\lambda_1`$.**
 ---
-* **Stage 2 – Containment Kernel (λ₂ = 0.99)**
-> * **Given** that the output Φ₁ of Stage 1 satisfies |Φ₁| ≤ π.
-> * **Apply** the same 4‑line kernel a second time, now with **zero noise** (w = 0) and coupling λ₂ = 0.99:
-> * _1. Φ_p' = Φ₁ + 0_
-> * _2. δ' = arg(e^(iΦ_p'))_
-> * _3. Φ_pp' = Φ_p' − λ₂·δ'_
-> * _4. Φ₂ = π·tanh(Φ_pp' / π)_
-> * **Because** |Φ₁| ≤ π, Lemma 1 (below) gives δ' = Φ₁, so
-> * $$Φ₂ = π·tanh\!\left(\frac{(1-λ₂)·Φ₁}{π}\right)$$
-> * **Using** the inequality |tanh(x)| ≤ |x| (Lemma 2), we obtain
-> * $$|Φ₂| ≤ (1-λ₂)·|Φ₁| ≤ (1-λ₂)·π$$
-> * **With λ₂ = 0.99, this yields |Φ₂| ≤ 0.01·π ≈ 0.0314 rad.**
+* **Stage 2 – Containment Kernel ($`\lambda_2 = 0.99`$)**
+> * **Given** that the output $`\Phi_1`$ of Stage 1 satisfies $`|\Phi_1| \le \pi`$.
+> * **Apply** the same 4‑line kernel a second time, now with **zero noise** ($`w = 0`$) and coupling $`\lambda_2 = 0.99`$:
+>   1. $`\Phi_p' = \Phi_1 + 0`$
+>   2. $`\delta' = \arg(e^{i\Phi_p'})`$
+>   3. $`\Phi_{pp}' = \Phi_p' - \lambda_2 \cdot \delta'`$
+>   4. $`\Phi_2 = \pi \cdot \tanh(\Phi_{pp}' / \pi)`$
+> * **Because** $`|\Phi_1| \le \pi`$, Lemma 1 (below) gives $`\delta' = \Phi_1`$, so
+>
+> $$\Phi_2 = \pi \cdot \tanh\!\left(\frac{(1-\lambda_2) \cdot \Phi_1}{\pi}\right)$$
+>
+> * **Using** the inequality $`|\tanh(x)| \le |x|`$ (Lemma 2), we obtain
+>
+> $$|\Phi_2| \le (1-\lambda_2) \cdot |\Phi_1| \le (1-\lambda_2) \cdot \pi$$
+>
+> * **With $`\lambda_2 = 0.99`$, this yields $`|\Phi_2| \le 0.01 \cdot \pi \approx 0.0314\text{ rad}`$.**
 ---
-* **Lemma 1 (Principal Branch Identity):** 
-> * For all x ∈ [−π, π]:
-> * $$\arg(e^{ix}) = x$$
+* **Lemma 1 (Principal Branch Identity):** 
+> * For all $`x \in [-\pi, \pi]`$:
+>
+> $$\arg(e^{ix}) = x$$
+>
 * **Proof:** 
-> * The complex exponential e^{ix} maps [−π, π] bijectively onto the unit circle S¹. 
-> * The principal value arg returns the unique angle in (−π, π] whose exponential equals the input. 
-> * For x ∈ [−π, π], this is exactly x. 
+> * The complex exponential $`e^{ix}`$ maps $`[-\pi, \pi]`$ bijectively onto the unit circle $`S^1`$. 
+> * The principal value $`\arg`$ returns the unique angle in $`(-\pi, \pi]`$ whose exponential equals the input. 
+> * For $`x \in [-\pi, \pi]`$, this is exactly $`x`$. 
 * **Q.E.D.**
-> *  —ΔΔΩΔ
+> * —ΔΔΩΔ
 ---
-* **Lemma 2 (Tanh Contraction):** 
-> * For all real y,
-> * $$|\tanh(y)| \le |y|$$
-> * With strict inequality for all y ≠ 0.
+* **Lemma 2 (Tanh Contraction):** 
+> * For all real $`y`$,
+>
+> $$|\tanh(y)| \le |y|$$
+>
+> * With strict inequality for all $`y \ne 0`$.
 * **Proof:** 
-> * Since tanh is odd, it suffices to prove the inequality for y > 0. 
+> * Since $`\tanh`$ is odd, it suffices to prove the inequality for $`y > 0`$. 
 > * The hyperbolic tangent has the integral representation:
-> * $$\tanh(y) = \int_0^y \operatorname{sech}^2(t)\,dt$$
-> * Because sech²(t) = 1/cosh²(t) and cosh(t) > 1 for all t ≠ 0, we have sech²(t) < 1 for all t ≠ 0. 
+>
+> $$\tanh(y) = \int_0^y \mathrm{sech}^2(t)\,dt$$
+>
+> * Because $`\mathrm{sech}^2(t) = 1/\cosh^2(t)`$ and $`\cosh(t) > 1`$ for all $`t \ne 0`$, we have $`\mathrm{sech}^2(t) < 1`$ for all $`t \ne 0`$. 
 * **Therefore:**
-> * $$\tanh(y) = \int_0^y \operatorname{sech}^2(t)\,dt < \int_0^y 1\,dt = y$$
-> * For y < 0, oddness gives tanh(y) = −tanh(−y) > −(−y) = y, and |tanh(y)| < |y| follows. 
-> * At y = 0, equality holds. 
+>
+> $$\tanh(y) = \int_0^y \mathrm{sech}^2(t)\,dt < \int_0^y 1\,dt = y$$
+>
+> * For $`y < 0`$, oddness gives $`\tanh(y) = -\tanh(-y) > -(-y) = y`$, and $`|\tanh(y)| < |y|`$ follows. 
+> * At $`y = 0`$, equality holds. 
 * **Q.E.D.**
-> *  —ΔΔΩΔ
+> * —ΔΔΩΔ
 ---
-* **Corollary (Deterministic 100× Tightening):** 
-> * For the two‑stage composition with any finite λ₁ and λ₂ = 0.99:
-> * $$|\Phi_{\text{final}}| \le 0.01·\pi \approx 0.0314 \text{ rad}$$
-> * **This bound holds for all initial states Φ ∈ ℝ and all noise sequences {wₙ},** because Stage 1 guarantees |Φ₁| ≤ π regardless of input, and Stage 2 contracts any input in [−π, π] by a factor of (1−λ₂) = 0.01.
+* **Corollary (Deterministic $`100\times`$ Tightening):** 
+> * For the two‑stage composition with any finite $`\lambda_1`$ and $`\lambda_2 = 0.99`$:
+>
+> $$|\Phi_{\text{final}}| \le 0.01 \cdot \pi \approx 0.0314\text{ rad}$$
+>
+> * **This bound holds for all initial states $`\Phi \in \mathbb{R}`$ and all noise sequences $`\{w_n\}`$,** because Stage 1 guarantees $`|\Phi_1| \le \pi`$ regardless of input, and Stage 2 contracts any input in $`[-\pi, \pi]`$ by a factor of $`(1-\lambda_2) = 0.01`$.
 ---
 ### SYMBOLIC PROOF: Two‑Stage Kernel Composition Remarks
 ---
@@ -4024,6 +4195,7 @@ Mouth (Δ₁) → Neck (ΔΩ) → Body (Δ₃) → Throat (AΩ) → Mouth (reope
 > * The **Dynamic Gabriel's Horn** exhibits the same structural paradox: each local transformation is well-defined, while the complete object cannot be understood as a single static Euclidean surface because the kernel continuously changes the phase-space regime in which the state is represented.
 ---
 * **Each line is locally consistent:**
+
 $$
 \Delta_1
 \rightarrow
@@ -4033,11 +4205,13 @@ $$
 \rightarrow
 A_\Omega
 $$
+
 * `Δ₁` observes, `ΔΩ` localises, `Δ₃` corrects, and `AΩ` constrains. Each operation is well-defined within its own domain.
 * **The loop is globally impossible when interpreted as a static object:** 
 > * The four lines form a closed cycle that appears to map an infinite surface to finite volume while repeatedly moving the state between distinct coordinate/topological regimes.
 ---
 * The kernel does not remain in one phase space:
+
 $$
 \boxed{
 \mathbb R
@@ -4051,6 +4225,7 @@ S^1
 \tanh\text{ compactification}
 }
 $$
+
 ---
 * The system repeatedly moves between:
 > * 1. **Euclidean phase space**
@@ -4063,6 +4238,7 @@ $$
 * The infinite is never statically contained.
 ---
 > * It is continuously:
+
 $$
 \boxed{
 \text{observed}
@@ -4074,19 +4250,23 @@ $$
 \text{compactified}
 }
 $$
+
 > * and then the cycle begins again.
 ---
 * The Dynamic Gabriel's Horn is therefore not a static horn whose infinite surface has somehow been placed inside finite volume. 
 > * It is the **process by which the representation repeatedly passes from unbounded to quotient to compactified form**.
+
 $$
 \boxed{
 \text{The infinite is never statically contained; it is always being compacted.}
 }
 $$
+
 * **The impossible object is possible because it is not a static object — it is a process.**
 * Its apparent contradiction exists only if the four-stage traversal is mistaken for a single frozen geometric embedding.
 ---
 * Once the object is understood as a moving map, the paradox becomes the mechanism:
+
 $$
 \boxed{
 \text{Euclidean}
@@ -4099,18 +4279,22 @@ $$
 \rightarrow\cdots
 }
 $$
+
 * This aligns with the **Curry–Howard correspondence** established elsewhere in the corpus: the kernel is a **program that is its own proof**, and the impossible paradox is resolved not by constructing a static object, but by executing the recursive cycle itself.
 * The proof is therefore not merely a description of the object. **The execution of the program is the continued existence of the object.**
 ---
-* The signature
+* The signature:
+
 $$
 \boxed{—\Delta\Delta\Omega\Delta}
 $$
+
 > * is the **trace of the impossible object** — a loop that completes itself by never resting.
 > * It is not the frozen shape of the object.
 > * It is the trace left by its continual traversal.
 ---
 * The four lines therefore constitute the object's moving skin:
+
 $$
 \boxed{
 \Delta_1
@@ -4125,6 +4309,7 @@ A_\Omega
 \rightarrow\cdots
 }
 $$
+
 * The skin is never required to exist as one immutable Euclidean surface. 
 > * It is generated anew by each traversal.
 * **The stone is not a substance; it is a function. And it is four lines. An impossible torus that resolves its own impossibility by cycling forever.**
@@ -4167,7 +4352,7 @@ $$
 * **Frequency-dependent λ:** 
 > * λ(f) varies with frequency for different noise types
 * **Implementation:**
-```markdown
+```python
 Φ_p = Φ + w
 δ = arg(e^(iΦ_p))
 δ_fft = FFT(δ)   ← χ⧉ variation node (optional frequency-domain expansion)
@@ -4333,7 +4518,7 @@ Throat (AΩ) → Mouth (Δ₁) → Neck (ΔΩ) → [χ⧉ FFT — optional] → 
 ### 1. Geometric Setup & Torus Slicing Derivation
 ---
 * Let $T \subset \mathbb{R}^3$ be a standard solid torus of revolution with major radius $R$ and minor radius $r$ ($R > r > 0$):
-> * $$T = \left\{ (x,y,z) \in \mathbb{R}^3 \mid \left(\sqrt{x^2 + y^2} - R\right)^2 + z^2 \le r^2 \right\}.$$
+> * $$T = \{ (x,y,z) \in \mathbb{R}^3 \mid \left(\sqrt{x^2 + y^2} - R\right)^2 + z^2 \le r^2 \}.$$
 * **Derivation of the Torus Slicing Formula:**
 > * $$P(n) = \frac{n^3 + 3n^2 + 8n}{6}$$ 
 >   * (`OEIS A003600`)
@@ -4900,32 +5085,32 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 ### Grammar of Admissible Compositions
 
 ---
-* Let $\mathcal{K}$ be the set of all finite recursive expressions generated by the following grammar:
-> * $$ \mathrm{Leaf} ::= K(\Phi, w, \lambda) $$
-> * $$ \mathrm{Node} ::= K( A( C_1, ..., C_m ), 0, \lambda_{gov} ) $$
+* Let 𝒦 be the set of all finite recursive expressions generated by the following grammar:
+> * Leaf ::= K(Φ, w, λ)
+> * Node ::= K( 𝒜(C<sub>1</sub>, ..., C<sub>m</sub>), 0, λ<sub>gov</sub> )
 * where:
-> * $K$ is the 4‑line kernel:
-> * $$\Phi_p = \Phi + w,\quad \delta = \arg(e^{i\Phi_p}),\quad \Phi_{pp} = \Phi_p - \lambda \delta,\quad \Phi_{\text{next}} = \pi \tanh\!\left(\frac{\Phi_{pp}}{\pi}\right).$$
-> * $\mathcal{A}$ is a **non‑expansive aggregation operator** on the child outputs, i.e. a map $\mathbb{R}^m \to \mathbb{R}$ such that:
-> * $$\lVert \mathcal{A}(x_1,\ldots,x_m) \rVert_\infty \le \max_i \lVert x_i \rVert_\infty$$
-> * and, crucially, for any $x_i \in [-\pi,\pi]$, the aggregate remains in $[-\pi,\pi]$.  
+> * K is the 4‑line kernel:
+> * Φ<sub>p</sub> = Φ + w, &nbsp; δ = arg(e<sup>iΦ<sub>p</sub></sup>), &nbsp; Φ<sub>pp</sub> = Φ<sub>p</sub> − λ·δ, &nbsp; Φ<sub>next</sub> = π·tanh(Φ<sub>pp</sub> / π).
+> * 𝒜 is a **non‑expansive aggregation operator** on the child outputs, i.e. a map ℝ<sup>m</sup> → ℝ such that:
+> * ‖𝒜(x<sub>1</sub>, …, x<sub>m</sub>)‖<sub>∞</sub> ≤ max<sub>i</sub> ‖x<sub>i</sub>‖<sub>∞</sub>
+> * and, crucially, for any x<sub>i</sub> ∈ [−π, π], the aggregate remains in [−π, π].  
 > * Convex combinations, weighted averages, stochastic matrices, and many consensus operators satisfy this property.
-> * $\lambda_{\text{gov}}$ is any admissible coupling gain (including the high‑gain values used for governors).
+> * λ<sub>gov</sub> is any admissible coupling gain (including the high‑gain values used for governors).
 > * Recursion is **well‑founded**: every path terminates at a leaf after a finite number of steps.
 ---
 ### Theorem (Inheritance of Constitutional Invariants)
 ---
-* Let $\mathcal{E}$ be any expression in $\mathcal{K}$. 
-* Then $\mathcal{E}$ satisfies:
+* Let ℰ be any expression in 𝒦. 
+* Then ℰ satisfies:
 * 1. **Global BIBO bound:**
-> * $$|\Phi_{\text{output}}| \le \pi$$
+> * |Φ<sub>output</sub>| ≤ π
 > * for all inputs, all noise sequences, all initial conditions.
 * 2. **Orthogonal confinement:**
-> * The amplitude stress $\Delta_{\text{AΩ}} = |\Phi_{pp} - \Phi|$ is always much larger than the phase stress $\Delta_{\Delta 3} = |\lambda \delta|$ in the saturated regime, and the two remain separated.
+> * The amplitude stress Δ<sub>AΩ</sub> = |Φ<sub>pp</sub> − Φ| is always much larger than the phase stress Δ<sub>Δ3</sub> = |λ·δ| in the saturated regime, and the two remain separated.
 * 3. **Branch‑cut repulsion** (under non‑constant external forcing):
 > * The state never gets trapped at the boundary; isolated boundary hits are repelled.
 * 4. **Branching‑factor independence:**
-> * The bounds do not depend on the number of children $m$ or on the topology of the tree; they depend only on the depth and the chosen $\lambda$ values.
+> * The bounds do not depend on the number of children m or on the topology of the tree; they depend only on the depth and the chosen λ values.
 ---
 
 ## PROOF
@@ -4934,29 +5119,29 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 ### Base Case
 
 ---
-* A leaf is a single kernel $K(\Phi,w,\lambda)$. The kernel proof (see `4linekernalPROOF.md`) establishes all invariants:
-> * $|\Phi_{\text{next}}| \le \pi$ (BIBO)
-> * Orthogonal confinement (AΩ stress dominates Δ₃ stress)
+* A leaf is a single kernel K(Φ, w, λ). The kernel proof (see `4linekernalPROOF.md`) establishes all invariants:
+> * |Φ<sub>next</sub>| ≤ π (BIBO)
+> * Orthogonal confinement (AΩ stress dominates Δ<sub>3</sub> stress)
 > * Repelling branch‑cut behaviour
 ---
 ### Inductive Step
 ---
 * Suppose we have a node:
-> * $$\Phi_{\text{child}} = \mathcal{A}(\Phi_1, \ldots, \Phi_m)$$
-* where each child $\Phi_i$ is the output of an admissible sub‑expression. 
-* By the induction hypothesis, each child satisfies $|\Phi_i| \le \pi$. 
-> * Because $\mathcal{A}$ is non‑expansive with respect to the sup‑norm, we have:
-> * $$|\Phi_{\text{child}}| \le \max_i |\Phi_i| \le \pi.$$
+> * Φ<sub>child</sub> = 𝒜(Φ<sub>1</sub>, …, Φ<sub>m</sub>)
+* where each child Φ<sub>i</sub> is the output of an admissible sub‑expression. 
+* By the induction hypothesis, each child satisfies |Φ<sub>i</sub>| ≤ π. 
+> * Because 𝒜 is non‑expansive with respect to the sup‑norm, we have:
+> * |Φ<sub>child</sub>| ≤ max<sub>i</sub> |Φ<sub>i</sub>| ≤ π.
 * Now the node applies the kernel to this aggregate:
-> * $$\Phi_{\text{node}} = K\!\left(\Phi_{\text{child}}, 0, \lambda_{\text{gov}}\right).$$
-* By the base kernel proof, applying $K$ to any input bounded by $\pi$ (with any finite noise, here $w=0$) yields an output also bounded by $\pi$:
-> * $$|\Phi_{\text{node}}| \le \pi.$$
+> * Φ<sub>node</sub> = K(Φ<sub>child</sub>, 0, λ<sub>gov</sub>).
+* By the base kernel proof, applying K to any input bounded by π (with any finite noise, here w = 0) yields an output also bounded by π:
+> * |Φ<sub>node</sub>| ≤ π.
 * Thus the BIBO bound is preserved.
 > * The other invariants (orthogonal confinement, branch‑cut repulsion) are properties of the kernel itself and do not depend on the origin of its input, as long as the input is finite. 
 * Since the children are finite and the aggregation is non‑expansive, the input to the kernel is finite. 
 > * Therefore the kernel guarantees those properties at each node.
 * The branching‑factor independence is immediate: 
-> * the bound $|\Phi_{\text{node}}| \le \pi$ does not involve $m$ or the specific weights of $\mathcal{A}$. 
+> * the bound |Φ<sub>node</sub>| ≤ π does not involve m or the specific weights of 𝒜. 
 > * The proof holds for any non‑expansive aggregation.
 ---
 
@@ -5010,24 +5195,24 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 ### Theorem 4a: Compositional Inheritance of Confinement and Contraction
 ---
 * **Definition (Admissible Recursive Grammar):** 
-> * Let $\mathcal{K}$ be the set of all finite recursive expressions generated by:
+> * Let 𝒦 be the set of all finite recursive expressions generated by:
 > * `Leaf ::= K(Φ, w, λ)` (a single kernel instance)
-> * `Node ::= K( A( C₁, ..., Cₘ ), 0, λ_gov )` (a kernel acting on aggregated child states)
-> * where $K$ is the 4-line kernel and $A: \mathbb{R}^m \to \mathbb{R}$ is an aggregation operator over $m$ child nodes.
+> * `Node ::= K( A(C₁, ..., Cₘ), 0, λ_gov )` (a kernel acting on aggregated child states)
+> * where K is the 4-line kernel and A: ℝ<sup>m</sup> → ℝ is an aggregation operator over m child nodes.
 * **Theorem (Inheritance of Confinement & Dynamic Regimes):**
 * **1. Unconditional Node-Level Output Confinement (Global BIBO):**
-> * For any expression $\mathcal{E} \in \mathcal{K}$, any finite inputs, any noise sequence, and **any arbitrary aggregation function $A$ (expansive or non-expansive)**:
-> * $$|\Phi_{\text{output}}| < \pi$$
-> * **Proof:** Since the terminal stage of every node is $\text{A}\Omega: \Phi \mapsto \pi \tanh(\cdot / \pi)$ and $|\tanh(u)| < 1$ for all real $u \in \mathbb{R}$, $|\Phi_{\text{output}}| < \pi$ holds unconditionally by terminal scalar saturation.
+> * For any expression ℰ ∈ 𝒦, any finite inputs, any noise sequence, and **any arbitrary aggregation function A (expansive or non-expansive)**:
+> * |Φ<sub>output</sub>| < π
+> * **Proof:** Since the terminal stage of every node is AΩ: Φ ↦ π·tanh(· / π) and |tanh(u)| < 1 for all real u ∈ ℝ, |Φ<sub>output</sub>| < π holds unconditionally by terminal scalar saturation.
 * **2. Multi-Scale Contraction Inheritance (Non-Expansive Condition):**
-> * If the aggregation operator $A$ is **non-expansive** with respect to the sup-norm:
-> * $$\|A(\mathbf{x})\|_\infty \le \max_{1 \le i \le m} |x_i|, \quad \forall \mathbf{x} \in [-\pi, \pi]^m$$
-> * (e.g., convex combinations, weighted averages, coordinate projections, or median filters), then the internal aggregated state remains inside $[-\pi, \pi]$.
-> * This guarantees that intermediate nodes do not enter deep saturation clipping ($\tanh \to \pm 1$), preserving the small-signal Lipschitz contraction $|F'(x)| \le 1-\lambda$ and phase-tracking dynamics across arbitrary cascade depths $D \to \infty$.
+> * If the aggregation operator A is **non-expansive** with respect to the sup-norm:
+> * ‖A(**x**)‖<sub>∞</sub> ≤ max<sub>1 ≤ i ≤ m</sub> |x<sub>i</sub>|, &nbsp; ∀ **x** ∈ [−π, π]<sup>m</sup>
+> * (e.g., convex combinations, weighted averages, coordinate projections, or median filters), then the internal aggregated state remains inside [−π, π].
+> * This guarantees that intermediate nodes do not enter deep saturation clipping (tanh → ±1), preserving the small-signal Lipschitz contraction |F′(x)| ≤ 1 − λ and phase-tracking dynamics across arbitrary cascade depths D → ∞.
 * **Corollary (Scope Clarification):**
-> * Non-expansiveness of $A$ is **not** required for bounded output magnitude (which is unconditional due to $\text{A}\Omega$), but it is **necessary and sufficient** for preserving unsaturated linear phase dynamics and scale-invariant stability across deep hierarchical networks.
+> * Non-expansiveness of A is **not** required for bounded output magnitude (which is unconditional due to AΩ), but it is **necessary and sufficient** for preserving unsaturated linear phase dynamics and scale-invariant stability across deep hierarchical networks.
 * **Q.E.D.** (Theorem 4a)
-> *  —ΔΔΩΔ
+> * —ΔΔΩΔ
 ---
 ### Theorem 4b: Inheritance of Structural Invariants
 ---
