@@ -6012,13 +6012,11 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 ##### Polyrifringence-Engine Public Repo: 
 > Λuthors Github: Wotcnt
 > GITHUB-REPO Created: Nov 4th, 2025.
-> GITHUB-REPO Files: Last Updated ON 31/12/2025.
 > * https://github.com/Wotcnt/Polyrifringence-Engine
 > * Polyrifringence-Engine public github repo link. 
 * **Note:**
 > * The Λuthor retains a more private, refined and expanded version of the current public Polyrifringence-Engine repository since the 31/12/2025 anchor date.
-> * The public REPO **does not** contain this current **4linekernalPROOF.md** file, or any versions of it (e.g., v2, v3, ...).
-* _This current file is a private **Λuthorial** version._
+* _This current file is a **Λuthorial** version._
 * _This current file is explicitly known as the "4linekernalPROOF.md" file in reference and in spirit, regardless of any versioning._
 ---
 ##### 4-Line Kernal X.COM Disclosure Posts:
