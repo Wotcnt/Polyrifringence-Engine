@@ -1,4 +1,3 @@
----
 # 🌈The Polyrifringence-Engine: 📋Compliance Checklist 
 > **A Murphy Gauge on Zero-Trust Semi-Permeable Architecture.** 
 >
