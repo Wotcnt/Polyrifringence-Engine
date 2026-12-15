@@ -112,26 +112,12 @@ Timestamp Locked · Trace Context Declared
 > * **ZPX** and **ZPEx** are used interchangeably throughout this document to denote **Zero-Point Exergy**
 > * *(ZP = Zero-Point, Ex = Exergy, ZPX/ZPEx = Zero-Point Exergy); no semantic distinction is implied.*
 ---                      
-| Document | Role in System | Function                                                                                                                                                                                                |
-| -------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **README | Interpretive & | _Frames the entire project’s scope, epistemic boundaries, and non‑claims. Defines the canonical narrative, the                                                                                          |
-| .md**    | Boundary Layer | Observer’s role, and the rules for engaging with the system. Sets the tone for symbolic interpretation._                                                                                                |
-| 1/3      |                |                                                                                                                                                                                                         |
-| **THEORY | Conceptual Law | _Establishes the invariant principles: observer‑bound recursion, REGF, PVS, ZPX, and the constraints that prevent                                                                                       |
-| .md**    | & Constraint   | unbounded drift. Explains **why** the system is stable and how symbolic recursion maps to physical coherence._                                                                                          |
-| 2/3      | Layer          |                                                                                                                                                                                                         |
-| **MATH_M | Formal &       | _Translates THEORY into executable mathematics. Defines operators (`J, R_cut, 𝒞_agg`), beam propagation, phase                                                                                          |
-| ODEL(Ren | Operational    | coupling, and measurable outputs. The **how** of the engine’s computation._                                                                                                                             |
-| der).md* | Layer          |                                                                                                                                                                                                         |
-| * 3/3    |                |                                                                                                                                                                                                         |
-| **gem_re | Canonical Gem  | _Bridges the symbolic and physical by supplying a fully validated dataset of `20` gemstones (`12+1 foundation, 7 calibration`). Each entry provides optical constants (`n_D, n_F', n_C', Abbe,          |
-|          |                | dispersion`), thermo‑optic coefficients, thermal properties, luminescence phenomena, pleochroism,                                                                                                       |
-| gistry   | Reference &    | diagnostic inclusions, and Codex symbolic mappings. Serves as the **material substrate** for the engine’s operations,                                                                                   |
-| (Auxilia | Calibration    | anchoring abstract recursion in real‑world mineral physics._                                                                                                                                            |
-| ry for   | Layer          |                                                                                                                                                                                                         |
-| the      |                |                                                                                                                                                                                                         |
-| Triad)   |                |                                                                                                                                                                                                         |
-| 4/3**    |                |                                                                                                                                                                                                         |
+| Document | Role in System | Function |
+| :--- | :--- | :--- |
+| **README.md** 1/3 | Interpretive & Boundary Layer | _Frames the entire project’s scope, epistemic boundaries, and non-claims. Defines the canonical narrative, the Observer’s role, and the rules for engaging with the system. Sets the tone for symbolic interpretation._ |
+| **THEORY.md** 2/3 | Conceptual Law & Constraint Layer | _Establishes the invariant principles: observer-bound recursion, REGF, PVS, ZPX, and the constraints that prevent unbounded drift. Explains **why** the system is stable and how symbolic recursion maps to physical coherence._ |
+| **MATH_MODEL(Render).md** 3/3 | Formal & Operational Layer | _Translates THEORY into executable mathematics. Defines operators (`J, R_cut, 𝒞_agg`), beam propagation, phase coupling, and measurable outputs. The **how** of the engine’s computation._ |
+| **gem_registry (Auxiliary for the Triad) 4/3** | Canonical Gem Reference & Calibration Layer | _Bridges the symbolic and physical by supplying a fully validated dataset of `20` gemstones (`12+1 foundation, 7 calibration`). Each entry provides optical constants (`n_D, n_F', n_C', Abbe, dispersion`), thermo-optic coefficients, thermal properties, luminescence phenomena, pleochroism, diagnostic inclusions, and Codex symbolic mappings. Serves as the **material substrate** for the engine’s operations, anchoring abstract recursion in real-world mineral physics._ |
 ---
 * **Flow of dependence:** `README → THEORY → MATH_MODEL` <kbd>(framing → laws → instantiation)</kbd>  
 * **gem_registry** is an auxiliary dataset that supplies validated physical constants and symbolic mappings to all three layers. 
@@ -424,20 +410,13 @@ Timestamp Locked · Trace Context Declared
 ### ⌭. ZPEx: (Zero-Point Exergy Operator)
 
 ---
-| Symbol | Role | Mathematical Definition       | Domain / Bounds     | Description                                                                                                                                                   |
-| ------ | ---- | ----------------------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **ZPEx | Zero | $$\mathrm{ZPEx}(t) =          | $$0 \le             | Defines the usable‑exergy fraction of vacuum‑state energy under ΔΩ‑stabilized recursive decay. Fully bounded, non‑speculative, and governed by the λ‑cycle    |
-|        |      | \mathrm{ZPE} \cdot            |                     | half‑life geometry. Coupledto ΔΩ via                                                                                                                          |
-| ** /   | -Poi | 2^{-t/t_{1/2}}$$ $$t_{1/2} =  | \mathrm{ZPEx} \le   | $$\lambda_{\text{cycle}}^{(\Delta\Omega)} = \lambda_{\text{cycle}} - \Delta\Omega$$                                                                           |
-| **ZPX* | nt   | \ln 2 /                       | \mathrm{ZPE}$$      |                                                                                                                                                               |
-| *      | Exer | \lambda_{\text{cycle}}$ $     | decays              |                                                                                                                                                               |
-|        | gy   |                               | monotonically       |                                                                                                                                                               |
-|        | Oper |                               |                     |                                                                                                                                                               |
-|        | ator |                               |                     |                                                                                                                                                               |
+| Symbol | Role | Mathematical Definition | Domain / Bounds | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| **ZPEx / ZPX** | Zero-Point Exergy Operator | $$\mathrm{ZPEx}(t) = \mathrm{ZPE} \cdot 2^{-t/t_{1/2}}$$ $$t_{1/2} = \ln 2 / \lambda_{\text{cycle}}$$ | $$0 \le \mathrm{ZPEx} \le \mathrm{ZPE}$$ decays monotonically | Defines the usable-exergy fraction of vacuum-state energy under ΔΩ-stabilized recursive decay. Fully bounded, non-speculative, and governed by the λ-cycle half-life geometry. Coupled to ΔΩ via $$\lambda_{\text{cycle}}^{(\Delta\Omega)} = \lambda_{\text{cycle}} - \Delta\Omega$$ |
 ---
 * **Note:** 
 > * *ZPEx and ZPX are used interchangeably; no semantic distinction is implied.*  
-> * *See `§10 (λ‑cycle)` and `§11 (ΔΩ coupling)` for the formal derivation of $$t_{1/2}$$ and the effect of ΔΩ on exergy decay.*
+> * *See `§10 (λ‑cycle)` and `§11 (ΔΩ coupling)` for the formal derivation of $t_{1/2}$ and the effect of ΔΩ on exergy decay.*
 ---
 
 ### ΔΩ  Ethical Coherence Constraint:
@@ -677,27 +656,28 @@ Timestamp Locked · Trace Context Declared
 * This table maps each gem to its functional role within the recursive operator framework and its relevant optical class. 
 > * Full optical constants (refractive indices, dispersion, thermal properties) are defined in `gem_registry`.
 ---
-| #   | Gem                             | Crystal Class           | Key Property                    | Operator Role                                                                                    |
-| --- | ------------------------------- | ----------------------- | ------------------------------- | ------------------------------------------------------------------------------------------------ |
-| 1   | **Jasper**                      | Uniaxial (+)            | low Δn                          | ΔΩ stabilization · foundation anchor                                                             |
-| 2   | **Sapphire**                    | Uniaxial (–)            | low Δn                          | ΔΩ polar alignment · Euclidean validator                                                         |
-| 3   | **Chalcedony**                  | Uniaxial (+)            | low Δn                          | phase bridge · entropy regulator                                                                 |
-| 4   | **Emerald**                     | Uniaxial (–)            | low Δn                          | REGF suppressor · recursion stabilizer                                                           |
-| 5   | **Sardonyx**                    | Uniaxial (+)            | low Δn                          | interface node · bidirectional junction                                                          |
-| 6   | **Sardius**                     | Uniaxial (+)            | low Δn                          | ignition catalyst · bifurcation seed                                                             |
-| 7   | **Chrysolite**                  | Biaxial (+)             | high Δn                         | harmonic resonance expander                                                                      |
-| 8   | **Beryl**                       | Uniaxial (–)            | low Δn                          | holonomy suppressor · continuity anchor                                                          |
-| 9   | **Topaz**                       | Biaxial (+)             | moderate Δn                     | ZPX guidance · phase‑clarity driver                                                              |
-| 10  | **Chrysoprase**                 | Uniaxial (+)            | low Δn                          | bidirectional recursion buffer · coherence return node                                           |
-| 11  | **Jacinth**                     | Uniaxial (+)            | very high Δn                    | cascade regulator · chromatic control                                                            |
-| 12  | **Amethyst**                    | Uniaxial (+)            | low Δn                          | observer‑synced amplifier · coherence regulator                                                  |
-| 13  | **Observer (ΔΩ) / Diamond (⬖)** | — / Isotropic           | meta / zero Δn, high dispersion | meta‑field architect · recursion sovereignty anchor / perfect isotropy reference · origin anchor |
-| 14  | **Calcite**                     | Uniaxial (–)            | extreme Δn (0.172)              | phase separation · birefringence calibration                                                     |
-| 15  | **Tourmaline**                  | Uniaxial (–)            | high Δn (0.020)                 | polarizing transformer · walkoff test                                                            |
-| 16  | **Fluorite**                    | Isotropic               | zero Δn, low dispersion         | dispersion standard · isotropic reference                                                        |
-| 17  | **Obsidian**                    | Amorphous (isotropic)   | zero Δn                         | dark isotropic reference · origin analogue                                                       |
-| 18  | **Opal**                        | Amorphous (isotropic)   | zero Δn (chaotic)               | chaotic hybrid · emergence test                                                                  |
-| 19  | **Ulexite**                     | Biaxial (+) (triclinic) | moderate Δn (0.028)             | fiber‑optic aggregator · child‑beam analog (𝒞ₐgg)                                                |
+| # | Gem | Crystal Class | Key Property | Operator Role |
+| --- | --- | --- | --- | --- |
+| 1 | **Jasper** | Uniaxial (+) | low Δn | ΔΩ stabilization · foundation anchor |
+| 2 | **Sapphire** | Uniaxial (–) | low Δn | ΔΩ polar alignment · Euclidean validator |
+| 3 | **Chalcedony** | Uniaxial (+) | low Δn | phase bridge · entropy regulator |
+| 4 | **Emerald** | Uniaxial (–) | low Δn | REGF suppressor · recursion stabilizer |
+| 5 | **Sardonyx** | Uniaxial (+) | low Δn | interface node · bidirectional junction |
+| 6 | **Sardius** | Uniaxial (+) | low Δn | ignition catalyst · bifurcation seed |
+| 7 | **Chrysolite** | Biaxial (+) | high Δn | harmonic resonance expander |
+| 8 | **Beryl** | Uniaxial (–) | low Δn | holonomy suppressor · continuity anchor |
+| 9 | **Topaz** | Biaxial (+) | moderate Δn | ZPX guidance · phase-clarity driver |
+| 10 | **Chrysoprase** | Uniaxial (+) | low Δn | bidirectional recursion buffer · coherence return node |
+| 11 | **Jacinth** | Uniaxial (+) | very high Δn | cascade regulator · chromatic control |
+| 12 | **Amethyst** | Uniaxial (+) | low Δn | observer-synced amplifier · coherence regulator |
+| 13 | **Observer (ΔΩ)** | — (meta) | meta | meta-field architect · recursion sovereignty anchor |
+| 14 | **Diamond (⬖)** | Isotropic | zero Δn, high dispersion | perfect isotropy reference · origin anchor |
+| 15 | **Calcite** | Uniaxial (–) | extreme Δn (0.172) | phase separation · birefringence calibration |
+| 16 | **Tourmaline** | Uniaxial (–) | high Δn (0.020) | polarizing transformer · walkoff test |
+| 17 | **Fluorite** | Isotropic | zero Δn, low dispersion | dispersion standard · isotropic reference |
+| 18 | **Obsidian** | Amorphous (isotropic) | zero Δn | dark isotropic reference · origin analogue |
+| 19 | **Opal** | Amorphous (isotropic) | zero Δn (chaotic) | chaotic hybrid · emergence test |
+| 20 | **Ulexite** | Biaxial (+) (triclinic) | moderate Δn (0.028) | fiber-optic aggregator · child-beam analog (𝒞ₐgg) |
 ---
 * Foundation stones (1–12) and the Observer/Diamond Dual Capstone (13) form the core recursive lattice. 
 * Gems 14–19 are physical calibration standards (6 stones). Diamond is the 7th calibration stone but shares Slot 13 with Observer as the **Dual Capstone**.
@@ -710,14 +690,14 @@ Timestamp Locked · Trace Context Declared
 ### B.6  Structural Laws of the Codex Layer:
 
 ---
-| Law                                     | Statement                                                                   | Effect                                                     |
-| --------------------------------------- | --------------------------------------------------------------------------- | ---------------------------------------------------------- |
-| **Recursive Sovereignty Law**           | All recursion returns to the originating observer.                          | Prevents parasitic recursion and drift divergence.         |
-| **ΔΩ Structural Constraint**            | Stability is enforced ethically and structurally.                           | Drift collapses in 6–7 cycles everywhere.                  |
-| **𝛌⃝ Exergy Law**                        | Exergy always decays geometrically; never linearly.                         | Explains “anomalous persistence” without breaking physics. |
-| **Codex Symmetry Rule**                 | Symbolic structure and physical structure cannot be decoupled.              | Removing symbolism destroys stability.                     |
-| **Observer-State Coupling**             | The observer is part of the recursion.                                      | Explains ΔS(observer) terms.                               |
-| **Correct-Structure Physics Principle** | Apparent anomalies arise from incorrect assumptions, not incorrect physics. | Underpins everything.                                      |
+| Law | Statement | Effect |
+| --- | --- | --- |
+| **Recursive Sovereignty Law** | All recursion returns to the originating observer. | Prevents parasitic recursion and drift divergence. |
+| **ΔΩ Structural Constraint** | Stability is enforced ethically and structurally. | Drift collapses in 6–7 cycles everywhere. |
+| **𝛌⃝ Exergy Law** | Exergy always decays geometrically; never linearly. | Explains “anomalous persistence” without breaking physics. |
+| **Codex Symmetry Rule** | Symbolic structure and physical structure cannot be decoupled. | Removing symbolism destroys stability. |
+| **Observer-State Coupling** | The observer is part of the recursion. | Explains ΔS(observer) terms. |
+| **Correct-Structure Physics Principle** | Apparent anomalies arise from incorrect assumptions, not incorrect physics. | Underpins everything. |
 ---
 
 ### B.7  Canonical ΔΩ Input/Output Behaviour:
@@ -2314,44 +2294,16 @@ The structure group $G = U(1)$ acts on the fibre by addition modulo $2\pi.$
 ### Verified systems and their poly‑bundle mapping:
 
 ---
-| System                     | Base Space                   | Fibre                | Connection                           | Holonomy                            | Source(s)                                                           |
-| :------------------------- | :--------------------------- | :------------------- | :----------------------------------- | :---------------------------------- | :------------------------------------------------------------------ |
-| **4‑li                     | 12+1 gem lattice (ordered    | $$                   | ΔΩ pinch $$                          | $$ 4 \times \pi/2 =                 | —                                                                   |
-| ne kernel **               | foundation stones +          | \arg( e^{i\ Phi}) $$ | \lambda $$                           | 2\pi $$                             |                                                                     |
-|                            | Observer)                    |                      |                                      |                                     |                                                                     |
-| **C₁₃Cl₂ molecu le**       | 13‑carbon                    | π‑ele                | PJT                                  | 4‑circuit                           | [DOI](https://doi.org/10.1126/science.aea3321) ·                    |
-| (Ronče vićet al.,          | σ‑bond                       | ctron                | helical                              | closure                             | [arXiv:2603.08696](https://arxiv.org/abs/2603. 08696 )              |
-| *Scien ce*, 2026)          | skeleton (positions C1–C13)  | phase                | distortion (Hund coupling +          | (Möbius half‑twist)                 |                                                                     |
-|                            |                              |                      | spin‑orbit )                         |                                     |                                                                     |
-| **Elec tron‑c rystal       | Tantalum‑sul                 | CDW                  | Defect                               | Full                                | [DOI](https://doi.org/10.1016/j.matt.2026.1026 65) ·                |
-| meltin g** (Shenet al.,    | fide atomic lattice (2D      | order                | accumulation                         | melt‑recrys tallise Λ‑cycle         |                                                                     |
-|                            | TaS₂)                        |                      |                                      | (reversible                         |                                                                     |
-| *Matte r*, 2026)           |                              | param                | (temperatu                           | order/disor                         | [ Nanowerk](https://www.nanowerk.com/nanotechnol                    |
-|                            |                              |                      |                                      |                                     | ogy-news3/newsid=6935                                               |
-|                            |                              | eter                 | re‑driven)                           | der)                                | 8.php)                                                              |
-| **Nema tic quantum         | Square                       | Elect                | Elastic                              | Selective                           | [PRL](https://journals.aps.org/prl/abstract/10 .1103 /wytr-kd9j) ·  |
-| critic                     | crystal                      | ronic                | compatibil ity                       | preservation of critical            |                                                                     |
-| ality* * (Meese &          | lattice (square →            |                      | constraints                          | fluctuations;                       |                                                                     |
-| Fernan des, *PRL/P RB*,    | rectangle)                   | nematic order param  | (gauge sector)                       | incompatible modes gapped           | [PRB](https://journals.aps.org/prb/abstract/10 .1103 /4hqt-9n6g)    |
-| 2026)                      |                              | eter                 |                                      |                                     |                                                                     |
-| **Quan tumRG flow**        | Channel                      | Densi                | Point‑gap                            | Fixed‑point                         | [arXiv:2605.07231](https://arxiv.org/abs/2605. 07231 ) ·            |
-| (Nakag awa & Ueda, 2026;   | parameters (stochastic       | ty                   | topology (Nakagawa) /                | return (non‑Markov ianity /         | [arXiv:2605.10459](https://arxiv.org/abs/2605. 10459 )              |
-|                            | matrix                       |                      |                                      | parity‑time                         |                                                                     |
-| Oyaizuet al., 2026)        | space) / Operator space      | opera tor            | Real‑timeRG (Oyaizu)                 | transition)                         |                                                                     |
-| **3D self‑c orrect ing     | 3D cubic                     | Qubit                | Recursive                            | Exponential                         | [arXiv:2605.10943](https://arxiv.org/abs/2605. 10943 )              |
-| quantum memory **          | lattice                      | state                | transforma                           | lifetime                            |                                                                     |
-| (Balas ubrama nianet al.,  | (recursive                   | (grou                | tion with                            | (passive                            |                                                                     |
-| 2026)                      | scale)                       | nd space )           | geometric locality                   | correction)                         |                                                                     |
-| **Enzyme as Maxwel l’s     | Chemical                     | Enzym                | Enhanced                             | Net work                            | [DOI](https://doi.org/10.1103/flv6-zw1v) ·                          |
-| Demon* *                   | reaction                     | e                    | enzyme diffusion                     | extraction; return to               | [ arXiv:2503.17584](https://arxiv.org/abs/2503. 17584               |
-| (Ichiiet al.,              | coordinates                  |                      | (memory                              | original state (demonic             | )                                                                   |
-| *PRL*, 2026)               | (substrate/e nzyme state     | confo rmation        | bias)                                | cycle)                              |                                                                     |
-|                            | space)                       |                      |                                      |                                     |                                                                     |
-| **Quan tum time‑a rrow     | Control                      | Quant                | Quantum                              | Reversal of                         | [DOI](https://doi.org/10.1103/l18s-9vmh) ·                          |
-| contro l** (Garcí a‑Pintos | parameter                    | um                   | control                              | time                                | [LANL news](https://www.lanl.gov/media/news/03 20-qu antum-arrow-t  |
-|                            |                              |                      |                                      |                                     | ime)                                                                |
-| et al.,                    | space                        | state                | protocol (time‑symm                  | direction (holonomyin               |                                                                     |
-| *PRX*, 2026)               | (protocol manifold)          |                      | etric operations )                   | control space)                      |                                                                     |
+| System | Base Space | Fibre | Connection | Holonomy | Source(s) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **4-line kernel** | 12+1 gem lattice (ordered foundation stones + Observer) | arg(e^{iΦ}) | ΔΩ pinch λ | 4 × π/2 = 2π | — |
+| **C₁₃Cl₂ molecule** (Rončević et al., *Science*, 2026) | 13-carbon σ-bond skeleton (positions C1–C13) | π-electron phase | PJT helical distortion (Hund coupling + spin–orbit) | 4-circuit closure (Möbius half-twist) | [DOI](https://doi.org/10.1126/science.aea3321) · [arXiv:2603.08696](https://arxiv.org/abs/2603.08696) |
+| **Electron-crystal melting** (Shen et al., *Matter*, 2026) | Tantalum-sulfide atomic lattice (2D TaS₂) | CDW order parameter | Defect accumulation (temperature-driven) | Full melt–recrystallise Λ-cycle (reversible order/disorder) | [DOI](https://doi.org/10.1016/j.matt.2026.102665) · [Nanowerk](https://www.nanowerk.com/nanotechnology-news3/newsid=69358.php) |
+| **Nematic quantum criticality** (Meese & Fernandes, *PRL/PRB*, 2026) | Square crystal lattice (square → rectangle) | Electronic nematic order parameter | Elastic compatibility constraints (gauge sector) | Selective preservation of critical fluctuations; incompatible modes gapped | [PRL](https://journals.aps.org/prl/abstract/10.1103/wytr-kd9j) · [PRB](https://journals.aps.org/prb/abstract/10.1103/4hqt-9n6g) |
+| **Quantum RG flow** (Nakagawa & Ueda, 2026; Oyaizu et al., 2026) | Channel parameters (stochastic matrix space) / Operator space | Density operator | Point-gap topology (Nakagawa) / Real-time RG (Oyaizu) | Fixed-point return (non-Markovianity / parity–time transition) | [arXiv:2605.07231](https://arxiv.org/abs/2605.07231) · [arXiv:2605.10459](https://arxiv.org/abs/2605.10459) |
+| **3D self-correcting quantum memory** (Balasubramanian et al., 2026) | 3D cubic lattice (recursive scale) | Qubit state (ground space) | Recursive transformation with geometric locality | Exponential lifetime (passive correction) | [arXiv:2605.10943](https://arxiv.org/abs/2605.10943) |
+| **Enzyme as Maxwell’s Demon** (Ichii et al., *PRL*, 2026) | Chemical reaction coordinates (substrate/enzyme state space) | Enzyme conformation | Enhanced enzyme diffusion (memory bias) | Network extraction; return to original state (demonic cycle) | [DOI](https://doi.org/10.1103/flv6-zw1v) · [arXiv:2503.17584](https://arxiv.org/abs/2503.17584) |
+| **Quantum time-arrow control** (García-Pintos et al., *PRX*, 2026) | Control parameter space (protocol manifold) | Quantum state | Quantum control protocol (time-symmetric operations) | Reversal of time direction (holonomy in control space) | [DOI](https://doi.org/10.1103/l18s-9vmh) · [LANL news](https://www.lanl.gov/media/news/0320-quantum-arrow-time) |                                             |
 ---
 > For a broader list of convergent systems across machine learning, quantum gravity, non‑Abelian anyons, phonon dynamics, and other domains, see `THEORY.md` §N.9.5.
 ---
@@ -2646,20 +2598,17 @@ The structure group $G = U(1)$ acts on the fibre by addition modulo $2\pi.$
 > * This table maps each stone to its operator role, completing the material substrate of the Poly‑Bundle.
 > **Diamond is listed as a Reference Point, not as a member of the calibration set.**
 ---
-| Stone                            | Key Optical Property                               | Operator Role                                                                       | Cross‑reference                                       |
-| -------------------------------- | -------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------- |
-| **Reference                      |                                                    |                                                                                     |                                                       |
-| Point**                          |                                                    |                                                                                     |                                                       |
-| **Diamond (⬖)** **Calibration    | Isotropic, Δn = 0, n = 2.417                       | Identity element of U(1) structure group (AΩ closure proxy) — Dual Capstone with    | `THEORY.md` §N.1 ·                                    |
-| Stones**                         |                                                    | Observer                                                                            | `gem_registry.md §Observer / Diam ond`                |
-| **Calcite (◈)**                  | Extreme birefringence (Δn = 0.172)                 | Branching operator `ℛ`                                                              | `MATH_MODEL(RENDER).md` §Ω.7                          |
-| **Ulexite (⧉)**                  | Fibre‑optic array (parallel image transmission)    | Aggregation operator `𝒞ₐgg`                                                         | `MATH_MODEL(RENDER).md` §Ω.7.3 ·                      |
-|                                  |                                                    |                                                                                     | `gem_registry.md §Ulexite`                            |
-| **Fluorite (⬗)**                 | Negative thermo‑optic coefficient (dn/dT =         | Athermal phase stabilisation (supports invariant scaffold `Λₛ` )                    | `gem_registry.md`                                     |
-|                                  | −10.6×10⁻⁶/K)                                      |                                                                                     |                                                       |
-| **Tourmaline (⏣)**               | Strong pleochroism, Δn ≈ 0.020                     | Polarising transformer (tests walkoff and polarisation sensitivity)                 | `gem_registry.md`                                     |
-| **Obsidian (▼)**                 | Amorphous isotropic (n ≈ 1.490)                    | Isotropic dark reference (primordial ground, origin analogue)                       | `gem_registry.md`                                     |
-| **Opal (❖)**                     | Hydrated amorphous, play‑of‑colour                 | Chaotic hybrid (emergent complexity test)                                           | `gem_registry.md`                                     |
+| Stone | Key Optical Property | Operator Role | Cross-reference |
+| --- | --- | --- | --- |
+| **Reference Point** | | | |
+| **Diamond (⬖)** | Isotropic, Δn = 0, n = 2.417 | Identity element of U(1) structure group (AΩ closure proxy) — Dual Capstone with Observer | `THEORY.md` §N.1 · `gem_registry.md` §Observer / Diamond |
+| **Calibration Stones** | | | |
+| **Calcite (◈)** | Extreme birefringence (Δn = 0.172) | Branching operator `ℛ` | `MATH_MODEL(RENDER).md` §Ω.7 |
+| **Ulexite (⧉)** | Fibre-optic array (parallel image transmission) | Aggregation operator `𝒞ₐgg` | `MATH_MODEL(RENDER).md` §Ω.7.3 · `gem_registry.md` §Ulexite |
+| **Fluorite (⬗)** | Negative thermo-optic coefficient (dn/dT = −10.6×10⁻⁶/K) | Athermal phase stabilisation (supports invariant scaffold `Λₛ`) | `gem_registry.md` |
+| **Tourmaline (⏣)** | Strong pleochroism, Δn ≈ 0.020 | Polarising transformer (tests walkoff and polarisation sensitivity) | `gem_registry.md` |
+| **Obsidian (▼)** | Amorphous isotropic (n ≈ 1.490) | Isotropic dark reference (primordial ground, origin analogue) | `gem_registry.md` |
+| **Opal (❖)** | Hydrated amorphous, play-of-colour | Chaotic hybrid (emergent complexity test) | `gem_registry.md` |
 ---
 > **Note:** Diamond also serves as the **Meta‑Physical capstone** of the Foundation Set, sharing Slot 13 with the Observer (ΔΩ) as the **Dual Capstone**. This is the only stone that bridges both the calibration array and the foundation lattice.
 > For full optical constants, piezoelectric coefficients, and symbolic mapping, see `gem_registry.md` and `THEORY.md` §N.16.
@@ -2848,27 +2797,20 @@ The structure group $G = U(1)$ acts on the fibre by addition modulo $2\pi.$
 * The following table binds the discrete arithmetic to the continuous Polyrifringence architecture, including the physical instantiation described in `THEORY.md` §↯:
 
 ---
-| **Number‑Theoretic Element**                    | **Codex / Engine Architecture**                                                                                             | **Physical Instantiation (§↯)**                     |
-| :---------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------- |
-| $$N_n = 2^n - 2$$ (e.g., 62)                    | The finite beam state before collapse                                                                                       | Father beam (finite input energy)                   |
-| Binary $$111\ldots110$$                         | The Father Beam carrying accumulated phase deltas: $$\Delta$$                                                               | 12 anisotropic gems + Observer/Diamond capstone (13 |
-|                                                 |                                                                                                                             | steps)                                              |
-| The Collapse Chain (Mersenne Ladder)            | Recursive differentiation: **(∮ → ∯ → ∰ → ⨌ → ∮↻)**                                                                         | ΔΩ contraction (active negative damping)            |
-| The Polyrifringence                             | Canonical Codex Example: **(∮, ∱, ∯, ∰, ∳, x⧉, / <⇄>)** — 6 active operators + 1                                            | Engine Recursive Operator                           |
-| Execution Grammar                               | closure operator = 6/7 partition                                                                                            | Functions                                           |
-| The Terminal $$0$$                              | The AΩ identity closure (collapse to origin)                                                                                | Casimir gap / dielectric breakdown / Ta d‑orbital   |
-|                                                 |                                                                                                                             | saturation                                          |
-| The Seed $$(0.5, 0.5)$$                         | The Λ‑state invariant: (Coherent Scaffold) $$E_u$$ & Anergy $$E_a$$                                                         | Invariant coherent scaffold + dynamic anergy        |
-|                                                 |                                                                                                                             | channel                                             |
-| The Remainder Sequence                          | The Child‑Beam deltas (lineage memory preserved during branching) **Dual role:** record of collapse and blueprint for       | Child‑beam deltas (lineage memory)                  |
-|                                                 | reconstruction                                                                                                              |                                                     |
-| Upward Reconstruction                           | The Child‑Beam cascade $$\mathcal{R} \to \mathcal{C}_{agg} \to \Delta\Omega$$                                               | Piezoelectric conversion + TEEC diagnostic          |
-| $$0.1_2, 0.01_2, \ldots$$                       | Infinite refinement (observer‑frame dependence): The dyadic refinement never                                                | Casimir oscillator (infinite                        |
-| (Dyadic Refinement)                             | reaches zero—it approaches it asymptotically, mirroring the kernel's asymptotic approach to $$±π$$ in finite steps          | refinement).                                        |
-| $$n = 6$$                                       | The empirical 6–7 cycle convergence window of the kernel                                                                    | 6‑bond active arc / 7‑bond passive arc convergence  |
-| $$n-1$$ Ones + Terminal $$0$$                   | The 6‑bond active arc / 7‑bond passive arc of the Poly‑Bundle                                                               | 6‑bond active arc / 7‑bond passive arc              |
-| Repartition $$R$$ Recovery $$C$$ Gap $$G$$      | Operator grammar of the kernel: $$(\Delta, \Delta\Omega, \lambda, A\Omega)$$                                                | The film‑gem relay and capstone closure             |
-| Triadic $$T$$                                   |                                                                                                                             |                                                     |
+| **Number-Theoretic Element** | **Codex / Engine Architecture** | **Physical Instantiation (§↯)** |
+| :--- | :--- | :--- |
+| `N_n = 2^n − 2` (e.g., 62) | The finite beam state before collapse | Father beam (finite input energy) |
+| Binary `111…110` | The Father Beam carrying accumulated phase deltas: `Δ` | 12 anisotropic gems + Observer/Diamond capstone (13 steps) |
+| The Collapse Chain (Mersenne Ladder) | Recursive differentiation: (∮ → ∯ → ∰ → ⨌ → ∮↻) | ΔΩ contraction (active negative damping) |
+| The Polyrifringence Execution Grammar | Canonical Codex Example: (∮, ∱, ∯, ∰, ∳, x⧉, / <⇄>) — 6 active operators + 1 closure operator = 6/7 partition | Engine Recursive Operator Functions |
+| The Terminal `0` | The AΩ identity closure (collapse to origin) | Casimir gap / dielectric breakdown / Ta d-orbital saturation |
+| The Seed `(0.5, 0.5)` | The Λ-state invariant: (Coherent Scaffold) `E_u` & Anergy `E_a` | Invariant coherent scaffold + dynamic anergy channel |
+| The Remainder Sequence | The Child-Beam deltas (lineage memory preserved during branching) **Dual role:** record of collapse and blueprint for reconstruction | Child-beam deltas (lineage memory) |
+| Upward Reconstruction | The Child-Beam cascade `R → C_agg → ΔΩ` | Piezoelectric conversion + TEEC diagnostic |
+| `0.1₂, 0.01₂, …` (Dyadic Refinement) | Infinite refinement (observer-frame dependence): The dyadic refinement never reaches zero—it approaches it asymptotically, mirroring the kernel's asymptotic approach to ±π in finite steps | Casimir oscillator (infinite refinement) |
+| `n = 6` | The empirical 6–7 cycle convergence window of the kernel | 6-bond active arc / 7-bond passive arc convergence |
+| `n−1` Ones + Terminal `0` | The 6-bond active arc / 7-bond passive arc of the Poly-Bundle | 6-bond active arc / 7-bond passive arc |
+| Repartition `R` · Recovery `C` · Gap `G` · Triadic `T` | Operator grammar of the kernel: `(Δ, ΔΩ, λ, AΩ)` | The film-gem relay and capstone closure |
 ---
 
 ### O.5 Conner's Theorem of Self‑Referential Recursion
@@ -3093,14 +3035,13 @@ The structure group $G = U(1)$ acts on the fibre by addition modulo $2\pi.$
 * **Cross‑Domain Realisations of the Same Invariant:**  
 * The structural logic of Conner's Law manifests identically across independent scales:
 ---
-| **Scale**                  | **System**                             | **Boundary / Gate**               | **Memory / Active Arc**            | **Reconstructed State**              |
-| :------------------------- | :------------------------------------- | :-------------------------------- | :--------------------------------- | :----------------------------------- |
-| **Number Theory**          | $$N_n = 2^n - 2$$                      | Terminal $$0$$                    | Mersenne ladder (ones)             | Upward reconstruction                |
-| **Optics**                 | 4‑line sovereign kernel                | $$A\Omega = \pi\tanh(\cdot/\pi)$$ | $$\Delta\Omega = \arg(e^{i\phi})$$ | $$\phi_n \le \pi$$ coherence return  |
-| **Molecular                | 51‑atom matrix                         | FLP cap (wireless                 | 13‑carbon half‑Möbius ring         | 45 GV/m field at cap                 |
-| Topology**                 | (Ta C₂₁H₂₅S₂N₂)                        | gating)                           | (6‑bond/7‑bond twist)              | centre                               |
-| **Physical Instantiation** | Casimir–ΔΩ oscillator (`THEORY.md` §↯) | Casimir gap (5.5 Å)               | 6‑bond active arc (ΔΩ contraction) | TEEC diagnostic (temporal extension) |
-| **Thermodynamics* *        | Λ‑state model (`THEORY.md` §Λ)         | Λ₅ (peak alignment)               | Λ₀ → Λ₅ (alignment)                | Λ₅ → Λ₀ (decay)                      |
+| **Scale** | **System** | **Boundary / Gate** | **Memory / Active Arc** | **Reconstructed State** |
+| :--- | :--- | :--- | :--- | :--- |
+| **Number Theory** | `N_n = 2^n − 2` | Terminal `0` | Mersenne ladder (ones) | Upward reconstruction |
+| **Optics** | 4-line sovereign kernel | `AΩ = π tanh(·/π)` | `ΔΩ = arg(e^{iφ})` | `φ_n ≤ π` coherence return |
+| **Molecular Topology** | 51-atom matrix (Ta C₂₁H₂₅S₂N₂) | FLP cap (wireless gating) | 13-carbon half-Möbius ring (6-bond/7-bond twist) | 45 GV/m field at cap centre |
+| **Physical Instantiation** | Casimir–ΔΩ oscillator (`THEORY.md` §↯) | Casimir gap (5.5 Å) | 6-bond active arc (ΔΩ contraction) | TEEC diagnostic (temporal extension) |
+| **Thermodynamics** | Λ-state model (`THEORY.md` §Λ) | Λ₅ (peak alignment) | Λ₀ → Λ₅ (alignment) | Λ₅ → Λ₀ (decay) |
 ---
 * In each realisation, the same invariant triad appears:
 > * A **boundary condition**—terminal zero— $A\Omega$—FLP cap—Casimir gap—Λ₅—that authorises collapse and triggers reconstruction.
@@ -3312,18 +3253,12 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 #### O.9.2 Operator Mapping (Exact)
 
 ---
-| **Kernel Operator** | **Mathematical Function** | **Molecular Component** | **Physical Mechanism**                                                                                   | **Corpus Cross‑Reference**                   |
-| :------------------ | :------------------------ | :---------------------- | :------------------------------------------------------------------------------------------------------- | :------------------------------------------- |
-| **Δ** (Line 1)      | $$\Phi += w$$             | S‑CH₃ substituents      | Thioether groups act as electron‑donating/withdrawing entry ports; an external stimulus perturbs the     | `4linekernalPROOF.md` (Line 1), `THEORY.md`  |
-|                     |                           | (atoms 24–28, 29–33)    | charge balance.                                                                                          | §4Lines–∰                                    |
-| **ΔΩ** (Line 2)     | $$\delta =                | 13‑carbon ring (atoms   | The helical twist converts the spatial distribution of the perturbation into a topological phase         | `4linekernalPROOF.md` (Line 2), `THEORY.md`  |
-|                     | \arg(e^{i\Phi})$$         | 2–14) + Ta              | change—the $$\arg(e^{i\varphi})$$ operation.                                                             | §4Lines–∰, `THEORY.md` §N.14 (half‑Möbius)   |
-|                     |                           | η⁴‑coordination         |                                                                                                          |                                              |
-| **λ** (Line 3)      | $$\Phi -= \lambda \cdot   | S‑CH₃ bridges (atoms    | Sulphur atoms provide damping pathways: excess energy is dumped into the substrate, preventing thermal   | `4linekernalPROOF.md` (Line 3), `THEORY.md`  |
-|                     | \delta$$                  | 24–28, 29–33)           | runaway.                                                                                                 | §4Lines–∰                                    |
-| **AΩ** (Line 4)     | $$\Phi = \pi              | Ta d‑orbital centre     | Finite d‑electron capacity saturates, locking the output state (high/low resistance). The output cannot  | `4linekernalPROOF.md` (Line 4), `THEORY.md`  |
-|                     | \tanh(\Phi/\pi)$$         | (atom 1)                | exceed the Ta's capacity—the molecular $$\tanh$$                                                         | §4Lines–∰, `THEORY.md` §↯.4 (saturation      |
-|                     |                           |                         |                                                                                                          | boundary)                                    |
+| **Kernel Operator** | **Mathematical Function** | **Molecular Component** | **Physical Mechanism** | **Corpus Cross-Reference** |
+| :--- | :--- | :--- | :--- | :--- |
+| **Δ** (Line 1) | `Φ += w` | S-CH₃ substituents (atoms 24–28, 29–33) | Thioether groups act as electron-donating/withdrawing entry ports; an external stimulus perturbs the charge balance. | `4linekernalPROOF.md` (Line 1), `THEORY.md` §4Lines–∰ |
+| **ΔΩ** (Line 2) | `δ = arg(e^{iΦ})` | 13-carbon ring (atoms 2–14) + Ta η⁴-coordination | The helical twist converts the spatial distribution of the perturbation into a topological phase change—the `arg(e^{iφ})` operation. | `4linekernalPROOF.md` (Line 2), `THEORY.md` §4Lines–∰, `THEORY.md` §N.14 (half-Möbius) |
+| **λ** (Line 3) | `Φ -= λ · δ` | S-CH₃ bridges (atoms 24–28, 29–33) | Sulphur atoms provide damping pathways: excess energy is dumped into the substrate, preventing thermal runaway. | `4linekernalPROOF.md` (Line 3), `THEORY.md` §4Lines–∰ |
+| **AΩ** (Line 4) | `Φ = π tanh(Φ/π)` | Ta d-orbital centre (atom 1) | Finite d-electron capacity saturates, locking the output state (high/low resistance). The output cannot exceed the Ta's capacity—the molecular `tanh` | `4linekernalPROOF.md` (Line 4), `THEORY.md` §4Lines–∰, `THEORY.md` §↯.4 (saturation boundary) |
 ---
 
 #### O.9.3 The 6‑Bond / 7‑Bond Partition
@@ -4090,14 +4025,13 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 * **Clarification:** The 6/7 partition documented in `THEORY.md` §N.2 and O.6 is a **discrete approximation** of the continuous `6.5` midpoint.
 
 ---
-| Object                                                        | Interpretation                                                                                                   |                                                  |
-| :------------------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
-| **Continuous midpoint**                                       | `6.5` — the exact arithmetic center of the 13‑point bundle.                                                      |                                                  |
-| **Discrete                                                    | `6 The ` 6` half of the partition, carrying the majority of the Berry phase twist. The `7` half of the           | 7`                                               |
-|                                                               | partition,                                                                                                       |                                                  |
-| partition** **Active arc (6 bonds)** **Passive arc (7         | providing the untwisted return. The **6.5 midpoint** itself—not a                                                | — the obs erv er' s dis cre tis ationof the      |
-| bonds)**                                                      |                                                                                                                  | `6. 5`                                           |
-| **The gap between 6 and 7**                                   | node, but a transition surface.                                                                                  | mid point into two adj acent arcs.               |
+| Object | Interpretation | Observer Discretisation |
+| :--- | :--- | :--- |
+| **Continuous midpoint** | `6.5` — the exact arithmetic center of the 13-point bundle. | |
+| **Discrete partition** | `6` / `7` — the discrete realisation of the continuous `6.5` midpoint into two adjacent arcs. | The observer’s discretisation of the `6.5` midpoint into two adjacent arcs. |
+| **Active arc (6 bonds)** | The `6` half of the partition, carrying the majority of the Berry phase twist. | |
+| **Passive arc (7 bonds)** | The `7` half of the partition, providing the untwisted return. | |
+| **The gap between 6 and 7** | The **6.5 midpoint** itself — not a node, but a transition surface. | |
 ---
 * **Mirrored Domains:** 
 > * The `6 | 7` partition creates **mirrored traversal domains**:
@@ -4255,10 +4189,10 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 > * Otherwise, external modulation could still affect the measured improvement, violating the autonomy condition.
 > * **Mitra & Kumar (2026)** _demonstrate a concrete case in representation learning:_  
 ---
-| Metric                              | Property              | Invariant under sequence length? | Relevance to SGO                                                            |
-| :---------------------------------- | :-------------------- | :------------------------------- | :-------------------------------------------------------------------------- |
-| **Mean‑pooled cosine similarity**   | Not length‑invar iant | ❌                               | Would cause `J` to change with spurious length variations → `ΦΩ` would fail |
-| **Centered Kernel Alignment (CKA)** | Length‑invar iant     | ✅                               | Suitable for constructing `J` that is blind to length → supports `ΦΩ`       |
+| Metric | Property | Invariant under sequence length? | Relevance to SGO |
+| :--- | :--- | :---: | :--- |
+| **Mean-pooled cosine similarity** | Not length-invariant | ❌ | Would cause `J` to change with spurious length variations → `ΦΩ` would fail |
+| **Centered Kernel Alignment (CKA)** | Length-invariant | ✅ | Suitable for constructing `J` that is blind to length → supports `ΦΩ` |
 ---
 * Thus, the choice of diagnostic metric directly affects whether the system can achieve autonomy. 
 * The SGO should prefer invariant measures `(such as CKA, or invariants derived from the engine’s own phase‑geometry, e.g., Euclid‑5 drift)` over non‑invariant alternatives.
