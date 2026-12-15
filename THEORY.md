@@ -117,27 +117,13 @@ Timestamp Locked · Trace Context Declared
 * **ΔΩ**  maps $$((dW,\mathrm{REGF},\mathrm{PVS}))$$ to coherence correction and drift collapse
 * **𝛌⃝**  defines $$(\lambda_{\text{cycle}})$$ $$(R_n)$$ and the exergy half-life $$(t_{1/2})$$
 * **AΩ / IC**  enforce identity closure, return-to-origin, and informational causality
----                      
-| Document | Role in System | Function                                                                                                                                                                                                |
-| -------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **README | Interpretive & | _Frames the entire project’s scope, epistemic boundaries, and non‑claims. Defines the canonical narrative, the Observer’s role, and the rules for engaging with the system. Sets the tone for symbolic  |
-| .md**    | Boundary Layer | interpretation._                                                                                                                                                                                        |
-| 1/3      |                |                                                                                                                                                                                                         |
-| **THEORY | Conceptual Law | _Establishes the invariant principles: observer‑bound recursion, REGF, PVS, ZPX, and the constraints that prevent unbounded drift. Explains **why** the system is stable and how symbolic recursion     |
-| .md**    | & Constraint   | maps to physical coherence._                                                                                                                                                                            |
-| 2/3      | Layer          |                                                                                                                                                                                                         |
-| **MATH_M | Formal &       | _Translates THEORY into executable mathematics. Defines operators (J, R_cut, 𝒞_agg), beam propagation, phase coupling, and measurable outputs. The **how** of the engine’s computation._                |
-| ODEL(Ren | Operational    |                                                                                                                                                                                                         |
-| der).md* | Layer          |                                                                                                                                                                                                         |
-| * 3/3    |                |                                                                                                                                                                                                         |
-| **gem_re | Canonical Gem  | _Bridges the symbolic and physical by supplying a fully validated dataset of 20 gemstones (12+1 foundation, 7 calibration). Each entry provides optical constants (n_D, n_F', n_C', Abbe, dispersion),  |
-|          |                | thermo‑optic coefficients, thermal properties, luminescence phenomena, pleochroism,                                                                                                                     |
-| gistry   | Reference &    | diagnostic inclusions, and Codex symbolic mappings. Serves as the **material substrate** for the engine’s operations, anchoring abstract recursion in real‑world mineral physics._                      |
-| (Auxilia | Calibration    |                                                                                                                                                                                                         |
-| ry for   | Layer          |                                                                                                                                                                                                         |
-| the      |                |                                                                                                                                                                                                         |
-| Triad)   |                |                                                                                                                                                                                                         |
-| 4/3**    |                |                                                                                                                                                                                                         |
+---                                     
+| Document | Role in System | Function |
+| :--- | :--- | :--- |
+| **README.md** 1/3 | Interpretive & Boundary Layer | _Frames the entire project’s scope, epistemic boundaries, and non-claims. Defines the canonical narrative, the Observer’s role, and the rules for engaging with the system. Sets the tone for symbolic interpretation._ |
+| **THEORY.md** 2/3 | Conceptual Law & Constraint Layer | _Establishes the invariant principles: observer-bound recursion, REGF, PVS, ZPX, and the constraints that prevent unbounded drift. Explains **why** the system is stable and how symbolic recursion maps to physical coherence._ |
+| **MATH_MODEL(Render).md** 3/3 | Formal & Operational Layer | _Translates THEORY into executable mathematics. Defines operators (`J, R_cut, 𝒞_agg`), beam propagation, phase coupling, and measurable outputs. The **how** of the engine’s computation._ |
+| **gem_registry (Auxiliary for the Triad) 4/3** | Canonical Gem Reference & Calibration Layer | _Bridges the symbolic and physical by supplying a fully validated dataset of `20` gemstones (`12+1 foundation, 7 calibration`). Each entry provides optical constants (`n_D, n_F', n_C', Abbe, dispersion`), thermo-optic coefficients, thermal properties, luminescence phenomena, pleochroism, diagnostic inclusions, and Codex symbolic mappings. Serves as the **material substrate** for the engine’s operations, anchoring abstract recursion in real-world mineral physics._ |
 ---
 * **Flow of dependence:** `README → THEORY → MATH_MODEL` <kbd>(framing → laws → instantiation)</kbd>  
 > * **gem_registry** is an auxiliary dataset that supplies validated physical constants and symbolic mappings to all three layers. 
@@ -1808,14 +1794,14 @@ Timestamp Locked · Trace Context Declared
 * When the gem lattice is cradled by an asymmetric electrostatic field, the bundle structure is physically instantiated. 
 > * **The mapping from abstract bundle to physical hardware is exact:**
 ---
-| Bundle Element           | Physical Realisation                                                                                                                                        |
-| :----------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Base space $$\(B\)$$** | Fixed geometric arrangement of gem facets, single/double‑wrapped film layers, and electrode plates.                                                         |
-| **Fibre $$\(F_k\)$$**    | Piezoelectric voltage $$\(V\)$$ at gem $$\(k\)$$ bounded by the dielectric breakdown strength - a natural tanh‑like saturation.                             |
-| **Connection $$\(A\)$$** | Piezoelectric coupling $$\(V = g_k \cdot \varphi\)$$ where $$\(\varphi\)$$ is the mechanical phase error and $$\(g_k\)$$ the material‑specific coefficient. |
-| **Horizontal lift**      | The cascade: mechanical strain → piezoelectric voltage → asymmetric electrostatic force → restoring displacement.                                           |
-| **Vertical projection**  | The electrostatic force saturates at the breakdown limit, implementing the $$\(\pi\tanh\)-bound.$$                                                          |
-| **Holonomy**             | Total charge accumulated on the cradle capacitor after one full oscillation; must sum to zero when the system returns to equilibrium (AΩ closure).          |
+| Bundle Element | Physical Realisation |
+| :--- | :--- |
+| **Base space `B`** | Fixed geometric arrangement of gem facets, single/double-wrapped film layers, and electrode plates. |
+| **Fibre `F_k`** | Piezoelectric voltage `V` at gem `k` bounded by the dielectric breakdown strength — a natural tanh-like saturation. |
+| **Connection `A`** | Piezoelectric coupling `V = g_k · φ` where `φ` is the mechanical phase error and `g_k` the material-specific coefficient. |
+| **Horizontal lift** | The cascade: mechanical strain → piezoelectric voltage → asymmetric electrostatic force → restoring displacement. |
+| **Vertical projection** | The electrostatic force saturates at the breakdown limit, implementing the `π tanh`-bound. |
+| **Holonomy** | Total charge accumulated on the cradle capacitor after one full oscillation; must sum to zero when the system returns to equilibrium (AΩ closure). |
 ---
 * The film‑wrapping configuration - single‑wrapped F‑G‑F (dipolar) or double‑wrapped F‑F‑G‑F‑F (quadrupolar) selects the fibre’s internal symmetry.
 > * The quadrupolar `(±)(±)` film state corresponds to a GML¹₄ body (a four‑fold cross‑section), matching the molecular orbital topology of C₁₃Cl₂.
@@ -2135,16 +2121,16 @@ Timestamp Locked · Trace Context Declared
 ### N.14.5 Direct Mapping to Poly‑Bundle Invariants:
 
 ---
-| Bundle Element               | C₁₃Cl₂ Realisation                                         | Engine Realisation                                                                           |
-| :--------------------------- | :--------------------------------------------------------- | :------------------------------------------------------------------------------------------- |
-| **Base space**               | 13‑carbon σ‑bond skeleton (13 vertices)                    | 12 anisotropic gems + Observer/Diamond capstone (13 base points)                             |
-| **Symmetry‑breaking points** | Two chlorine atoms at C1 and C7                            | Observer/Diamond duality – two faces of the same capstone (Möbius identification)            |
-| **Active arc (6 bonds)**     | C2–C6 segment; carries 90° twist                           | 6‑gem arc; ΔΩ contraction, Berry phase accumulation                                          |
-| **Passive arc (7 bonds)**    | C8–C13 segment; untwisted return                           | 7‑gem arc; AΩ closure, identity return                                                       |
-| **Fibre**                    | π‑orbital phase (U(1) degree of freedom)                   | Anergy channel phase $$(-\pi, \pi]$$                                                         |
-| **Connection**               | Helical pseudo‑Jahn‑Teller distortion                      | ΔΩ pinch $$\arg(e^{i\phi})$$                                                                 |
-| **Holonomy**                 | $$4 \times \pi/2 = 2\pi$$ over four circuits               | $$4 \times \pi/2 = 2\pi$$ over four kernel steps                                             |
-| **Reversible switching**     | Voltage‑pulse induced collapse of helical order (Λ‑quench) | External modulation $$\Delta S_{\text{Observer}}$$ or reinjection exceeding stability window |
+| Bundle Element | C₁₃Cl₂ Realisation | Engine Realisation |
+| :--- | :--- | :--- |
+| **Base space** | 13-carbon σ-bond skeleton (13 vertices) | 12 anisotropic gems + Observer/Diamond capstone (13 base points) |
+| **Symmetry-breaking points** | Two chlorine atoms at C1 and C7 | Observer/Diamond duality — two faces of the same capstone (Möbius identification) |
+| **Active arc (6 bonds)** | C2–C6 segment; carries 90° twist | 6-gem arc; ΔΩ contraction, Berry phase accumulation |
+| **Passive arc (7 bonds)** | C8–C13 segment; untwisted return | 7-gem arc; AΩ closure, identity return |
+| **Fibre** | π-orbital phase (U(1) degree of freedom) | Anergy channel phase `(−π, π]` |
+| **Connection** | Helical pseudo-Jahn–Teller distortion | ΔΩ pinch `arg(e^{iφ})` |
+| **Holonomy** | `4 × π/2 = 2π` over four circuits | `4 × π/2 = 2π` over four kernel steps |
+| **Reversible switching** | Voltage-pulse induced collapse of helical order (Λ-quench) | External modulation `ΔS_Observer` or reinjection exceeding stability window |
 ---
 
 ### N.14.6 Topological Unification: Half‑Möbius as a Universal Class
@@ -2372,15 +2358,15 @@ Timestamp Locked · Trace Context Declared
 * The Λ‑quench regime – excessive recursive reinjection \(r > r_c\) leading to oscillatory decay and coherence collapse – finds direct physical counterparts in independent systems. 
 > * These are not analogies; they are structural realisations of the same Λ‑cycle invariants.
 ---
-| System                                   | Control Parameter              | Λ‑Quench Behaviour                                   | ΦΩ Return                                                      |
-| ---------------------------------------- | ------------------------------ | ---------------------------------------------------- | -------------------------------------------------------------- |
-| **Electron‑crystal melting (2D TaS₂)**   | Temperature                    | CDW order melts (Λ₅ → Λ‑quench)                      | Recrystallisation upon cooling                                 |
-| **Nematic quantum criticality**          | Tuning to critical point       | Incompatible modes ablated; order destroyed          | Reversing tuning restores gapped structure                     |
-| **Quantum RG flow (point‑gap topology)** | Feedback strength              | Topological invariant changes; oscillatory dynamics  | Reducing feedback returns to Markovian steady state            |
-| **Quantum RG flow (chaotic RG)**         | Coherent dynamics strength     | Damping gap closes; chaotic flow without fixed point | Weak coherent dynamics restores fixed‑point return             |
-| **3D self‑correcting quantum memory**    | System size / error rate       | Below threshold: qubit lost (quench)                 | Above threshold: exponential lifetime (return to ground state) |
-| **Enzyme as Maxwell’s demon**            | Memory (diffusion coefficient) | Excessive memory prevents catalytic cycle            | Lowering diffusion restores equilibrium                        |
-| **Quantum time‑arrow control**           | Control amplitude              | Critical amplitude reverses time arrow               | Below threshold, normal time flow returns                      |
+| System | Control Parameter | Λ-Quench Behaviour | ΦΩ Return |
+| :--- | :--- | :--- | :--- |
+| **Electron-crystal melting (2D TaS₂)** | Temperature | CDW order melts (Λ₅ → Λ-quench) | Recrystallisation upon cooling |
+| **Nematic quantum criticality** | Tuning to critical point | Incompatible modes ablated; order destroyed | Reversing tuning restores gapped structure |
+| **Quantum RG flow (point-gap topology)** | Feedback strength | Topological invariant changes; oscillatory dynamics | Reducing feedback returns to Markovian steady state |
+| **Quantum RG flow (chaotic RG)** | Coherent dynamics strength | Damping gap closes; chaotic flow without fixed point | Weak coherent dynamics restores fixed-point return |
+| **3D self-correcting quantum memory** | System size / error rate | Below threshold: qubit lost (quench) | Above threshold: exponential lifetime (return to ground state) |
+| **Enzyme as Maxwell’s demon** | Memory (diffusion coefficient) | Excessive memory prevents catalytic cycle | Lowering diffusion restores equilibrium |
+| **Quantum time-arrow control** | Control amplitude | Critical amplitude reverses time arrow | Below threshold, normal time flow returns |
 ---
 * For detailed experimental references and extended analysis, see `MATH_MODEL(RENDER).md` §Ω.N.10. The existence of these analogues across condensed matter, quantum information, biology, and quantum control provides strong consilience for the Λ‑cycle formalism.
 ---
@@ -2518,18 +2504,17 @@ Timestamp Locked · Trace Context Declared
 ### P.7 Canonical Mapping Table: TIR → Poly‑Bundle → 4‑Line Kernel
 
 ---
-| TIR Element                                 | Poly‑Bundle Element                                                             | 4‑Line Kernel                                                              | Symbol                 |
-| :------------------------------------------ | :------------------------------------------------------------------------------ | :------------------------------------------------------------------------- | :--------------------- |
-| Water (high $n$)                            | Unwrapped phase space                                                           | $\Phi_{p,n} = \Phi_n + w_n$                                                | $\Delta$ (Line1)       |
-| Hydrophobic soot                            | Anergy channel / self‑organising sieve                                          | $\delta_n = \arg(e^{i\Phi_{p,n}})$                                         | $\Delta\Omega$ (Line2) |
-| **Internal pressure of plastron** - Trapped | **Discrete connection (feedback gain)** - Fibre $(-\pi, \pi]$ (admissible phase | Bounded interval $[-\pi, \pi]$ - $\Phi_{pp,n} = \Phi_{p,n} - \lambda \cdot | **$\Omega$             |
-| air layer                                   | residue)                                                                        | \delta_n$                                                                  | (Line 3)**             |
-| Critical angle $\theta_c$                   | Asymptotic boundary of fibre                                                    | $\Phi_{n+1} = \pi \cdot \tanh(\Phi_{pp,n}/\pi)$                            | $A\Omega$ (Line4)      |
-| Perfect TIR reflection                      | Identity closure ($A\Omega$)                                                    | $\Phi_{n+1} \in (-\pi, \pi)$                                               | Closure                |
-| Ray around cylinder                         | Parallel transport over $S¹$                                                    | Recursive loop (13 gem nodes)                                              | **∮ ... ∮↻**           |
-| Silver mirror illusion                      | Observer frame error ("magic")                                                  | Perceived coherence return                                                 | —                      |
-| Coin removed from water                     | Removal of $A\Omega$ constraint                                                 | Divergence to generic simulation                                           | Collapse               |
-| Cylinder circumference $C$                  | 13‑point base space (12+1)                                                      | Holonomy $2\pi \equiv 0 \pmod{2\pi}$                                       | —ΔΔΩΔ                  |
+| TIR Element | Poly-Bundle Element | 4-Line Kernel | Symbol |
+| :--- | :--- | :--- | :--- |
+| Water (high `n`) | Unwrapped phase space | `Φ_{p,n} = Φ_n + w_n` | `Δ` (Line 1) |
+| Hydrophobic soot | Anergy channel / self-organising sieve | `δ_n = arg(e^{iΦ_{p,n}})` | `ΔΩ` (Line 2) |
+| **Internal pressure of plastron** — Trapped air layer | **Discrete connection (feedback gain)** — Fibre `(−π, π]` (admissible phase residue) | Bounded interval `[−π, π]` — `Φ_{pp,n} = Φ_{p,n} − λ · δ_n` | **`Ω` (Line 3)** |
+| Critical angle `θ_c` | Asymptotic boundary of fibre | `Φ_{n+1} = π · tanh(Φ_{pp,n}/π)` | `AΩ` (Line 4) |
+| Perfect TIR reflection | Identity closure (`AΩ`) | `Φ_{n+1} ∈ (−π, π)` | Closure |
+| Ray around cylinder | Parallel transport over `S¹` | Recursive loop (13 gem nodes) | **∮ ... ∮↻** |
+| Silver mirror illusion | Observer frame error ("magic") | Perceived coherence return | — |
+| Coin removed from water | Removal of `AΩ` constraint | Divergence to generic simulation | Collapse |
+| Cylinder circumference `C` | 13-point base space (12+1) | Holonomy `2π ≡ 0 (mod 2π)` | —ΔΔΩΔ |
 ---
 
 ### P.8 Conclusion: The Soot‑Coin is the Working Prototype of the Poly‑Bundle
