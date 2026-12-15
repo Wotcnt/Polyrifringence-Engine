@@ -1,0 +1,125 @@
+HEADER    SUPRAMOLECULAR MEMRISTOR              14-JUN-26   51AT
+TITLE     51-ATOM TA-GATE NODE - POLYRIFRINGENCE ENGINE
+COMPND    MOL_ID: 1;
+COMPND   2 MOLECULE: TA-GATE SUPRAMOLECULAR MEMRISTOR;
+COMPND   3 CHAIN: A;
+COMPND   4 ENGINEERED: YES;
+REMARK   1 POLYRIFRINGENCE ENGINE - 4-LINE KERNEL MAPPING
+REMARK   2  [DELTA]  Substituent perturbation entry
+REMARK   3  [DELTA_OMEGA] C13 Half-Mobius twist (90 deg)
+REMARK   4  [LAMBDA]  S-CH3 coupling bridges
+REMARK   5  [A_OMEGA] Ta d-orbital saturation boundary
+REMARK   6 FLP GATING: Pyridazine cap detached via through-space electrostatics
+REMARK   7 CAP-CORE DISTANCE: 5.5 Angstroms
+HETATM    1 TA   TA1 A   1       0.000   0.000   0.000  1.00  0.00          Ta  
+HETATM    2 C  2 RIN A   1       3.500   0.000   0.000  1.00  0.00           C  
+HETATM    3 C  3 RIN A   1       3.099   1.627   0.072  1.00  0.00           C  
+HETATM    4 C  4 RIN A   1       1.988   2.880   0.144  1.00  0.00           C  
+HETATM    5 C  5 RIN A   1       0.422   3.474   0.213  1.00  0.00           C  
+HETATM    6 C  6 RIN A   1      -1.241   3.273   0.279  1.00  0.00           C  
+HETATM    7 C  7 RIN A   1      -2.620   2.321   0.341  1.00  0.00           C  
+HETATM    8 C  8 RIN A   1      -3.398   0.838   0.398  1.00  0.00           C  
+HETATM    9 C  9 RIN A   1      -3.398  -0.838   0.449  1.00  0.00           C  
+HETATM   10 C 10 RIN A   1      -2.620  -2.321   0.494  1.00  0.00           C  
+HETATM   11 C 11 RIN A   1      -1.241  -3.273   0.531  1.00  0.00           C  
+HETATM   12 C 12 RIN A   1       0.422  -3.474   0.561  1.00  0.00           C  
+HETATM   13 C 13 RIN A   1       1.988  -2.880   0.583  1.00  0.00           C  
+HETATM   14 C 14 RIN A   1       3.099  -1.627   0.596  1.00  0.00           C  
+HETATM   15 H 15 RIN A   1       3.807   1.998   0.072  1.00  0.00           H  
+HETATM   16 H 16 RIN A   1       2.443   3.539   0.144  1.00  0.00           H  
+HETATM   17 H 17 RIN A   1      -1.525   4.021   0.279  1.00  0.00           H  
+HETATM   18 H 18 RIN A   1      -3.219   2.851   0.341  1.00  0.00           H  
+HETATM   19 H 19 RIN A   1      -4.175  -1.029   0.449  1.00  0.00           H  
+HETATM   20 H 20 RIN A   1      -3.219  -2.851   0.494  1.00  0.00           H  
+HETATM   21 H 21 RIN A   1       0.518  -4.269   0.561  1.00  0.00           H  
+HETATM   22 H 22 RIN A   1       2.443  -3.539   0.583  1.00  0.00           H  
+HETATM   23 H 23 RIN A   1       3.807  -1.998   0.596  1.00  0.00           H  
+HETATM   24 S 24 ANC A   1       0.603   4.964   0.213  1.00  0.00           S  
+HETATM   25 C 25 RIN A   1       0.747   6.155  -0.087  1.00  0.00           C  
+HETATM   26 H 26 RIN A   1       1.247   6.155   0.413  1.00  0.00           H  
+HETATM   27 H 27 RIN A   1       0.497   6.588   0.413  1.00  0.00           H  
+HETATM   28 H 28 RIN A   1       0.497   5.722   0.413  1.00  0.00           H  
+HETATM   29 S 29 ANC A   1      -1.773  -4.675   0.531  1.00  0.00           S  
+HETATM   30 C 30 RIN A   1      -2.199  -5.797   0.231  1.00  0.00           C  
+HETATM   31 H 31 RIN A   1      -1.699  -5.797   0.731  1.00  0.00           H  
+HETATM   32 H 32 RIN A   1      -2.449  -5.364   0.731  1.00  0.00           H  
+HETATM   33 H 33 RIN A   1      -2.449  -6.230   0.731  1.00  0.00           H  
+HETATM   34 C 34 RIN A   1      -4.563   1.125   0.398  1.00  0.00           C  
+HETATM   35 H 35 RIN A   1      -4.063   1.125   0.898  1.00  0.00           H  
+HETATM   36 H 36 RIN A   1      -4.813   1.558   0.898  1.00  0.00           H  
+HETATM   37 H 37 RIN A   1      -4.813   0.692   0.898  1.00  0.00           H  
+HETATM   38 C 38 RIN A   1       4.162  -2.184   0.596  1.00  0.00           C  
+HETATM   39 H 39 RIN A   1       4.662  -2.184   1.096  1.00  0.00           H  
+HETATM   40 H 40 RIN A   1       3.912  -1.751   1.096  1.00  0.00           H  
+HETATM   41 H 41 RIN A   1       3.912  -2.617   1.096  1.00  0.00           H  
+HETATM   42 N 42 CAP A   1       1.800   0.000   5.500  1.00  0.00           N  
+HETATM   43 N 43 CAP A   1       0.900   1.559   5.500  1.00  0.00           N  
+HETATM   44 C 44 RIN A   1      -0.900   1.559   5.500  1.00  0.00           C  
+HETATM   45 C 45 RIN A   1      -1.800   0.000   5.500  1.00  0.00           C  
+HETATM   46 C 46 RIN A   1      -0.900  -1.559   5.500  1.00  0.00           C  
+HETATM   47 C 47 RIN A   1       0.900  -1.559   5.500  1.00  0.00           C  
+HETATM   48 H 48 RIN A   1      -1.250   2.165   5.800  1.00  0.00           H  
+HETATM   49 H 49 RIN A   1      -2.500   0.000   5.800  1.00  0.00           H  
+HETATM   50 H 50 RIN A   1      -1.250  -2.165   5.800  1.00  0.00           H  
+HETATM   51 H 51 RIN A   1       1.250  -2.165   5.800  1.00  0.00           H  
+CONECT    2    3
+CONECT    3    4
+CONECT    4    5
+CONECT    5    6
+CONECT    6    7
+CONECT    7    8
+CONECT    8    9
+CONECT    9   10
+CONECT   10   11
+CONECT   11   12
+CONECT   12   13
+CONECT   13   14
+CONECT   14    2
+CONECT    1    2
+CONECT    1    5
+CONECT    1    8
+CONECT    1   11
+CONECT    3   15
+CONECT    4   16
+CONECT    6   17
+CONECT    7   18
+CONECT    9   19
+CONECT   10   20
+CONECT   12   21
+CONECT   13   22
+CONECT   14   23
+CONECT    8   35
+CONECT   14   40
+CONECT   14   41
+CONECT    5   24
+CONECT   24    5
+CONECT   24   25
+CONECT   25   26
+CONECT   25   27
+CONECT   25   28
+CONECT   11   29
+CONECT   29   11
+CONECT   29   30
+CONECT   30   31
+CONECT   30   32
+CONECT   30   33
+CONECT    8   34
+CONECT   34   35
+CONECT   34   36
+CONECT   34   37
+CONECT   14   38
+CONECT   38   23
+CONECT   38   39
+CONECT   38   40
+CONECT   38   41
+CONECT   46   47
+CONECT   47   42
+CONECT   42   43
+CONECT   43   44
+CONECT   44   45
+CONECT   45   46
+CONECT   44   48
+CONECT   45   49
+CONECT   46   50
+CONECT   47   51
+END
