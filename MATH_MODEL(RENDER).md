@@ -4004,11 +4004,13 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 > * At `x = 6.5`, `x/0.5 = 13` is an integer.
 > * This makes `6.5` a **privileged transition state**—the smallest point at which the dyadic operator produces a complete count of the bundle cardinality.
 ---
-* **Corollary:** 
-* The bundle midpoint `6.5` is a **preserved structure** under scaling:
-> * Under dyadic scaling, it maps to the bundle cardinality `13`.
-> * Under triadic scaling, it preserves the midpoint structure (`3 × 6.5`).
-> * The seed `0.5` is the **normalised pivot** of both operators, and the bundle midpoint `6.5` is its denormalised realisation.
+* **Corollary (Bundle Cardinality Generator):** 
+> * The bundle midpoint `6.5` is the **unique state** in the 13-point bundle whose dyadic image exactly equals the total bundle cardinality: `6.5 / 0.5 = 13 = |B|`.
+> * While other half-integers (e.g., `0.5, 1.5, ... 5.5`) and all integers also map to integers under the dyadic operator `x → x/0.5`, `6.5` is uniquely the arithmetic midpoint that generates the cardinality of the base space.
+> * This makes `6.5` the **Cardinality Generator**—the exact structural hinge where the normalized seed (`0.5`) scales to perfectly mirror the entire 13-point Poly-Bundle.
+> 
+* ⚠️ AUDIT NOTE / DISCOVERY: The previous claim that 6.5 is the "minimum non-integer state that maps to an integer" was algebraically refuted. Any half-integer or integer maps to an integer under x/0.5. The invariant has been re-anchored: 6.5's uniqueness is not a unique integer transition, but the exact Bundle Cardinality Mirroring (6.5/0.5 = 13). 
+> * Status: ⚠️ *REFINED: ALGEBRAIC MISSTATEMENT RECONCILED.*
 ---
 * **Dual Tower Formation:**
 > * The dyadic tower rooted at `6.5`:
