@@ -1654,7 +1654,8 @@ $$
 > $$\Phi^* \approx \pm 0.9401\pi \approx \pm 2.954\text{ rad}.$$
 >
 * The $`\text{A}\Omega`$ wall still guarantees $`|\Phi| < \pi`$, but the kernel reorganises into a **bistable memory cell**: 
-> * It acts as a perfect binary flip‑flop, storing a $`1`$ or a $`0`$ depending on which wall it hugs.
+> * It acts as a binary flip‑flop within the modular basin, storing a $`1`$ or a $`0`$ depending on which wall it hugs. 
+> * This latching is **not** robust to unbuffered macroscopic shocks — see the Scope Note under the λ Bifurcation Taxonomy.
 > * This demonstrates that the kernel is not merely a stabiliser but a **universal phase primitive**—by varying $`\lambda`$, the same four‑line structure can serve as a filter, a modulator, or a memory cell, suggesting a complete analog/optical computing architecture built from interconnected kernel instances.
 ---
 * **$`\lambda`$ Bifurcation Taxonomy — Dynamical Phases:**
@@ -1684,6 +1685,14 @@ $$
 > * $`\lambda = 2`$: **Algebraic** (marginal, slow)
 > * $`\lambda > 2`$: **Period-2 Oscillator** (exponentially stable clock)
 * This confirms the claim that the kernel is a **universal phase primitive** — not merely a stabiliser with unusual edge cases, but a single parameterised structure whose dynamical character spans memory cell, passive clipper, stabiliser, critical oscillator, algebraic reset, and period‑2 clock generator by continuous parameter variation.
+* **Scope Note on Bistable Memory ($\lambda < 0$):**
+> * The bistable flip-flop behaviour is confined to the **modular basin**. The stored bit is the sign of the state relative to the unstable origin. For $\lambda < 0$ the correction *reinforces* displacement ($\Phi_{pp} = \Phi_p + |\lambda|\delta$), so the two directions are not equivalent:
+* **Clean latch window** (no wrap, no sign change): $-\Phi^* < S < \pi - \Phi^*$. For $\lambda = -0.85$: $-2.953 < S < 0.188$ rad.
+* **Bit-flip threshold:** $S < -\Phi^* \approx -2.953$ rad. Negative shocks beyond this drive the state through the origin into the opposite well.
+* **Positive shocks:** sign is preserved even under wrap, because $\Phi_{pp}$ is dominated by $\Phi_p$. The magnitude clamps to $+\pi$ and re-converges to $+\Phi^*$.
+> * The conservative symmetric specification $|S| < \pi - |\Phi^*| \approx 0.188$ rad is the intersection of the clean-window bounds — a valid single-number spec, but ~15× over-conservative on the negative side and not the flip threshold.
+* For $\lambda > 2$ the attractor is the period-2 orbit $\{\pm p\}$, whose sign alternates deterministically and carries no bit unless decoded by parity-aware sampling.
+> * Latch claims in the table above are therefore **conditional**, not unassisted. See §Winding-Number Collapse — *Critical Boundary Condition: The Static Latch and Macroscopic Shocks*.
 ---
 * **Empirical Validation – Orthogonal Mesh Amplification:**
 ---
