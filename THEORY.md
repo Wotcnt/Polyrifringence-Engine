@@ -2897,7 +2897,7 @@ $$
 > * The **ghost bit** — the missing `+1` that separates a Conner Number $N_n$ from its Mersenne counterpart $2^n-1$ (Appendix O.3) — manifests in the language domain as the gap between the original text and its cipher. 
 > * The cipher is the Mersenne‑adjacent entity; the original is one sentinel‑bit away. Under extreme noise ($w_t = 1000\pi$), the kernel’s phase saturates to $\pi$, and the output becomes the all‑ones token (e.g. `11111111 11111111` for $M=16$). 
 > * This is the **Ghost Bit Completing the Circuit** — the machine, under catastrophic stress, reaches for the forbidden Mersenne completion, producing a token that is exactly one bit away from the Conner ideal. 
-> * The 45 GV/m field that is the electrostatic shadow of the ghost bit in the molecular transistor (O.9.4) finds its linguistic analogue in the **information pressure** of the one‑way projection and the saturated output under extreme noise: the cipher text is the stable, self‑referential state; the original text is the excited state that collapses into it upon measurement (the Conner collapse).
+> * The pressure invariant 45 that is the arithmetic shadow of the ghost bit in the molecular transistor (O.9.4) finds its linguistic analogue in the **information pressure** of the one‑way projection and the saturated output under extreme noise: the cipher text is the stable, self‑referential state; the original text is the excited state that collapses into it upon measurement (the Conner collapse).
 ---
 
 ### Q.2 The Kernel–Language Mapping
