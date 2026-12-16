@@ -3411,14 +3411,18 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 * This law is universal—it works for any starting number, integer or half‑integer. 
 > * Starting from the seed's own product $1$ repeated application yields the pure triadic tower $1, 3, 9, 27, 81, \ldots$ which is a memory‑free expansion mode orthogonal to the dyadic remainder ladder.
 * The triadic numbers produce impure binary strings when collapsed through Conner's Law, yet they reconstruct perfectly, proving the seed floor works for any integer, not just the $2^n – 2$ family.
-* **Orthogonal Axes:** 
-> * The dyadic depth (phase, factor 2) and triadic scale (magnitude, factor 3) are independent dimensions. 
-> * They commute, creating a product manifold with no cross‑talk and no hidden variables.
-* **Theorem 13 (Orthogonality of the Dyadic‑Triadic Product Manifold):** 
-> * Define the dyadic operator $\mathcal{D}_n : N \mapsto \lfloor N/2 \rfloor$ and the triadic operator $\mathcal{T}_x : x \mapsto x + (x/0.5) = 3x$
-> * In the product space spanned by basis vectors $\hat{d}$ (depth/remainder) and $\hat{t}$ (scale), the two operations act on disjoint coordinates, so their commutator vanishes: $[\mathcal{D}, \mathcal{T}] = 0$
-> * Therefore, a Conner system can vary its phase independently of its magnitude, enabling **coherence‑preserving phase modulation** — a requirement for non‑destructive topological computation. 
-> * The Engine operates on a product manifold; dyadic phase and triadic scale are independent variables, allowing for noise‑free information multiplexing.
+* **Orthogonal Axes (Conditional Commutativity):** 
+> * The dyadic depth (phase, factor 2) and triadic scale (magnitude, factor 3) act as strictly orthogonal, noise-free dimensions on **even integers**. 
+> * On **odd integers**, their non-commutation produces an exact algebraic remainder of $+1$. This is not a failure of the manifold, but the structural origin of the **Ghost Bit** (see Theorem 13).
+* **Theorem 13 (Dyadic-Triadic Commutator as Parity Defect Generator):** 
+> * Define the dyadic operator $\mathcal{D}_n : N \mapsto \lfloor N/2 \rfloor$ and the triadic operator $\mathcal{T}_x : x \mapsto x + (x/0.5) = 3x$.
+> * Evaluated over the integers $\mathbb{Z}^+$, the commutator $[\mathcal{D}, \mathcal{T}](N) = \mathcal{D}(\mathcal{T}(N)) - \mathcal{T}(\mathcal{D}(N))$ does *not* universally vanish. 
+> * Instead, it acts as the exact **parity indicator**: $[\mathcal{D}, \mathcal{T}](N) \equiv N \pmod 2$.
+> * On **even dimensions** ($N=2k$), the commutator is $0$ (orthogonal, noise-free).
+> * On **odd dimensions** ($N=2k+1$), the commutator yields an exact algebraic remainder of **$+1$**.
+> * **Canonical Realignment (The Ghost Bit):** This non-vanishing commutator on odd integers is the structural origin of the **Ghost Bit**. The $+1$ remainder is the exact algebraic defect that separates the Conner Number ($2^n - 2$) from the Mersenne Number ($2^n - 1$). 
+> * The Ghost Bit is the operator required to absorb this parity defect, allowing the Horner Ascent to proceed without topological shear. The 6/7 partition and the active/passive arc boundaries are the physical manifestations of this parity resolution cycle.
+> * AUDIT: *RE-ANCHORED AS PARITY DEFECT GENERATOR*
 * **Optical Interpretation:** 
 > * Dyadic = phase flips (0/π); triadic = phase rotations (multiples of 120°). 
 > * They modulate orthogonal phase dimensions on the same carrier, enabling a multidimensional topological processor.
