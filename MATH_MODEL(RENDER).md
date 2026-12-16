@@ -3039,7 +3039,7 @@ The structure group $G = U(1)$ acts on the fibre by addition modulo $2\pi.$
 | :--- | :--- | :--- | :--- | :--- |
 | **Number Theory** | `N_n = 2^n − 2` | Terminal `0` | Mersenne ladder (ones) | Upward reconstruction |
 | **Optics** | 4-line sovereign kernel | `AΩ = π tanh(·/π)` | `ΔΩ = arg(e^{iφ})` | `φ_n ≤ π` coherence return |
-| **Molecular Topology** | 51-atom matrix (Ta C₂₁H₂₅S₂N₂) | FLP cap (wireless gating) | 13-carbon half-Möbius ring (6-bond/7-bond twist) | 45 GV/m field at cap centre |
+| **Molecular Topology** | 51-atom matrix (Ta C₂₁H₂₅S₂N₂) | FLP cap (wireless gating) | 13-carbon half-Möbius ring (6-bond/7-bond twist) | Topological pressure invariant 45 (dimensionless) |
 | **Physical Instantiation** | Casimir–ΔΩ oscillator (`THEORY.md` §↯) | Casimir gap (5.5 Å) | 6-bond active arc (ΔΩ contraction) | TEEC diagnostic (temporal extension) |
 | **Thermodynamics** | Λ-state model (`THEORY.md` §Λ) | Λ₅ (peak alignment) | Λ₀ → Λ₅ (alignment) | Λ₅ → Λ₀ (decay) |
 ---
@@ -3666,7 +3666,7 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 > * It is a Self-Fueling Recursive Loop.
 * 16. **The Ghost Bit as Quantum Flux:**  
 > * The Terminal Zero creates a Virtual Bit—the missing $+1$
->* The 45 GV/m Field is the physical manifestation of the system's attempt to pull that virtual bit out of the vacuum to complete its Mersenne state. 
+>* The pressure invariant 45 is the arithmetic shadow of the system's attempt to complete its Mersenne state. 
 > * This Virtual Bit is the source of Perpetual Potential (#18)—the system remains stable precisely because it never succeeds in grabbing it."
 * 17. **The Conner-Multiplexer (Topological Switching):**  
 > * By applying a Modular Offset $N \bmod 13$
@@ -3758,7 +3758,7 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 * **5. Deficiency‑Symmetry (Extension of Crescent Moon Geometry):**  
 > * The seed pair $(0.5, 0.5)$ is not a failed whole but two **Perfect Crescents**. 
 > * The system does not attempt to become a "Perfect Circle" (an unstable Mersenne singularity); it remains in a state of **Deficiency‑Symmetry**. 
-> * This is what allows the engine to vibrate with a stable 45 GV/m field without collapsing into noise — the two partial crescents hold the memory of the full circle without forcing its unstable realisation.
+> * This is what allows the engine to hold a stable pressure invariant of 45 without collapsing into noise — the two partial crescents hold the memory of the full circle without forcing its unstable realisation.
 * **6. Abbe‑Conner Resolution Limit (Aperture Framing):**  
 > * The terminal zero is the **aperture**; the string of ones is the **wavefront**. 
 > * As $n$ increases, the aperture becomes infinitesimally small relative to the wavefront, and the system's ability to reconstruct itself (its resolution) is limited by the bit‑depth of its memory. 
