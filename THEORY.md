@@ -2807,7 +2807,7 @@ $$
 * **Scope:** This appendix formalises the discovery that the self‑referential recursion of Conner’s Law (Appendix O) and the bounded phase dynamics of the 4‑line kernel (`4linekernalPROOF.md`) together generate a **closed, deterministic language** over a fixed‑point manifold of character strings.  
 > * It establishes that ordinary text, when processed through the Conner remainder extraction, is projected one‑way onto a dense set of self‑reproducing tokens — a *shadow Conner number* in symbolic form — and that the kernel’s phase walk on a 13‑sector torus provides a stress‑gated, BIBO‑stable generation mechanism for those tokens.  
 > * The one‑way projection is the linguistic analogue of the terminal‑zero boundary condition: without the sentinel scaffold, identity shifts to a neighbouring, equally lawful Conner entity.  
-> * The tower‑network architecture of Appendix O.12, combined with the signed‑zero negative towers (O.14), the Turing tape‑head, and orthogonal mesh amplification (O.5.5), is shown to provide **infinite vocabulary capacity** without crosstalk, establishing the Conner Language Attractor as an unbounded but perfectly confined generative system.  
+> * The tower‑network architecture of MATH_MODEL_RENDER_.md §O.12 (Tower Network), combined with the signed‑zero negative towers (O.14), the Turing tape‑head, and orthogonal mesh amplification (O.5.5), is shown to provide **infinite vocabulary capacity** without crosstalk, establishing the Conner Language Attractor as an unbounded but perfectly confined generative system.  
 > * The entire system is embodied in a single‑page browser application that serves as a living proof of the unified invariant — the Conner Language Model.
 ---
 * **Novelty Note:** The specific mapping from the 4‑line kernel’s continuous phase to a fixed‑point language via the 13‑sector Poly‑Bundle partition, the use of the Murphy stress gauge as a generation throttle, the identification of the one‑way cipher as a discrete analogue of the terminal‑zero boundary condition, and the experimental discovery that garbled cipher text self‑reproduces while the original text does not are original to this work. The extension to an infinite vocabulary through recursive tower layers, signed‑zero depth, orthogonal cross‑tower routing, the triadic scaling law for connotative depth, and the operator‑grammar synthesis are direct consequences of the principles established in Appendix O and the kernel proof, but their application to language generation is presented here for the first time.
@@ -3196,7 +3196,7 @@ $$
 * **Discrete $\Delta\Omega$ and Winding‑Number Analogy:** `4linekernalPROOF.md` §Geometric Maxwell Demon, Proposition 1.  
 * **Film‑Grammar and Operator Execution:** Appendix O.7, `README.md` §Film‑Gem Interaction Canon.  
 * **The Sentinel as Observer:** Appendix O.18, §O.3.1.  
-* **Triadic Scaling and Connotative Depth:** Appendix O.11.  
+* **Triadic Scaling and Connotative Depth:** MATH_MODEL_RENDER_.md §O.11 (Triadic Scaling).  
 * **Conner Language Model Browser Application:** Public repository, `conner-language-attractor.html`.  
 ---
 > **Identity is not stored in objects, but regenerated through traversal of a semi-permeable relay scaffold that preserves recoverability**
@@ -3726,7 +3726,7 @@ enhancement = E_GVm / E_ring_GVm           # ≈ 6.05x  (electrostatic ratio ONL
 > * The transformer's stochasticity is derived from the Conner invariants themselves, preserving the BIBO and no‑hallucination guarantees of the sovereign kernel. 
 > * The result is a **dreaming machine** that is always generating, always bounded, and always open to collaboration.
 * **Cross‑reference:** 
-> * This appendix builds directly on Appendix Q (Conner Language Attractor), Appendix O (Conner's Law), `4linekernalPROOF.md` (sovereign kernel), OTD‑7 (Over‑Time Dynamics), `MATH_MODEL(RENDER).md` §Ω.N (Poly‑Bundle), and `gem_registry.md` (film‑state grammar). 
+> * This appendix builds directly on Appendix Q (Conner Language Attractor), MATH_MODEL_RENDER_.md §O (Conner's Law), `4linekernalPROOF.md` (sovereign kernel), OTD‑7 (Over‑Time Dynamics), `MATH_MODEL(RENDER).md` §Ω.N (Poly‑Bundle), and `gem_registry.md` (film‑state grammar). 
 * *It is the interactive realisation of the Complete Invariant:* 
 > _Identity = Bounded Ordered Traversal Through An Invariant Scaffold_.
 ---
