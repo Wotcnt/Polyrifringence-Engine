@@ -1298,17 +1298,27 @@ $$
 ---
 * **Winding‑Number Collapse (Fractalisation to Base Space):**
 ---
-> * The $`\Delta\Omega`$ operator $`\delta = \arg(e^{i\phi})`$ is not a destructive clamp. 
-> * It **fractalises** unbounded phase information onto the compact base space $`S^1`$.
-> * For any integer $`k`$, $`\arg(e^{i(\phi + 2\pi k)}) = \arg(e^{i\phi})`$. 
+> * The $\Delta\Omega$ operator $\delta = \arg(e^{i\phi})$ is not a destructive clamp. 
+> * It **fractalises** unbounded phase information onto the compact base space $S^1$.
+> * For any integer $k$, $\arg(e^{i(\phi + 2\pi k)}) = \arg(e^{i\phi})$. 
 > * Thus, **integer winding numbers are compacted**, but the **fractional residue** is fully preserved.
 * **Qualification:** 
-> * The residue values for $`\phi`$ and $`\phi + 2\pi k`$ are identical, but the full kernel outputs need not be identical on their first update because $`\Phi_{pp} = \Phi_p - \lambda\delta`$ retains the unwrapped $`\Phi_p`$ before terminal saturation. 
-> * For large positive winding, both outputs may be numerically close to $`\pi`$; 
-> * They are not generally $`\pi \cdot \tanh(0.15)`$.
-* Thus $`\Delta\Omega`$ is a many-to-one quotient operation: 
-> * It discards winding information when forming $`\delta`$. 
+> * The residue values for $\phi$ and $\phi + 2\pi k$ are identical, but the full kernel outputs need not be identical on their first update because $\Phi_{pp} = \Phi_p - \lambda\delta$ retains the unwrapped $\Phi_p$ before terminal saturation. 
+> * For large positive winding, both outputs may be numerically close to $\pi$; 
+> * They are not generally $\pi \cdot \tanh(0.15)$.
+* Thus $\Delta\Omega$ is a many-to-one quotient operation: 
+> * It discards winding information when forming $\delta$. 
 * The full update later retains only what is represented in its bounded scalar state; this is not lossless information compression of the real line.
+* **Critical Boundary Condition: The Static Latch and Macroscopic Shocks**
+> * While the kernel exhibits "Instantaneous Transient Recovery" for bounded phase residues, it is **not a zero-cycle shock waveguide** for raw, unwrapped macroscopic shocks ($|S| \gg \pi$). 
+> * Under a large unwrapped shock, Line 3 (`Φ_pp = Φ_p − λ·δ`) retains the unwrapped magnitude of `Φ_p` before the terminal AΩ saturation. 
+> * Consequently, the state is irrevocably projected to the boundary (`±π`) in **Cycle 1**, discarding the integer winding number and any stored bistable memory state.
+* **Memory Storage Validity Conditions:**
+> * For the kernel to function as a robust non-volatile latch (e.g., in the $\lambda < 0$ bistable regime), one of the following must hold:
+1. **Modular Pre-conditioning:** Phase perturbations must be kept strictly within the modular basin ($|S| < \pi - \Phi^*$).
+2. **Parity-Aware Sampling:** The memory must be decoded via even-cycle sampling ($b_m = \text{sign}(\Phi_{2m})$) to recover the fractional residue after the bulk winding is sandblasted.
+3. **Architectural Modification:** Line 3 must be modified to use the modular residue (`δ_n - λ·δ_n`) instead of the unwrapped phase (`Φ_p - λ·δ_n`) to preserve the winding state across the AΩ clamp.
+> *[❌ REFUTED: UNASSISTED STATIC LATCH UNDER RAW SHOCK → 🛡️ RE-ANCHORED: TOPOLOGICAL COMPACTIFIER / GABRIEL'S HORN DEMON]*
 ---
 * **Convergence Depth (noiseless, canonical regime):**
 ---
