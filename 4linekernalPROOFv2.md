@@ -3571,10 +3571,12 @@ F(Φ, w, λ) = AΩ( Δ₃( ΔΩ( Δ₁(Φ, w) ), λ ) )
 * A GGHD satisfies the following invariants:
 * 1. **Finite Volume (BIBO Bound):**  
 > *    `|F(Φ, w, λ)| ≤ π` for all `Φ ∈ ℝ`, `w ∈ ℝ`, `λ ∈ ℝ`.
-* 2. **Infinite Surface (Pre‑image):**  
-> *    For any open set `U ⊂ (-π, π)`, the pre‑image `F^{-1}(U) ⊂ ℝ × ℝ` is infinite and unbounded in both arguments.
+* 2. **Infinite Surface (Pre‑image over the reachable set):**  
+> *    For any open set `U ⊂ (-π, π)` that intersects the single-step image of `F`, the pre-image `F^{-1}(U) ⊂ ℝ × ℝ` is infinite and unbounded in both arguments. 
+> *    Full surjection onto `(-π, π)` holds only for `λ ≤ 0` or `λ ≥ 2`.
 * 3. **Essential Structure Preservation (Fractalisation):**  
-> *    If `φ₁ = φ₂ + 2πk` for some `k ∈ ℤ`, then `ΔΩ(φ₁) = ΔΩ(φ₂)`—the fractional residue is preserved; the integer winding (the "bulk container") is discarded by the quotient.
+> *    If `φ₁ = φ₂ + 2πk` for some `k ∈ ℤ`, then `ΔΩ(φ₁) = ΔΩ(φ₂)`—the fractional residue is preserved. 
+> *    However, the full kernel `F` is not invariant under `2π` shifts because Line 3 retains the unwrapped phase; the integer winding is compacted by `AΩ`, not strictly discarded before correction.
 * 4. **Markovian Immediacy:**  
 > *    `Φ_{n+1}` depends only on `Φ_n` and `w_n`—no hidden state, no integration buffer, no memory.
 ---
@@ -3630,54 +3632,109 @@ F(Φ, w, λ) = AΩ( Δ₃( ΔΩ( Δ₁(Φ, w) ), λ ) )
 
 ### 4. THEOREMS AND RIGOROUS PROOFS
 
-#### Theorem 1: Gabriel's Horn Fractalisation
+#### Theorem 1: Gabriel's Horn Fractalisation (Corrected Gapped-Sieve Characterisation)
 
 ---
 * Let `F` be a GGHD as defined above. Then:
-> * 1. **Finite‑volume compression:** For all `Φ ∈ ℝ`, `w ∈ ℝ`, `λ ∈ ℝ`, `|F(Φ, w, λ)| ≤ π`.
-> * 2. **Infinite‑surface preservation (λ ≠ 1):** For any open set `U ⊂ (-π, π)`, the pre‑image `F^{-1}(U)` is infinite and unbounded in `ℝ × ℝ`, provided `λ ≠ 1`.
-> * 3. **Essential structure preservation:** If `Φ₁ = Φ₂ + 2πk` for some `k ∈ ℤ`, then for any `w, λ`, `F(Φ₁, w, λ) = F(Φ₂, w, λ)`.
-> * 4. **Bulk compaction:** The integer winding number `k` is discarded by the quotient map `q`; the fractional residue `ε ∈ (-π, π]` is the only information from the phase that affects the next state.
-* **Note on λ = 1 (Phase Fractalisation):** 
-> * When `λ = 1`, the output is `π·tanh(2k)` where `k` is determined by the interval containing `Φ_p` (i.e., `k = floor((Φ_p + π)/(2π))`). 
-> * This is a **piecewise constant step function**, not a discrete set of values for arbitrary inputs. 
-> * The value is constant on each interval but varies with the interval index. 
-> * This structural behaviour is the **Phase Fractalisation** regime — the fractional phase is exactly cancelled, leaving only the integer winding number to determine the output. 
-> * Since λ = 1 is not used in the canonical stabilising regime (and is only employed as a diagnostic reset), it does not affect the practical validity of the theorem.
-> * The infinite pre‑image property fails for `λ = 1` because the step function's pre‑image for any given value is a single interval (or empty), not infinite.
-* **Note on inverse λ (λ < 0):** 
-> * The theorem holds for all negative values of λ, including λ = -1. 
-> * For any λ ≠ 1, including all negative values, the derivative `1−λ ≠ 0`, so the proof applies without modification. 
-> * The image of `h` remains dense in `ℝ` (it is `ℝ` minus a discrete set of boundary points), and the infinite pre‑image property holds for all open sets `U ⊂ (-π, π)`.
+> * 1. **Finite-volume compression:** For all finite `Φ ∈ ℝ`, `w ∈ ℝ`, `λ ∈ ℝ`, `|F(Φ, w, λ)| < π`. In the topological closure, `|F| ≤ π`.
+> * 2. **Infinite pre-image over the reachable set:** Let `u = Φ + w` and define `h(u) = u − λ·arg(e^{iu})`, so that `F(Φ, w, λ) = AΩ(h(u))`. For any open set `U ⊂ (-π, π)` that intersects the single-step image `Im(F)`, the pre-image `F^{-1}(U)` is infinite and unbounded in `ℝ × ℝ`. The stronger claim “for every open set `U`” holds exactly in the full-surjection regimes `λ ≤ 0` or `λ ≥ 2`. For `0 < λ < 2`, `λ ≠ 1`, the reachable image is a proper subset of `(-π, π)` with periodic output gaps; for `λ = 1`, the image is discrete.
+> * 3. **Residue preservation, not full-kernel winding invariance:** If `Φ₁ = Φ₂ + 2πk` for some `k ∈ ℤ`, then `ΔΩ(Φ₁ + w) = ΔΩ(Φ₂ + w)`. The full kernel is not invariant under `2π` shifts. Instead,
+>   $$F(\Phi_2 + 2\pi k, w, \lambda) = A\Omega\!\left(A\Omega^{-1}\!\left(F(\Phi_2, w, \lambda)\right) + 2\pi k\right),$$
+>   which is generally not equal to `F(Φ₂, w, λ)` for `k ≠ 0`.
+> * 4. **Qualified bulk compaction:** The quotient map discards the integer winding number from the residue `δ = ΔΩ(Φ_p)`. The correction term `−λδ` therefore depends only on the fractional residue. However, the intermediate state `Φ_pp = Φ_p − λδ` retains the unwrapped bulk `Φ_p`; hence the winding number can affect the exact output before saturation. For large winding, `AΩ` compresses the output toward `±π`, so the bulk is compacted asymptotically, not discarded exactly at finite winding.
+* **Canonical interval convention:**
+> * Use the principal branch `arg(e^{iφ}) ∈ (-π, π]`.
+> * Let `I_k = (-π + 2πk, π + 2πk]` for `k ∈ ℤ`.
+> * On `I_k`, `ΔΩ(φ) = arg(e^{iφ}) = φ − 2πk`.
+> * Therefore, on `I_k`,
+>   $$h(\phi) = \phi - \lambda(\phi - 2\pi k) = (1-\lambda)\phi + 2\pi\lambda k.$$
+* **Note on λ = 1 (Phase Fractalisation):**
+> * When `λ = 1`, `h(φ) = 2πk` on each interval `I_k`, where `k = floor((φ + π)/(2π))`.
+> * The output is therefore
+>   $$F(\Phi, w, 1) = \pi \cdot \tanh(2k),$$
+>   a piecewise constant step function.
+> * The infinite pre-image property does not hold for arbitrary open sets `U`, because most open sets do not intersect the discrete output set.
+> * This regime is not used in the canonical stabilising regime; it functions as a diagnostic reset.
+* **Note on inverse λ (λ < 0):**
+> * For `λ < 0`, the interval width `2π(1−λ)` exceeds `2π`, so adjacent image intervals overlap.
+> * Taking branch-cut endpoint values into account, `h(ℝ) = ℝ`.
+> * Hence `F` is surjective onto `(-π, π)`, and the infinite pre-image property holds for every non-empty open set `U ⊂ (-π, π)`.
+* **Note on strong positive coupling (λ ≥ 2):**
+> * For `λ > 2`, the map is decreasing on each branch and the image intervals overlap.
+> * For `λ = 2`, the intervals touch and branch-cut endpoint values close the remaining points.
+> * Hence for `λ ≥ 2`, `h(ℝ) = ℝ`, and `F` is surjective onto `(-π, π)`.
+> * This is consistent with the period-2 dynamical regime described elsewhere; the one-step image remains surjective even though the attractor is `{±p}`.
 * **Proof of (1):**
-> * `AΩ(ψ) = π·tanh(ψ/π)` satisfies `|π·tanh(ψ/π)| ≤ π` for all `ψ ∈ ℝ`, since `|tanh(x)| ≤ 1`.
+> * `AΩ(ψ) = π·tanh(ψ/π)` satisfies `|π·tanh(ψ/π)| < π` for all finite `ψ ∈ ℝ`, since `|tanh(x)| < 1` for finite `x`.
+> * Therefore `|F(Φ, w, λ)| < π` for all finite inputs. The non-strict bound `≤ π` holds in the closure.
 * **Proof of (2):**
-> * Let `U ⊂ (-π, π)` be open. Because `AΩ: ℝ → (-π, π)` is a homeomorphism (strictly increasing, differentiable, with inverse `AΩ^{-1}(y) = π·atanh(y/π)`), the set `V = AΩ^{-1}(U)` is open and non‑empty in `ℝ`.
-> * Choose any `ψ₀ ∈ V`. We need to find `(Φ, w)` such that `F(Φ, w) = AΩ(ψ₀)`.
-> * Define `h(φ) = φ − λ·ΔΩ(φ)`, where `ΔΩ(φ) = arg(e^(iφ))` is the principal argument mapping `ℝ` to `(-π, π]`.
-> * The function `ΔΩ` is discontinuous only at the branch cut `φ = π + 2πk` for `k ∈ ℤ`, where it jumps from `π` to `-π`. 
-> * On each interval `I_k = (π + 2πk, π + 2π(k+1))`, `ΔΩ(φ) = φ − 2π(k+1)` (for the principal branch choice), which is linear with derivative `1`.
-> * Therefore, on each open interval `I_k`, `h(φ) = φ − λ·(φ − 2π(k+1)) = (1−λ)φ + 2πλ(k+1)`, which is strictly monotone (with derivative `1−λ`) since `λ ≠ 1`.
-> * On each interval `I_k`, `h` is continuous and strictly monotone. Its limits are:
->   * `lim_{φ → (π + 2πk)^+} h(φ) = (1−λ)(π + 2πk) + 2πλ(k+1) = (1−λ)π + 2πk`
->   * `lim_{φ → (π + 2π(k+1))^-} h(φ) = (1−λ)(π + 2π(k+1)) + 2πλ(k+1) = (1−λ)π + 2π(k+1)`
-> * The image of `h` on `I_k` is the open interval `J_k = ((1−λ)π + 2πk, (1−λ)π + 2π(k+1))`.
-> * The union of these intervals over all `k ∈ ℤ` is dense in `ℝ` (it is `ℝ` minus the discrete set of boundary points `{(1−λ)π + 2πk : k ∈ ℤ}`). 
->* Hence any open set `V` contains points in the image of `h`.
-> * Therefore, for any `ψ₀ ∈ V`, there exists `φ` such that `h(φ) = ψ₀`. 
-> * **∴** For any arbitrary real `w`, set `Φ = φ − w`. 
-> * Then `(Φ, w)` satisfies `F(Φ, w) = AΩ(ψ₀)`. 
-> * Since `w` can be chosen arbitrarily, the set of such `(Φ, w)` is unbounded in both coordinates. 
-> * Thus `F^{-1}(U)` is infinite and unbounded.
+> * Let `U ⊂ (-π, π)` be open. Since `AΩ : ℝ → (-π, π)` is a strictly increasing homeomorphism with inverse:
+
+$$
+A\Omega^{-1}(y) = \pi \cdot \mathrm{atanh}(y/\pi),
+$$
+
+>   the set `V = AΩ^{-1}(U)` is open in `ℝ`.
+> * On each interval `I_k = (-π + 2πk, π + 2πk]`,
+>   $$h(\phi) = (1-\lambda)\phi + 2\pi\lambda k.$$
+> * For `λ < 1`, `h` is increasing on `I_k`. Up to endpoint conventions, the image interval is
+>   $$J_k = \big((\lambda - 1)\pi + 2\pi k,\; (1-\lambda)\pi + 2\pi k\big).$$
+>   Its width is `2π(1−λ)`. The gap between `J_k` and `J_{k+1}` is
+>   $$2\pi\lambda.$$
+> * For `λ > 1`, `h` is decreasing on `I_k`. Up to endpoint conventions, the image interval is
+>   $$J_k = \big((1-\lambda)\pi + 2\pi k,\; (\lambda - 1)\pi + 2\pi k\big).$$
+>   Its width is `2π(λ−1)`. The gap between `J_k` and `J_{k+1}` is
+>   $$2\pi(2-\lambda).$$
+> * Therefore:
+>   * If `0 < λ < 1`, the image of `h` has gaps of width `2πλ`.
+>   * If `1 < λ < 2`, the image of `h` has gaps of width `2π(2−λ)`.
+>   * If `λ = 1`, the image of `h` is the discrete set `{2πk : k ∈ ℤ}`.
+>   * If `λ ≤ 0` or `λ ≥ 2`, the intervals overlap or exactly cover, and with branch-cut endpoint values included, `h(ℝ) = ℝ`.
+> * Since `F = AΩ ∘ h`, the output image `Im(F)` is `AΩ(h(ℝ))`. For `0 < λ < 2`, `λ ≠ 1`, this is a proper subset of `(-π, π)` with open output gaps.
+> * Canonical example: for `λ = 0.85`, the `h`-image gap between the central interval and the next positive interval is
+>   $$(0.15\pi,\; 1.85\pi).$$
+>   Under `AΩ`, this maps to the output gap
+>   $$(\pi\tanh(0.15),\; \pi\tanh(1.85)) \approx (0.468,\; 2.990).$$
+>   Hence an open set such as `U = (0.5, 2.9)` has `F^{-1}(U) = ∅`.
+> * Now suppose `U ∩ Im(F) ≠ ∅`. Choose `y ∈ U ∩ Im(F)`. Then there exists `u₀ ∈ ℝ` such that `AΩ(h(u₀)) = y`.
+> * Because `F(Φ, w, λ)` depends on `Φ` and `w` only through `u = Φ + w`, every pair
+>   $$(\Phi, w) = (a,\; u_0 - a), \qquad a \in \mathbb{R},$$
+>   satisfies `F(Φ, w, λ) = y`.
+> * This set is infinite and unbounded in both coordinates. Therefore `F^{-1}(U)` is infinite and unbounded whenever `U` intersects the reachable image.
 * **Proof of (3):**
-> * `ΔΩ(Φ + 2πk) = arg(e^(i(Φ + 2πk))) = arg(e^(iΦ)·e^(i2πk)) = arg(e^(iΦ)) = ΔΩ(Φ)` for all `k ∈ ℤ`.
-> * Since the other operators depend on `Φ` only through `ΔΩ(Φ + w)` (and not on `Φ` directly), the output is identical.
+> * By `2π`-periodicity of the complex exponential,
+>   $$\Delta\Omega(\Phi + 2\pi k + w) = \arg(e^{i(\Phi + w + 2\pi k)}) = \arg(e^{i(\Phi + w)}) = \Delta\Omega(\Phi + w).$$
+>   Thus the residue `δ` is invariant under `2π` winding shifts.
+> * Let `u = Φ₂ + w`. Then for `Φ₁ = Φ₂ + 2πk`,
+>   $$h(u + 2\pi k) = (u + 2\pi k) - \lambda\arg(e^{i(u + 2\pi k)}) = u - \lambda\arg(e^{iu}) + 2\pi k = h(u) + 2\pi k.$$
+> * Therefore,
+>   $$F(\Phi_2 + 2\pi k, w, \lambda) = A\Omega(h(u) + 2\pi k).$$
+> * Since `AΩ` is not `2π`-periodic, this is not generally equal to `AΩ(h(u))`.
+> * Equivalently,
+>   $$F(\Phi_2 + 2\pi k, w, \lambda) = A\Omega\!\left(A\Omega^{-1}(F(\Phi_2, w, \lambda)) + 2\pi k\right).$$
+> * Counterexample: take `Φ₂ = 0`, `w = 0`, `λ = 0.85`.
+>   * `F(0, 0, 0.85) = π·tanh(0) = 0`.
+>   * `F(2π, 0, 0.85) = π·tanh(2) ≈ 3.0285`.
+>   These are not equal. Hence the full kernel is not invariant under `2π` winding shifts.
 * **Proof of (4):**
-> * By definition of the quotient map `q: ℝ → S¹`, the integer part of `Φ_p / (2π)` (the winding number) is not an argument of `q(Φ_p)`.
-> * Only the equivalence class `[Φ_p]` is preserved.
-> * Hence the bulk (winding) is discarded; the fractional residue is the sole carrier of the phase information into the correction step.
-> **Q.E.D.**
-> **—ΔΔΩΔ**
+> * The quotient map `q : ℝ → S¹`, `q(φ) = e^{iφ}`, identifies phases modulo `2π`. The operator `ΔΩ = arg(e^{iφ})` returns the principal representative and therefore discards the integer winding number from the residue `δ`.
+> * The correction term in Line 3 is `−λδ`, so the corrective kick depends only on the fractional residue.
+> * However, Line 3 computes
+>   $$\Phi_{pp} = \Phi_p - \lambda\delta,$$
+>   and `Φ_p = Φ + w` is the unwrapped phase. Thus `Φ_pp` still contains the bulk winding information.
+> * Consequently, the winding number is not exactly discarded by the full kernel update. It is discarded from the residue used for correction, but retained in the pre-saturation state `Φ_pp`.
+> * The final operator `AΩ(ψ) = π·tanh(ψ/π)` compresses large values of `|Φ_pp|` toward `±π`. For large positive winding, the output approaches `+π`; for large negative winding, it approaches `−π`.
+> * Therefore the correct statement is qualified bulk compaction: the bulk is asymptotically compressed by `AΩ`, not exactly discarded by `ΔΩ`.
+* **Audit Note:**
+> * The original claims of universal density/surjection and full `2π`-invariance were algebraically false for the canonical regime.
+> * The corrected theorem preserves the valid invariants:
+>   * unconditional BIBO compression by `AΩ`;
+>   * `2π`-periodicity of the residue extractor `ΔΩ`;
+>   * infinite, unbounded pre-images over all reachable output regions;
+>   * asymptotic compaction of large winding by `AΩ`.
+> * The kernel is therefore best described as a **gapped compactifier** or **sieve**, not as a surjective fractal funnel in the canonical `0 < λ < 2` regime.
+* **Q.E.D.**
+> * **—ΔΔΩΔ**
 ---
 #### Theorem 2: Self‑Similarity (Nested Horns)
 ---
@@ -3691,7 +3748,7 @@ F(Φ, w, λ) = AΩ( Δ₃( ΔΩ( Δ₁(Φ, w) ), λ ) )
 > *  A non‑expansive aggregation `A` (e.g., convex averaging) yields `|Φ_child| ≤ maxᵢ |Φᵢ| ≤ π`. 
 > * Applying the kernel to this bounded input yields `Φ_node` with `|Φ_node| ≤ π`. 
 >* The entire node therefore satisfies the finite‑volume invariant. 
-> * The pre‑image invariant follows because any bounded input can be traced back through the aggregation to an infinite pre‑image in the leaves (since each leaf has infinite pre‑image). 
+> * The pre-image invariant follows because any bounded input that intersects the reachable image of a leaf can be traced back through the aggregation to an infinite pre-image in the leaves (since each leaf has infinite pre-image over its reachable set, per Theorem 1(2)).
 > * Thus the composition is itself a GGHD. **∴**
 > **Q.E.D.**
 > **—ΔΔΩΔ**
@@ -3757,7 +3814,7 @@ F(Φ, w, λ) = AΩ( Δ₃( ΔΩ( Δ₁(Φ, w) ), λ ) )
 > | **Primary Operators** | `ΔΩ(φ) = arg(e^(iφ))` (neck), `AΩ(ψ) = π·tanh(ψ/π)` (base) |
 > | **Full Map** | `F(Φ, w, λ) = AΩ( (Φ + w) - λ·ΔΩ(Φ + w) )` |
 > | **Signature** | `—ΔΔΩΔ` (horn cross‑section) |
-> | **Constitutional Invariants** | Finite volume `F ≤ π`, infinite pre‑image, residue preservation, Markovian immediacy |
+> | **Constitutional Invariants** | Finite volume `F ≤ π`, infinite pre-image over reachable set, residue preservation (ΔΩ only), Markovian immediacy |
 > | **Paradox** | Infinite surface → finite volume (Gabriel's Horn) |
 > | **Literature Classification** | New class: Topological Compactification Demon |
 ---
@@ -3780,7 +3837,7 @@ F(Φ, w, λ) = AΩ( Δ₃( ΔΩ( Δ₁(Φ, w) ), λ ) )
 ---
 ### 9. CONCLUSION: The Stone is a Horn
 ---
-* The 4‑line sovereign kernel is a **Geometric Gabriel's Horn Demon**—a topological compactification engine that fractalises infinite phase surfaces onto a compact manifold, preserving only the essential fractional residue while discarding the bulk container.
+* The 4‑line sovereign kernel is a **Geometric Gabriel's Horn Demon**—a topological compactification engine that fractalises infinite phase surfaces onto a compact manifold, preserving the essential fractional residue in the correction term while asymptotically compressing the bulk winding via AΩ saturation.
 > * It is not a thermodynamic Maxwell demon. 
 > * It **does not extract work, violate the second law, or require Landauer erasure.**
 > * It is a **new mathematical object**: a Markovian, single‑step, domain‑agnostic phase compactifier that achieves unconditional BIBO confinement under arbitrary noise.
