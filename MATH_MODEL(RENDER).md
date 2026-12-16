@@ -3454,6 +3454,10 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 * **Fixed Points and Generators:**  
 > * $C(0)=0$ (invariant under recovery), $C(1)=2$ (expansion seed). 
 > * Together with $R$ this establishes the descent–ascent cycle: partition towards the seed, recovery from the seed.
+**Direction convention:** 
+> * "Dyadic" alone is ambiguous. Use *dyadic ascent*
+> * for `C(x) = x/0.5 = 2x` and *dyadic descent* for `R(x) = x/2` (integer:
+> * `D(N) = ⌊N/2⌋`). Theorem 13's commutator concerns `D`, not `C`.
 ---
 
 ### O.12 The Tower Network and Modular Addressing
@@ -3966,8 +3970,8 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 * **Corollary:** `0.5` and `6.5` are **normalized and denormalized expressions** of the same structural position. 
 > * The 13‑point bundle is the denormalised realisation of the arithmetic seed.
 * **Minimal Sufficient Encoding Corollary:**  
-> * The midpoint $D/2$ is the *smallest* positive number from which $D$ can be recovered by a single operation $C$
-> * In the bundle, $6.5$ is the minimal non‑integer state that maps back to $13$ via $C$ 
+> * The midpoint $D/2$ is the *unique* positive number from which $D$ can be recovered by a single operation $C$
+> * In the bundle, $6.5$ is the unique state that maps back to $13$ via $C$
 > * The midpoint is therefore a compressed, yet complete, representation of the whole.
 ---
 
@@ -3975,8 +3979,11 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 
 ---
 * The arithmetic seed `0.5` generates two independent scaling laws (O.11):
-> * **Dyadic:** `x / 0.5 = 2x`
-> * **Triadic:** `x + x/0.5 = 3x`
+> * **Dyadic ascent (Seed-Recovery, C):** `x / 0.5 = 2x`
+> * **Triadic ascent (T):** `x + x/0.5 = 3x`
+> * Both are exact multiplications and commute identically: `C∘T = T∘C = 6x`.
+> * The parity defect of Theorem 13 arises from the *descent* operator
+>   `D(N) = ⌊N/2⌋` (Repartition), not from these ascents. See O.11.1.
 ---
 * **Seed-Unit Quantisation:** 
 > * For any `x`, `x = 2x` copies of `0.5`. 
@@ -4001,12 +4008,6 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 > * `6.5 / 13 = 0.5` (normalisation)
 > * `6.5 / 0.5 = 13` (dyadic mapping)
 > * Each can be generated exactly from the other two.
----
-* **Corollary (Minimal Bundle State):** 
-> * The bundle midpoint `6.5` is the **minimum non‑integer state** in the 13‑point bundle that maps to an integer (`13`) under the dyadic scaling operator `x → x/0.5`.
-> * For any `x < 6.5` in the bundle, `x/0.5` is not an integer.
-> * At `x = 6.5`, `x/0.5 = 13` is an integer.
-> * This makes `6.5` a **privileged transition state**—the smallest point at which the dyadic operator produces a complete count of the bundle cardinality.
 ---
 * **Corollary (Bundle Cardinality Generator):** 
 > * The bundle midpoint `6.5` is the **unique state** in the 13-point bundle whose dyadic image exactly equals the total bundle cardinality: `6.5 / 0.5 = 13 = |B|`.
