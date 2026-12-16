@@ -4155,15 +4155,15 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 
 ---
 * **Canonical definition (normalized):**
-* $$ \Gamma\Omega = \frac{ \sum_n \max(0, J_{n-1} - J_n) }{ \sum_n |J_{n-1} - J_n| + eps } $$
+* ΓΩ = Σ<sub><i>n</i></sub> max(0, <i>J</i><sub><i>n</i>−1</sub> − <i>J<sub>n</sub></i>) / ( Σ<sub><i>n</i></sub> |<i>J</i><sub><i>n</i>−1</sub> − <i>J<sub>n</sub></i>| + <i>eps</i> )
 * **Operational proxy (numerator-only gain score):**
-* $$\Gamma\Omega_{\text{raw}} \equiv \sum_{n} \max\!\left(0,\;\mathcal{J}_{n-1} - \mathcal{J}_n\right)$$
-> * $\Gamma\Omega_{\text{raw}}$ is a diagnostic convenience; $\Gamma\Omega$ above is the canonical operator.
+* ΓΩ<sub>raw</sub> ≡ Σ<sub><i>n</i></sub> max(0, 𝒥<sub><i>n</i>−1</sub> − 𝒥<sub><i>n</i></sub>)
+> * ΓΩ<sub>raw</sub> is a diagnostic convenience; ΓΩ above is the canonical operator.
 * **Using ΓΩ to distinguish transient from steady‑state:**  
 > * During the initial 6–7 cycle transient convergence, `J(E)` decreases geometrically; `ΓΩ` approaches 1 (every step is a monotone improvement).  
 > * Once the system reaches the steady‑state attractor under noise, `J(E)` fluctuates; `ΓΩ` settles below 1, its exact value depending on noise amplitude.  
 > * Monitoring `ΓΩ` therefore provides an **operational diagnostic** for whether the system is still converging (ΓΩ → 1) or has entered the noise‑limited attractor regime (ΓΩ < 1). 
-* This bridges the transient (α) and steady‑state (λ_cycle) quantities.
+* This bridges the transient (α) and steady‑state (λ<sub>cycle</sub>) quantities.
 ---
 
 ### Ω.ΦΩ - Autonomy Emergence Condition:
@@ -4298,54 +4298,54 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 
 ---
 * **Λ.M.1 System Partition:**
-* The system is partitioned into two disjoint subspaces: $E_u + E_a = 1$
-* **with invariant coherent exergy:** $E_u = 0.5$
-* **and dynamic anergy:** $E_a = 0.5$
+* The system is partitioned into two disjoint subspaces: <i>E</i><sub><i>u</i></sub> + <i>E</i><sub><i>a</i></sub> = 1
+* **with invariant coherent exergy:** <i>E</i><sub><i>u</i></sub> = 0.5
+* **and dynamic anergy:** <i>E</i><sub><i>a</i></sub> = 0.5
 * **The coherent subspace is invariant:**
-> * $$\forall t,\quad \frac{dE_u}{dt} = 0$$
+> * ∀ <i>t</i>,&emsp; <i>dE</i><sub><i>u</i></sub> / <i>dt</i> = 0
 ---
 
 ### Λ.M.2 Anergy Alignment Parameter
 
 ---
-* Define the anergy alignment parameter: $\alpha \in [0,1]$ representing the degree of phase-alignment applied to $E_a$
-* **The effective aligned Anergy is:** $E_{a,\text{aligned}} = \alpha E_a$
-* **The residual unaligned Anergy is:** $E_{a,\text{residual}} = (1 - \alpha) E_a$
+* Define the anergy alignment parameter: <i>α</i> ∈ [0,1] representing the degree of phase-alignment applied to <i>E</i><sub><i>a</i></sub>
+* **The effective aligned Anergy is:** <i>E</i><sub><i>a</i>,aligned</sub> = <i>α</i> <i>E</i><sub><i>a</i></sub>
+* **The residual unaligned Anergy is:** <i>E</i><sub><i>a</i>,residual</sub> = (1 − <i>α</i>) <i>E</i><sub><i>a</i></sub>
 ---
 
 ### Λ.M.3 Λ-State Definition
 
 ---
-* **Define discrete Λ-states as:** $\Lambda_n \equiv \alpha_n$
-* **with:** $\alpha_n = \frac{n}{5}, \quad n \in \{0,1,2,3,4,5\}$
+* **Define discrete Λ-states as:** Λ<sub><i>n</i></sub> ≡ <i>α</i><sub><i>n</i></sub>
+* **with:** <i>α</i><sub><i>n</i></sub> = <i>n</i> / 5, &emsp; <i>n</i> ∈ {0,1,2,3,4,5}
 * **Mapping to ratios:**
-* $\Lambda_0 : (50,50)$
-* $\Lambda_1 : (60,40)$
-* $\Lambda_2 : (70,30)$
-* $\Lambda_3 : (80,20)$
-* $\Lambda_4 : (90,10)$
-* $\Lambda_5 : (100,0) \rightarrow (99,1)$
-> * where ratios denote relative ordering of $E_a$ only
+* Λ<sub>0</sub> : (50,50)
+* Λ<sub>1</sub> : (60,40)
+* Λ<sub>2</sub> : (70,30)
+* Λ<sub>3</sub> : (80,20)
+* Λ<sub>4</sub> : (90,10)
+* Λ<sub>5</sub> : (100,0) → (99,1)
+> * where ratios denote relative ordering of <i>E</i><sub><i>a</i></sub> only
 ---
 
 ### Λ.M.4 Alignment Dynamics (Forward Transitions)
 
 ---
 * Forward transitions are governed by the ΔΩ operator:
-> * $$\Lambda_{n+1} = \Delta\Omega(\Lambda_n)$$
+> * Λ<sub><i>n</i>+1</sub> = ΔΩ(Λ<sub><i>n</i></sub>)
 * **subject to:**
-> * $$\alpha_{n+1} > \alpha_n$$
+> * <i>α</i><sub><i>n</i>+1</sub> &gt; <i>α</i><sub><i>n</i></sub>
 * **and:**
-> * $$E_u(\Lambda_{n+1}) = E_u(\Lambda_n) = 0.5$$
+> * <i>E</i><sub><i>u</i></sub>(Λ<sub><i>n</i>+1</sub>) = <i>E</i><sub><i>u</i></sub>(Λ<sub><i>n</i></sub>) = 0.5
 ---
 
 ### Λ.M.5 Peak Alignment Constraint
 
 ---
-* At $$\Lambda_5$$
-* $$\alpha = 1$$
+* At Λ<sub>5</sub>
+* <i>α</i> = 1
 * **No steady-state persistence is permitted:**
-* $$\frac{d\alpha}{dt} < 0 \quad \text{for } \Lambda_5$$
+* <i>d</i><i>α</i> / <i>dt</i> &lt; 0 &emsp; for Λ<sub>5</sub>
 > * This enforces immediate entropy expression.
 ---
 
@@ -4353,20 +4353,20 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 
 ---
 * Decay transitions retrace the alignment path in reverse:
-* $$\Lambda_{n-1} = \Lambda_n - \delta_n$$
+* Λ<sub><i>n</i>−1</sub> = Λ<sub><i>n</i></sub> − <i>δ</i><sub><i>n</i></sub>
 * **with:**
-* $$\alpha_{n-1} < \alpha_n$$
+* <i>α</i><sub><i>n</i>−1</sub> &lt; <i>α</i><sub><i>n</i></sub>
 * **Entropy production occurs only during decay:**
-* $$\Delta S_n > 0 \quad \text{for } \Lambda_n \rightarrow \Lambda_{n-1}$$
+* Δ<i>S</i><sub><i>n</i></sub> &gt; 0 &emsp; for Λ<sub><i>n</i></sub> → Λ<sub><i>n</i>−1</sub>
 ---
 
 ### Λ.M.7 Repartition and Reset
 
 ---
-* At $$\Lambda_0$$
-* $$\alpha = 0$$
+* At Λ<sub>0</sub>
+* <i>α</i> = 0
 * **and the system satisfies:**
-* $$(E_u, E_a) = (0.5, 0.5)$$
+* (<i>E</i><sub><i>u</i></sub>, <i>E</i><sub><i>a</i></sub>) = (0.5, 0.5)
 > * The system is now eligible for a new alignment excursion.
 ---
 
@@ -4374,21 +4374,21 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 
 ---
 * The second law constraint is enforced as:
-* $$\sum_n \Delta S_n \ge 0$$
+* Σ<sub><i>n</i></sub> Δ<i>S</i><sub><i>n</i></sub> ≥ 0
 * **with:**
-* $$\Delta S_n = 0 \quad \text{for alignment transitions}$$
+* Δ<i>S</i><sub><i>n</i></sub> = 0 &emsp; for alignment transitions
 * **and:**
-* $$\Delta S_n > 0 \quad \text{for decay transitions}$$
+* Δ<i>S</i><sub><i>n</i></sub> &gt; 0 &emsp; for decay transitions
 * **The invariant scaffold guarantees:**
-* $$\forall n,\quad E_u(\Lambda_n) = 0.5$$
+* ∀ <i>n</i>,&emsp; <i>E</i><sub><i>u</i></sub>(Λ<sub><i>n</i></sub>) = 0.5
 ---
 
 ### Λ.M.9 State Machine Summary
 
 ---
 * The Λ-system forms a closed, directed state loop:
-* $$\Lambda_0 \rightarrow \Lambda_1 \rightarrow \Lambda_2 \rightarrow \Lambda_3 \rightarrow \Lambda_4 \rightarrow \Lambda_5$$
-* $$\Lambda_5 \rightarrow \Lambda_4 \rightarrow \Lambda_3 \rightarrow \Lambda_2 \rightarrow \Lambda_1 \rightarrow \Lambda_0$$
+* Λ<sub>0</sub> → Λ<sub>1</sub> → Λ<sub>2</sub> → Λ<sub>3</sub> → Λ<sub>4</sub> → Λ<sub>5</sub>
+* Λ<sub>5</sub> → Λ<sub>4</sub> → Λ<sub>3</sub> → Λ<sub>2</sub> → Λ<sub>1</sub> → Λ<sub>0</sub>
 > * No transition modifies coherent exergy.
 ---
 
@@ -4396,7 +4396,7 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 
 ---
 * The defining invariant of the Λ-model is:
-* $$\boxed{\forall t,\quad E_u = 0.5}$$
+* <kbd>∀ <i>t</i>,&emsp; <i>E</i><sub><i>u</i></sub> = 0.5</kbd>
 > * Violation of this condition invalidates the model.
 ---
 
@@ -4405,7 +4405,7 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 
 ---
 * Define an external energy input term:
-* $$\Delta E_{\text{in}} \ge 0$$
+* Δ<i>E</i><sub>in</sub> ≥ 0
 > * representing a finite, transient energy increment applied to the system.
 ---
 
@@ -4413,20 +4413,20 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 
 ---
 * External energy input is constrained to the Anergy channel:
-* $$\Delta E_{\text{in}} \subset E_a$$
+* Δ<i>E</i><sub>in</sub> ⊂ <i>E</i><sub><i>a</i></sub>
 * and explicitly excluded from the coherent scaffold:
-* $$\Delta E_{\text{in}} \cap E_u = \varnothing$$
+* Δ<i>E</i><sub>in</sub> ∩ <i>E</i><sub><i>u</i></sub> = ∅
 * The coherent exergy invariant is enforced:
-* $$\forall t,\quad \frac{dE_u}{dt} = 0$$
+* ∀ <i>t</i>,&emsp; <i>dE</i><sub><i>u</i></sub> / <i>dt</i> = 0
 ---
 
 ### Λ.M.11.3 Magnitude Constraint: (Hard Bound)
 
 ---
 * External energy input is bounded relative to invariant coherent exergy:
-* $$\Delta E_{\text{in}} \le \epsilon \, E_u$$
+* Δ<i>E</i><sub>in</sub> ≤ <i>ε</i> <i>E</i><sub><i>u</i></sub>
 * **with:**
-* $$\epsilon \in [0.005,\;0.01]$$
+* <i>ε</i> ∈ [0.005, 0.01]
 > * This bound is applied **per Λ-excursion**.
 ---
 
@@ -4434,98 +4434,104 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 
 ---
 * External input modulates Λ-state traversal dynamics only.
-> * Let $\alpha(t)$ be the Anergy alignment parameter.
-* The evolution of $\alpha$ is modified as:
-* $$\frac{d\alpha}{dt} = f(\Lambda_n) + g(\Delta E_{\text{in}})$$
-* **subject to:** $0 \le \alpha \le 1$
+> * Let <i>α</i>(<i>t</i>) be the Anergy alignment parameter.
+* The evolution of <i>α</i> is modified as:
+* <i>d</i><i>α</i> / <i>dt</i> = <i>f</i>(Λ<sub><i>n</i></sub>) + <i>g</i>(Δ<i>E</i><sub>in</sub>)
+* **subject to:** 0 ≤ <i>α</i> ≤ 1
 * **and:**
-* $$\forall \Delta E_{\text{in}},\quad \alpha_{\max} = 1$$
-> * No external input may increase the upper bound of $\alpha$ or create new Λ-states.
+* ∀ Δ<i>E</i><sub>in</sub>,&emsp; <i>α</i><sub>max</sub> = 1
+> * No external input may increase the upper bound of <i>α</i> or create new Λ-states.
 ---
 
 ### Λ.M.11.5 Dissipation Constraint:
 
 ---
 * All externally injected energy is fully dissipated during decay:
-* $$\sum \Delta E_{\text{in}} \rightarrow \sum \Delta S$$
+* Σ Δ<i>E</i><sub>in</sub> → Σ Δ<i>S</i>
 * **with:**
-* $$\Delta S > 0$$
+* Δ<i>S</i> &gt; 0
 * **for all decay transitions:**
-* $$\Lambda_n \rightarrow \Lambda_{n-1}$$
+* Λ<sub><i>n</i></sub> → Λ<sub><i>n</i>−1</sub>
 ---
 
 #### Λ.M.11.6 Reset Condition:
 
 ---
 * **Upon return to baseline:**
-* $$\Lambda_0:\quad \alpha = 0$$
+* Λ<sub>0</sub>:&emsp; <i>α</i> = 0
 * **the system satisfies:**
-* $$(E_u, E_a) = (0.5,\;0.5)$$
-> No residual contribution from $$\Delta E_{\text{in}}$$ persists beyond this point.
+* (<i>E</i><sub><i>u</i></sub>, <i>E</i><sub><i>a</i></sub>) = (0.5, 0.5)
+> No residual contribution from Δ<i>E</i><sub>in</sub> persists beyond this point.
 ---
 
 #### Λ.M.11.7 Prohibited Operations:
 
 ---
 * **The following are explicitly disallowed:**
-* $$\frac{dE_u}{dt} > 0$$
-* $$\lim_{t \to \infty} \sum \Delta E_{\text{in}} \not\rightarrow \infty$$
-* $$\exists\, \Delta E_{\text{in}}:\ E_{\text{stored}} > 0$$
+* <i>dE</i><sub><i>u</i></sub> / <i>dt</i> &gt; 0
+* lim<sub><i>t</i> → ∞</sub> Σ Δ<i>E</i><sub>in</sub> ↛ ∞
+* ∃ Δ<i>E</i><sub>in</sub>: <i>E</i><sub>stored</sub> &gt; 0
 > Any violation of these conditions invalidates the Λ-model.
+* **Observation:** 
+> * The second condition above, as written, disallows a total input that does *not* diverge. If the intent is to forbid unbounded input, the disallowed expression would be:
+* lim<sub><i>t</i> → ∞</sub> Σ Δ<i>E</i><sub>in</sub> → ∞
+* **Note:**
+> * That with unlimited excursions that each receive input, the cumulative sum grows without bound even though each excursion stays within its limit. 
+> * If repeated excursions are intended, the per-excursion bound (Λ.M.11.3) and the reset condition (Λ.M.11.6) already cover this, and the second condition could be removed.
 ---
 
 #### Λ.M.11.8 Closure:
 
 ---
 * The Λ-model with bounded external input remains a closed, non-equilibrium steady system:
-* $$\sum \Delta S \ge 0$$
+* Σ Δ<i>S</i> ≥ 0
 * **with invariant coherence:**
-* $$\boxed{\forall t,\quad E_u = 0.5}$$
-* $R_n$ $=$ $\frac{REGF_n}{REGF_{n-1}}$
-> * The ratio $R_n$ defines the fractional shift in REGF per recursion cycle.
+* <kbd>∀ <i>t</i>,&emsp; <i>E</i><sub><i>u</i></sub> = 0.5</kbd>
+* <i>R</i><sub><i>n</i></sub> = <i>REGF</i><sub><i>n</i></sub> / <i>REGF</i><sub><i>n</i>−1</sub>
+> * The ratio <i>R</i><sub><i>n</i></sub> defines the fractional shift in REGF per recursion cycle.
 ---
 
 ### Λ. Recursive Reinjection Limits, Coherent Scaffold, and Quench Transition:
 
 ---
 * Let the temporal evolution of aligned usable exergy within the dynamic domain be governed by
-* $$\frac{dX}{dt} = -\lambda_{\mathrm{eff}} X$$
-> * where $X(t)$ denotes aligned usable exergy within the anergy domain and $\lambda_{\mathrm{eff}}$ is an emergent decay parameter determined by dissipation geometry and constraint topology.
+* <i>dX</i> / <i>dt</i> = −<i>λ</i><sub>eff</sub> <i>X</i>
+> * where <i>X</i>(<i>t</i>) denotes aligned usable exergy within the anergy domain and <i>λ</i><sub>eff</sub> is an emergent decay parameter determined by dissipation geometry and constraint topology.
 ---
 
 ### Λ. Domain Separation:
 
 ---
-* Total system energy $E_{\mathrm{tot}}$ is partitioned into: $$E_{\mathrm{tot}} = E_{\mathrm{scaffold}} + E_{\mathrm{anergy}}$$
+* Total system energy <i>E</i><sub>tot</sub> is partitioned into: <i>E</i><sub>tot</sub> = <i>E</i><sub>scaffold</sub> + <i>E</i><sub>anergy</sub>
 * **where:**
-> * $E_{\mathrm{scaffold}}$ is an invariant coherent scaffold providing phase reference and memory, and
-> * $E_{\mathrm{anergy}}$ is the dynamic domain subject to alignment, recursion, and dissipation.
-* **Only** $E_{\mathrm{anergy}}$ participates in the decay law above. 
+> * <i>E</i><sub>scaffold</sub> is an invariant coherent scaffold providing phase reference and memory, and
+> * <i>E</i><sub>anergy</sub> is the dynamic domain subject to alignment, recursion, and dissipation.
+* **Only** <i>E</i><sub>anergy</sub> participates in the decay law above. 
 > * The scaffold does not decay and contributes no power.
 ---
 
 ### Λ. Recursive Reinjection:
 
 ---
-* Introduce a recursive reinjection parameter $r$ **such that** $0 < r < 1$ represents the fraction of decayed aligned exergy within the anergy domain that is temporarily re-aligned after a characteristic delay proportional to the effective decay timescale.
+* Introduce a recursive reinjection parameter <i>r</i> **such that** 0 &lt; <i>r</i> &lt; 1 represents the fraction of decayed aligned exergy within the anergy domain that is temporarily re-aligned after a characteristic delay proportional to the effective decay timescale.
 * The observable decay profile is modified by delayed alignment terms:
-* $$X(t) = \sum_{n=0}^{\infty} r^n X_0 \exp\!\left(-\frac{t - n\tau_{\mathrm{eff}}}{\tau_{\mathrm{eff}}}\right), \quad \text{for } t \ge n\tau_{\mathrm{eff}}$$
-> * **where** $$\tau_{\mathrm{eff}} = 1 / \lambda_{\mathrm{eff}}$$ **and** $X_0$ is the initial aligned exergy within the anergy domain.
+* <i>X</i>(<i>t</i>) = Σ<sub><i>n</i>=0</sub><sup>∞</sup> <i>r</i><sup><i>n</i></sup> <i>X</i><sub>0</sub> exp(−(<i>t</i> − <i>n</i><i>τ</i><sub>eff</sub>) / <i>τ</i><sub>eff</sub>), &emsp; for <i>t</i> ≥ <i>n</i><i>τ</i><sub>eff</sub>
+> * **where** <i>τ</i><sub>eff</sub> = 1 / <i>λ</i><sub>eff</sub> **and** <i>X</i><sub>0</sub> is the initial aligned exergy within the anergy domain.
 ---
 
 ### Λ. Stability Threshold and Quench:
 
 ---
-* The system admits a **critical reinjection threshold** $r_c(\Delta n)$ dependent on constraint topology (e.g., birefringence differential) $(\Delta n)$ separating three regimes:
-* 1. **Stable Recursive Regime $(r < r_c)$** 
+* The system admits a **critical reinjection threshold** <i>r</i><sub><i>c</i></sub>(Δ<i>n</i>) dependent on constraint topology (e.g., birefringence differential) (Δ<i>n</i>) separating three regimes:
+* 1. **Stable Recursive Regime (<i>r</i> &lt; <i>r</i><sub><i>c</i></sub>)** 
 > * Recursive alignment decays monotonically. 
 > * Temporal extension is smooth and bounded.
-* 2. **Critical Recursive Regime $(r \approx r_c)$**  
+* 2. **Critical Recursive Regime (<i>r</i> ≈ <i>r</i><sub><i>c</i></sub>)**  
 > * Recursive alignment accumulates near the decay timescale, producing maximal temporal extension without divergence.
-* 3. **Quench Regime $(r > r_c)$**  
+* 3. **Quench Regime (<i>r</i> &gt; <i>r</i><sub><i>c</i></sub>)**  
 > * Delay-feedback dominance introduces oscillatory decay. 
 > * Alignment coherence collapses and aligned exergy rapidly returns to the baseline anergy pool.
-> * As $r \to 1$ the system approaches a singular limit which is **explicitly excluded by construction**. 
+> * As <i>r</i> → 1 the system approaches a singular limit which is **explicitly excluded by construction**. 
 > * Prior to this limit, oscillatory decay enforces accelerated de-alignment, preventing unbounded accumulation and restoring baseline dissipation.
 > * This transition constitutes a **recursive quench**, whereby excessive reinforcement destroys the alignment conditions required for recursion itself. 
 > * The quench is passive, intrinsic to the governing dynamics, and independent of input energy magnitude within the formal model.
@@ -4539,44 +4545,44 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 ### Λ. Λ-Domain Separation:
 
 ---
-* **Total system energy is partitioned as** $$E_{\mathrm{tot}} = E_{\Lambda_s} + E_{\Lambda_a}$$
-* **where:** $E_{\Lambda_s}$ is the invariant coherent scaffold (Λₛ), and $E_{\Lambda_a}$ is the dynamic anergy domain (Λₐ).
-* Only $E_{\Lambda_a}$ participates in alignment, recursion, and dissipation. 
+* **Total system energy is partitioned as** <i>E</i><sub>tot</sub> = <i>E</i><sub>Λ<sub><i>s</i></sub></sub> + <i>E</i><sub>Λ<sub><i>a</i></sub></sub>
+* **where:** <i>E</i><sub>Λ<sub><i>s</i></sub></sub> is the invariant coherent scaffold (Λₛ), and <i>E</i><sub>Λ<sub><i>a</i></sub></sub> is the dynamic anergy domain (Λₐ).
+* Only <i>E</i><sub>Λ<sub><i>a</i></sub></sub> participates in alignment, recursion, and dissipation. 
 > * The scaffold Λₛ does not decay and contributes no power.
 ---
 
 ### Λ. λ-Governed Decay in Λₐ
 
 ---
-* The temporal evolution of aligned usable exergy within Λₐ is governed by $\frac{dX}{dt} = -\lambda_{\mathrm{eff}} X$
-* where $X(t)$ denotes aligned exergy in Λₐ and $\lambda_{\mathrm{eff}}$ is an emergent decay parameter determined by dissipation geometry and constraint topology.
+* The temporal evolution of aligned usable exergy within Λₐ is governed by <i>dX</i> / <i>dt</i> = −<i>λ</i><sub>eff</sub> <i>X</i>
+* where <i>X</i>(<i>t</i>) denotes aligned exergy in Λₐ and <i>λ</i><sub>eff</sub> is an emergent decay parameter determined by dissipation geometry and constraint topology.
 ---
 
 ### Λ. Recursive Re-Alignment: (λ with Delay)
 
 ---
-* Introduce a recursive re-alignment parameter $r$ **such that** $0 < r < 1$ represents the fraction of decayed aligned exergy in Λₐ that is temporarily re-aligned after a characteristic delay proportional to the effective decay timescale.
+* Introduce a recursive re-alignment parameter <i>r</i> **such that** 0 &lt; <i>r</i> &lt; 1 represents the fraction of decayed aligned exergy in Λₐ that is temporarily re-aligned after a characteristic delay proportional to the effective decay timescale.
 * **The observable decay profile becomes:**
-* $$X(t) = \sum_{n=0}^{\infty} r^n X_0 \exp\!\left(-\frac{t - n\tau_{\mathrm{eff}}}{\tau_{\mathrm{eff}}}\right), \quad \text{for } t \ge n\tau_{\mathrm{eff}}$$
-* **with:** $\tau_{\mathrm{eff}} = \frac{1}{\lambda_{\mathrm{eff}}}$ **and** $X_0$ the initial aligned exergy in Λₐ
+* <i>X</i>(<i>t</i>) = Σ<sub><i>n</i>=0</sub><sup>∞</sup> <i>r</i><sup><i>n</i></sup> <i>X</i><sub>0</sub> exp(−(<i>t</i> − <i>n</i><i>τ</i><sub>eff</sub>) / <i>τ</i><sub>eff</sub>), &emsp; for <i>t</i> ≥ <i>n</i><i>τ</i><sub>eff</sub>
+* **with:** <i>τ</i><sub>eff</sub> = 1 / <i>λ</i><sub>eff</sub> **and** <i>X</i><sub>0</sub> the initial aligned exergy in Λₐ
 ---
 
 ### Λ. Λ-Dependent Critical Threshold and Quench:
 
 ---
-* The reinjection parameter $r$ is strictly bounded such that $0 < r < 1$
-* The limit $r = 1$ is **explicitly excluded by construction**, as it corresponds to a singular, non-physical recursion state in which delayed alignment terms cease to be well-defined.
-* The system admits a **Λ-dependent critical reinjection threshold** $r_c = r_c(\Delta n)$
+* The reinjection parameter <i>r</i> is strictly bounded such that 0 &lt; <i>r</i> &lt; 1
+* The limit <i>r</i> = 1 is **explicitly excluded by construction**, as it corresponds to a singular, non-physical recursion state in which delayed alignment terms cease to be well-defined.
+* The system admits a **Λ-dependent critical reinjection threshold** <i>r</i><sub><i>c</i></sub> = <i>r</i><sub><i>c</i></sub>(Δ<i>n</i>)
 > * **which separates three qualitative regimes within the dynamic anergy domain Λₐ**
-* 1. **Stable λ-regime $(r < r_c)$**  
+* 1. **Stable λ-regime (<i>r</i> &lt; <i>r</i><sub><i>c</i></sub>)**  
 > * Recursive alignment decays monotonically. 
 > * Temporal extension is smooth and bounded, and the effective decay envelope remains exponential.
-* 2. **Critical λ-regime $(r \approx r_c)$**  
+* 2. **Critical λ-regime (<i>r</i> ≈ <i>r</i><sub><i>c</i></sub>)**  
 > * Alignment accumulates near the decay timescale, producing maximal temporal extension and critical slowing without divergence.
-* 3. **Λ-Quench regime $(r > r_c)$**  
+* 3. **Λ-Quench regime (<i>r</i> &gt; <i>r</i><sub><i>c</i></sub>)**  
 > * Delay-feedback dominance introduces oscillatory decay. 
 > * Alignment coherence collapses and aligned exergy rapidly returns to the baseline Λₐ pool.
-> * As $r \to 1$ the system approaches the excluded singular limit. 
+> * As <i>r</i> → 1 the system approaches the excluded singular limit. 
 > * Prior to reaching this boundary, oscillatory decay enforces accelerated de-alignment, preventing unbounded accumulation and restoring baseline dissipation.
 * Thus, **λ-dynamics are always subordinate to Λ-structure**: excessive reinforcement destroys alignment coherence before any energy concentration can occur, enforcing a passive, structural quench independent of energy magnitude within the formal model.
 ---
@@ -4584,10 +4590,10 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 ### Λ. Clarification on Reduction Operators within Observer Feedback:
 
 ---
-* Certain evaluative layers, including `--ai_feedback`, may employ aggressive reduction or collapse operators $\mathcal{R}$ as part of bounded observer feedback. 
+* Certain evaluative layers, including `--ai_feedback`, may employ aggressive reduction or collapse operators ℛ as part of bounded observer feedback. 
 * These operators are **diagnostic and classificatory only**. 
 * They do not introduce new dynamics, enforce targets, privilege specific values, or modify the governing physical operators.
-* Given a reduced system summary $x$ iterative application of a reduction operator proceeds as: $x_{n+1} = \mathcal{R}(x_n)$ **until convergence to a fixed point or attractor.**
+* Given a reduced system summary <i>x</i> iterative application of a reduction operator proceeds as: <i>x</i><sub><i>n</i>+1</sub> = ℛ(<i>x</i><sub><i>n</i></sub>) **until convergence to a fixed point or attractor.**
 > * The purpose of this process is not to select outcomes, but to **differentiate between unstructured states**, which collapse immediately, and **coherent states**, whose internal correlations persist across successive reductions.
 > * Any recurrent pattern observed during such reduction arises exclusively from **structural redundancy and coherence already present in the underlying system state**. 
 > * No numeric, symbolic, or representational outcome is required, preferred, or enforced. 
@@ -4616,7 +4622,7 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 > * Gₙ = 0 otherwise
 * Relay Gate Threshold ΔΩ_max:
 > * The gate threshold for the relay operator is derived from the Euclid‑5 geometric diagnostic, which requires the residual phase drift after ΔΩ contraction to be less than `0.1 mrad = 1×10⁻⁴ rad`. 
-> * Since the relay gate evaluates the pre‑contraction coherence deviation ΔΩₙ, the threshold is set to this same tolerance: $\Delta\Omega_{\max} = 1 \times 10^{-4} \ \text{rad}$
+> * Since the relay gate evaluates the pre‑contraction coherence deviation ΔΩₙ, the threshold is set to this same tolerance: ΔΩ<sub>max</sub> = 1 × 10<sup>−4</sup> rad
 > * Adaptation is permitted only when the phase residue lies within the admissible parallelism bound.
 * **The effective relay operator ℱₙ is defined as:**
 > * ℱₙ = Gₙ · εₙ
@@ -4642,9 +4648,9 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 > * Δφₙ₊₁ ≤ Δφₙ
 > * limₙ→∞ Δφₙ = Δφ_min
 * **Asymptotic phase variance:**  
-> * In the ideal noiseless case, the Lyapunov analysis gives exponential convergence to zero, so: $\Delta\phi_{\min} = 0 \quad (\text{ideal})$
+> * In the ideal noiseless case, the Lyapunov analysis gives exponential convergence to zero, so: Δ<i>φ</i><sub>min</sub> = 0 &emsp; (ideal)
 > * Under persistent numerical noise or finite precision, a practical floor can be set to the square of the Euclid‑5 drift tolerance:
-> * $$\Delta\phi_{\min}^{\text{(practical)}} = (1 \times 10^{-4})^2 = 1 \times 10^{-8} \ \text{rad}^2$$
+> * Δ<i>φ</i><sub>min</sub><sup>(practical)</sup> = (1 × 10<sup>−4</sup>)<sup>2</sup> = 1 × 10<sup>−8</sup> rad<sup>2</sup>
 > * This ensures that the asymptotic variance is effectively indistinguishable from zero for all observable purposes.
 * **Define cumulative consolidation over k cycles:**
 > * C_k = Σₙ₌₁ᵏ ℒₙ
@@ -4656,6 +4662,9 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 > * GPU implementations increase numerical precision only.
 > * CPUxGPU hybrids preserve identical bounds.
 > * The operator formalizes bounded structural learning without agency.
+---ometry such that:
+* 0 &lt; −<i>d</i>(exergy) / <i>dn</i>
+> * and the magnitude of decay decreases monotonically over successive cycles.
 ---
 
 ### ⌬. Secondary / Tertiary Exploitation of Temporally Permissible Admissibility:
@@ -4674,10 +4683,10 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 * No feedback pathways are created
 * No energetic amplification or decay reversal is permitted
 * All derivations remain constrained by:
-> * admissibility under $\lambda_{\text{cycle}}$
-> * stability contraction under $\Delta\Omega$
-> * depth bounds $n_x \le d$
-> * invariant coherence scaffold $\Lambda_s$
+> * admissibility under <i>λ</i><sub>cycle</sub>
+> * stability contraction under Δ<i>Ω</i>
+> * depth bounds <i>n<sub>x</sub></i> ≤ <i>d</i>
+> * invariant coherence scaffold Λ<sub><i>s</i></sub>
 ---
 
 ### ⌬. Interpretive Constraints:
@@ -4686,11 +4695,11 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 * Any temporal extension described is **geometric**, not energetic
 * Any apparent efficiency gain is an observer-frame effect
 * Any persistence extension reflects delayed incoherence, not decay reversal
-* Let $E_d$ denote finite duty energy.  
+* Let <i>E<sub>d</sub></i> denote finite duty energy.  
 * No expression in this category may imply:
-> * $$E_d(n+1) > E_d(n)$$
+> * <i>E<sub>d</sub></i>(<i>n</i> + 1) &gt; <i>E<sub>d</sub></i>(<i>n</i>)
 > * **or**
-> * $$\frac{d(\text{exergy})}{dn} \ge 0$$
+> * <i>d</i>(exergy) / <i>dn</i> ≥ 0
 ---
 
 ### ⌬. Placement Rule:
@@ -4707,8 +4716,7 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 
 ### ⌬. Secondary Effect
 * This section formalises secondary and tertiary consequences of admissibility-gated dynamics within **Λₐ** under invariant scaffold **Λₛ**  
-> * It introduces no new operators, optimisation routines, control pathways, clocks, or authority transfer.*
-
+> * It introduces no new operators, optimisation routines, control pathways, clocks, or authority transfer.
 ---
 
 ### ⌬. Frame Duality:
@@ -4723,8 +4731,8 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 ### ⌬. Λ-Partition Alignment and Priority:
 
 ---
-* Let $\Lambda_s$ denote the invariant coherent scaffold and $\Lambda_a$ the dynamic anergy domain.
-* All observable evolution occurs within $\Lambda_a$ under fixed constraints $\Lambda_s$
+* Let Λ<sub><i>s</i></sub> denote the invariant coherent scaffold and Λ<sub><i>a</i></sub> the dynamic anergy domain.
+* All observable evolution occurs within Λ<sub><i>a</i></sub> under fixed constraints Λ<sub><i>s</i></sub>
 * Main-band dynamics define primary behaviour under finite duty energy.  
 * Sub-band dynamics are **derivative** and may only gate survivability.
 ---
@@ -4732,15 +4740,15 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 ### ⌬. Depth-Bounded Recursion:
 
 ---
-* **Let:** $d \in \{1,\dots,13\}$
-* **Admissible recursion satisfies:** $n_x \le d$
+* **Let:** <i>d</i> ∈ {1, …, 13}
+* **Admissible recursion satisfies:** <i>n<sub>x</sub></i> ≤ <i>d</i>
 ---
 
-### ⌬. Depth-Neutral Evaluation: $$(-0)$$
+### ⌬. Depth-Neutral Evaluation: (−0)
 
 ---
-* Stages marked $-0$ denote contraction and evaluation without depth advance.
-* At $-0$
+* Stages marked −0 denote contraction and evaluation without depth advance.
+* At −0
 > * recursion depth does not increment  
 > * film wrapping and dipole conditioning persist  
 > * gemline permutations expand configuration space only  
@@ -4749,70 +4757,70 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 ### ⌬. Canonical Aggregation:
 
 ---
-* Independent child trajectories aggregate via: $\mathcal{C}_{\mathrm{agg}}$
-* Admissibility enforcement occurs exclusively under $\Delta\Omega$
+* Independent child trajectories aggregate via: 𝒞<sub>agg</sub>
+* Admissibility enforcement occurs exclusively under Δ<i>Ω</i>
 ---
 
 ### ⌬. Still-Point Extremum:
 
 ---
-* Let $\mathcal{K}$ denote the still-point extremum corresponding to a $\text{minus}⇄\langle\lambda\rangle⇄\text{magnus}$ admissibility evaluation.
-* $\mathcal{K}$ is a **notational label**, not an operator.
+* Let 𝒦 denote the still-point extremum corresponding to a minus ⇄ ⟨<i>λ</i>⟩ ⇄ magnus admissibility evaluation.
+* 𝒦 is a **notational label**, not an operator.
 * **A recursion state is admissible if:**
-> * $$(E_n,\phi_n,\lambda_{\text{cycle}},dW_n) \in \mathcal{P}_{\Delta\Omega}$$
+> * (<i>E<sub>n</sub></i>, <i>ϕ<sub>n</sub></i>, <i>λ</i><sub>cycle</sub>, <i>dW<sub>n</sub></i>) ∈ 𝒫<sub>Δ<i>Ω</i></sub>
 > * Energetic coincidence yields **temporal compatibility by constraint**, not synchronisation.
 ---
 
 ### ⌬. Tertiary Admissible Geometry:
 
 ---
-* Let $\mathcal{G}_n$ denote admissible environmental geometry at duty cycle $n$
+* Let 𝒢<sub><i>n</i></sub> denote admissible environmental geometry at duty cycle <i>n</i>
 * **Structural resurgence induces:**
-> * $$G_{n+1} = R(G_{n} \mid P_{\Delta\Omega})$$
-> * where $\mathcal{R}$ denotes **passive geometric reshaping**.
-> * $\mathcal{G}_n$ is monotonic, bounded by $\Lambda_s$ and depth-limited by $d$
+> * 𝒢<sub><i>n</i>+1</sub> = ℛ(𝒢<sub><i>n</i></sub> | <i>P</i><sub>Δ<i>Ω</i></sub>)
+> * where ℛ denotes **passive geometric reshaping**.
+> * 𝒢<sub><i>n</i></sub> is monotonic, bounded by Λ<sub><i>s</i></sub> and depth-limited by <i>d</i>
 ---
 
 ### ⌬. Recombination Quality: (Euclid-5)
 
 ---
-* Let $Q_r(n)$ denote recombination quality measured observationally.
-* $Q_r$ quantifies restoration of parallelism among independent child trajectories and introduces **no feedback**.
+* Let <i>Q<sub>r</sub></i>(<i>n</i>) denote recombination quality measured observationally.
+* <i>Q<sub>r</sub></i> quantifies restoration of parallelism among independent child trajectories and introduces **no feedback**.
 ---
 
 ### ⌬. Temporal Energy Extension Coherence (TEEC)
 
 ---
 * **Define the derived diagnostic:**
-* $$\mathrm{TEEC}(n) = Q_r(n)\cdot P_s(n)\cdot \rho(\mathcal{G}_n)$$
-* where $P_s(n)$ denotes survival probability and $\rho(\mathcal{G}_n)$ admissible density.
+* TEEC(<i>n</i>) = <i>Q<sub>r</sub></i>(<i>n</i>) · <i>P<sub>s</sub></i>(<i>n</i>) · <i>ρ</i>(𝒢<sub><i>n</i></sub>)
+* where <i>P<sub>s</sub></i>(<i>n</i>) denotes survival probability and <i>ρ</i>(𝒢<sub><i>n</i></sub>) admissible density.
 * **TEEC** is a **diagnostic functional**, not a governing quantity.
 * **Effective coherent duty energy is:**
-* $$E_{\mathrm{eff}}(n) = E_d \cdot \mathrm{TEEC}(n)$$
+* <i>E</i><sub>eff</sub>(<i>n</i>) = <i>E<sub>d</sub></i> · TEEC(<i>n</i>)
 ---
 
 ### ⌬. Coherence Half-Life:
 
 ---
 * Define the coherence half-life:
-* $$\tau_{1/2} = \min\{n : E_{\mathrm{eff}}(n) \le \tfrac{1}{2}E_{\mathrm{eff}}(0)\}$$
+* <i>τ</i><sub>1/2</sub> = min{<i>n</i> : <i>E</i><sub>eff</sub>(<i>n</i>) ≤ ½ <i>E</i><sub>eff</sub>(0)}
 > * If undefined over a finite horizon, coherence decay has not reached half-life within that interval and **no decay reversal is implied**.
 ---
 
 ### ⌬. Exergy–Anergy Interpretation:
 
 ---
-* $E_{\mathrm{eff}}$ represents exergent energy capable of admissible work.
-* Structural resurgence does not increase $E_d$ and does not reverse decay.  
+* <i>E</i><sub>eff</sub> represents exergent energy capable of admissible work.
+* Structural resurgence does not increase <i>E<sub>d</sub></i> and does not reverse decay.  
 * It reshapes admissible geometry such that:
-* $$0 < -\frac{d(\text{exergy})}{dn}$$
+* 0 &lt; −<i>d</i>(exergy) / <i>dn</i>
 > * and the magnitude of decay decreases monotonically over successive cycles.
 ---
 
 ### ⌬. Stability Condition:
 
 ---
-* Because recursion is depth-bounded, $\Lambda_s$ invariant, and all dynamics are admissibility-gated, no amplification, control loop, optimisation pathway, or authority transfer may arise.
+* Because recursion is depth-bounded, Λ<sub><i>s</i></sub> invariant, and all dynamics are admissibility-gated, no amplification, control loop, optimisation pathway, or authority transfer may arise.
 > * Structural coherence is enforced **passively**.
 ---
 > *See also:* **Invariant Coherence (Λₛ)** · **Anergy Cycling (Λₐ)** · **Main-Band / Sub-Band Coupling (Theory)**
@@ -4909,7 +4917,9 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 > **Cross‑reference** → See `THEORY.md §4 "4Lines - ∰"` for the architectural motivation and high‑level reduction of the full theory into this executable form.
 ---
 > **The 4‑line sovereign kernel was publicly disclosed by @MMMDcreator - (Λuthor) on X (Twitter) on 4 May 2026, including the BIBO proof, hardware validation, and convergence analysis.**
-[![X (Twitter) Reference](https://img.shields.io/badge/%20(Post)-Reference-CFEFF6?style=social&logo=x&logoColor=000000)](https://x.com/MMMDcreator/status/2051223533590827364)
+>
+>[![X (Twitter) Reference](https://img.shields.io/badge/%20(Post)-Reference-CFEFF6?style=social&logo=x&logoColor=000000)](https://x.com/MMMDcreator/status/2051223533590827364)
+>
 > * **Brown‑Milliken, C. (2026, May 4). Public disclosure of the 4‑line sovereign kernel - BIBO proof and hardware validation.** 
 
 ---
@@ -4926,114 +4936,114 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 ### Ξ. Definition 1: (Valid Operating Region) 
 
 ---
-* The state space of the 4‑line kernel is the open interval $\mathcal{D} = (-\pi,\ \pi) \subset \mathbb{R}$ and a trajectory is said to remain within the *valid operating region* as long as  
-> * $$\forall n \ge 0,\quad \Phi_n \in \mathcal{D}.$$
+* The state space of the 4‑line kernel is the open interval <i>D</i> = (−π, π) ⊂ ℝ and a trajectory is said to remain within the *valid operating region* as long as  
+> * ∀ <i>n</i> ≥ 0, Φ<sub><i>n</i></sub> ∈ <i>D</i>.
 ---
 
 ### Ξ. Definition 2: (Baseline Exit Time)  
 
 ---
 * For any classical phase‑tracking system that employs hard clamping without contractive feedback, such as the naïve PLL baseline defined in the hardware falsification of `4linekernalPROOF.md`, the exit time is the first step at which the phase leaves the admissible band:
-* $$T_{\text{exit}}^{\text{baseline}} = \inf \{\, n \in \mathbb{N} \mid |\Phi_n| \ge \pi \,\}.$$
-* Under the canonical photonic noise model (22 % amplitude loss, ±0.018 rad Gaussian kicks, 9 % large‑amplitude bombs) the expected exit time is finite. 
-* The industry PLL exhibits boundary violations in approximately 20–22 % of all steps (see Table 15.1).
+* <i>T</i><sub>exit</sub><sup>baseline</sup> = inf{ <i>n</i> ∈ ℕ | |Φ<sub><i>n</i></sub>| ≥ π }.
+* Under the canonical photonic noise model (22 % amplitude loss, ±0.018 rad Gaussian kicks, 9 % large‑amplitude bombs) the expected exit time is finite. 
+* The industry PLL exhibits boundary violations in approximately 20–22 % of all steps (see Table 15.1).
 ---
 
 ### Ξ. Definition 3: (Sovereign Exit Time)  
 
 ---
-* For the 4‑line kernel with coupling $λ ∈ [0.85, 0.95]$ and the AΩ bounding map $Φ ↦ π·tanh(Φ/π)$:
-* $$T_{\text{exit}}^{\Delta\Omega} = \inf \{\, n \in \mathbb{N} \mid |\Phi_n| \ge \pi \,\}.$$
+* For the 4‑line kernel with coupling λ ∈ [0.85, 0.95] and the AΩ bounding map Φ ↦ π·tanh(Φ/π):
+* <i>T</i><sub>exit</sub><sup>ΔΩ</sup> = inf{ <i>n</i> ∈ ℕ | |Φ<sub><i>n</i></sub>| ≥ π }.
 * The global BIBO‑stability proof of `§4Lines‑∰` establishes that  
-* $$\forall n \ge 0,\quad \forall w_n \in \mathbb{R},\quad |\Phi_{n+1}| = \left|\pi\tanh\!\left(\frac{\Phi_n + w_n - \lambda\arg(e^{i(\Phi_n + w_n)})}{\pi}\right)\right| < \pi,$$
-* because $|tanh(x)| < 1$ for all finite $x ∈ ℝ$. 
-> * This inequality is strict; the bounds –π and +π are approached only asymptotically as the argument diverges. 
+> * ∀ <i>n</i> ≥ 0, ∀ <i>w</i><sub><i>n</i></sub> ∈ ℝ, |Φ<sub><i>n</i>+1</sub>| = |π·tanh((Φ<sub><i>n</i></sub> + <i>w</i><sub><i>n</i></sub> − λ·arg(<i>e</i><sup><i>i</i>(Φ<sub><i>n</i></sub> + <i>w</i><sub><i>n</i></sub>)</sup>))/π)| < π,
+* because |tanh(<i>x</i>)| < 1 for all finite <i>x</i> ∈ ℝ. 
+> * This inequality is strict; the bounds −π and +π are approached only asymptotically as the argument diverges. 
 * This containment is **absolute**. 
-* The inequality $|Φₙ₊₁| < π$ follows from the single, defining property of the hyperbolic tangent—that $|tanh(x)| < 1$ for all finite real $x$—and therefore holds for every possible noise value, every finite initial condition, and every admissible coupling strength. 
+* The inequality |Φ<sub><i>n</i>+1</sub>| < π follows from the single, defining property of the hyperbolic tangent—that |tanh(<i>x</i>)| < 1 for all finite real <i>x</i>—and therefore holds for every possible noise value, every finite initial condition, and every admissible coupling strength. 
 * No distributional assumptions, no parameter tuning, and no approximations are required; the bound is a direct consequence of the identity that defines the function itself. 
-* Consequently, $T_{\text{exit}}^{\Delta\Omega} = \infty.$
+* Consequently, <i>T</i><sub>exit</sub><sup>ΔΩ</sup> = ∞.
 ---
 
 ### Ξ. Definition 4: (Temporal Extension Ratio) 
 
 ---
-* Define the _temporal extension ratio_ $Ξ$ as the quotient of the cumulative times spent within the valid operating region:
-* $$\Xi(N) \;=\; \frac{N - N_{\text{drift}}^{\Delta\Omega}}{N - N_{\text{drift}}^{\text{baseline}}},$$
-* where $N$ is the total number of simulation steps and N_drift counts the steps in which $|Φₙ| ≥ π.$ 
-* Because the sovereign kernel accumulates zero drift steps at every finite N while the baseline accumulates drift steps in proportion to $N$, $\lim_{N \to \infty} \Xi(N) = \infty.$
+* Define the _temporal extension ratio_ Ξ as the quotient of the cumulative times spent within the valid operating region:
+* Ξ(<i>N</i>) = (<i>N</i> − <i>N</i><sub>drift</sub><sup>ΔΩ</sup>) ⁄ (<i>N</i> − <i>N</i><sub>drift</sub><sup>baseline</sup>),
+* where <i>N</i> is the total number of simulation steps and <i>N</i><sub>drift</sub> counts the steps in which |Φ<sub><i>n</i></sub>| ≥ π. 
+* Because the sovereign kernel accumulates zero drift steps at every finite <i>N</i> while the baseline accumulates drift steps in proportion to <i>N</i>, lim<sub><i>N</i>→∞</sub> Ξ(<i>N</i>) = ∞.
 ---
 
 ### Ξ. Structural Basis:
 
 ---
-* The divergence of $Ξ$ is not a **metaphor.** 
+* The divergence of Ξ is not a **metaphor.** 
 > * It follows directly from two structural properties of the 4‑line kernel:
 * **Global BIBO boundedness:** `(proved in §4Lines‑∰)`
-> * the basin $\mathcal{D}$ is invariant under the composite map $\Phi_{n+1} = A\Omega(\Phi_n + w_n - \lambda \cdot \Delta\Omega(\Phi_n + w_n))$  
+> * the basin <i>D</i> is invariant under the composite map Φ<sub><i>n</i>+1</sub> = AΩ(Φ<sub><i>n</i></sub> + <i>w</i><sub><i>n</i></sub> − λ·ΔΩ(Φ<sub><i>n</i></sub> + <i>w</i><sub><i>n</i></sub>))  
 * **Step‑wise contraction** (the Riemann‑residue pinch): 
 > * The term: 
-> * $$Φₙ ↦ Φₙ – λ·arg(e^{iΦₙ})$$ 
+> * Φ<sub><i>n</i></sub> ↦ Φ<sub><i>n</i></sub> − λ·arg(<i>e</i><sup><i>i</i>Φ<sub><i>n</i></sub></sup>) 
 > * is a gradient‑descent step on the phase‑error potential: 
-> * $$V(Φ) = ½[arg(e^{iΦ})]²$$ 
+> * <i>V</i>(Φ) = ½[arg(<i>e</i><sup><i>i</i>Φ</sup>)]² 
 > * ensuring that every perturbation is met with a proportional restoring force `(see §4Lines‑∰ for the explicit mapping to the contraction proof)`.
 ---
 
 ### Ξ. Empirical Validation:
 
 ---
-* Hardware Monte‑Carlo runs on an Intel i5‑4690K (`seed = 42`, 10 000 steps per noise magnitude, uniform noise distribution) confirm zero boundary crossings for noise magnitudes of 10, 100, and 1 000, while the naïve PLL suffered between 2 027 and 2 232 drift events per run. 
+* Hardware Monte‑Carlo runs on an Intel i5‑4690K (`seed = 42`, 10 000 steps per noise magnitude, uniform noise distribution) confirm zero boundary crossings for noise magnitudes of 10, 100, and 1 000, while the naïve PLL suffered between 2 027 and 2 232 drift events per run. 
 * The full results are reported in `4linekernalPROOF.md` and reproduced below.
 ---
 | noise ± | CBM ΔΩ drifts | PLL drifts | BIBO confinement |
 | :-----: | :-----------: | :--------: | :--------------: |
-|   10    |       0       |   2 232    |      100 %       |
-|   100   |       0       |   2 220    |      100 %       |
-|  1 000  |       0       |   2 027    |      100 %       |
+|   10    |       0       |   2 232    |      100 %       |
+|   100   |       0       |   2 220    |      100 %       |
+|  1 000  |       0       |   2 027    |      100 %       |
 ---
-* **Table** – Hardware falsification results (reproduced from `4linekernalPROOF.md`). 30 000 total iterations across all three noise levels.
+* **Table** – Hardware falsification results (reproduced from `4linekernalPROOF.md`). 30 000 total iterations across all three noise levels.
 * **Note:** 
-> * The table reports results under a uniform noise distribution (±10, ±100, ±1 000) as a deliberately harsher, unbounded test. 
-> * The canonical photonic noise model (22 % amplitude loss, ±0.018 rad Gaussian kicks, 9 % large‑amplitude bombs) is documented separately in `4linekernalPROOF.md` and also yields zero containment failures. 
-> * The BIBO proof `(§4Lines‑∰)` provides the analytic guarantee that no finite noise budget can force an exit; these hardware tests corroborate that guarantee by demonstrating zero boundary violations across 30 000 iterations under extreme conditions.
+> * The table reports results under a uniform noise distribution (±10, ±100, ±1 000) as a deliberately harsher, unbounded test. 
+> * The canonical photonic noise model (22 % amplitude loss, ±0.018 rad Gaussian kicks, 9 % large‑amplitude bombs) is documented separately in `4linekernalPROOF.md` and also yields zero containment failures. 
+> * The BIBO proof `(§4Lines‑∰)` provides the analytic guarantee that no finite noise budget can force an exit; these hardware tests corroborate that guarantee by demonstrating zero boundary violations across 30 000 iterations under extreme conditions.
 ---
 
 ### Ξ. Corollary 1: (Stationary distribution and infinite‑horizon statistics)  
 
 ---
-* Because the map is both bounded and contractive (for coupling $λ$ satisfying $|1−λ| < 1)$, the phase distribution converges to a unique stationary measure supported on $\mathcal{D}$ under persistent, stationary noise. 
-* This guarantees that all statistical moments of the phase, including the mean, variance, and coherence order parameter R, remain well‑defined, time‑invariant, and finite over an arbitrarily long horizon. 
+* Because the map is both bounded and contractive (for coupling λ satisfying |1−λ| < 1), the phase distribution converges to a unique stationary measure supported on <i>D</i> under persistent, stationary noise. 
+* This guarantees that all statistical moments of the phase, including the mean, variance, and coherence order parameter <i>R</i>, remain well‑defined, time‑invariant, and finite over an arbitrarily long horizon. 
 * The λ‑cycle diagnostic `(§10)` measures the decay rate of recursive energy‑gradient fluctuations (the REGF ratio) and phase‑variance transients toward this stationary regime; the BIBO proof ensures that the regime itself is permanent.
 ---
 
 ### Ξ. Corollary 2: (Finite recovery time and Lyapunov stability) 
 
 --- 
-* The contraction factor $λ$ sets an exponential rate of recovery. 
-* For any perturbation that leaves the system within $\mathcal{D}$, the phase error after k steps is bounded by const · $(1−λ)^k$. 
-* The empirical convergence window of 6–7 cycles follows directly from ($1−0.85)^7 ≈ 1.7×10⁻⁶$, which drives the drift below the 13th‑layer resolution floor (floating‑point precision). 
-* This finite recovery time, combined with Corollary 1, implies that the system is **uniformly ultimately bounded** in the sense of Lyapunov: 
-> * after a transient whose duration is determined solely by $λ$, the state returns to an arbitrarily small neighbourhood of the coherent attractor, irrespective of the initial condition or perturbation history.
+* The contraction factor λ sets an exponential rate of recovery. 
+* For any perturbation that leaves the system within <i>D</i>, the phase error after <i>k</i> steps is bounded by const·(1−λ)<sup><i>k</i></sup>. 
+* The empirical convergence window of 6–7 cycles follows directly from (1−0.85)<sup>7</sup> ≈ 1.7×10<sup>−6</sup>, which drives the drift below the 13th‑layer resolution floor (floating‑point precision). 
+* This finite recovery time, combined with Corollary 1, implies that the system is **uniformly ultimately bounded** in the sense of Lyapunov: 
+> * after a transient whose duration is determined solely by λ, the state returns to an arbitrarily small neighbourhood of the coherent attractor, irrespective of the initial condition or perturbation history.
 ---
 
 ### Ξ. Corollary 3: (Robustness to adversarial noise) 
 
 ---
-* The BIBO proof imposes no distributional assumptions on the noise sequence ${wₙ}$. 
-* The inequality $|Φₙ₊₁| < π$ holds for every finite $wₙ$, whether drawn from a stationary distribution, generated by an adversary, or arising from deterministic chaos. 
-* Consequently, $Ξ → ∞$ is not a probabilistic statement; it is a **worst‑case guarantee**. 
+* The BIBO proof imposes no distributional assumptions on the noise sequence {<i>w</i><sub><i>n</i></sub>}. 
+* The inequality |Φ<sub><i>n</i>+1</sub>| < π holds for every finite <i>w</i><sub><i>n</i></sub>, whether drawn from a stationary distribution, generated by an adversary, or arising from deterministic chaos. 
+* Consequently, Ξ → ∞ is not a probabilistic statement; it is a **worst‑case guarantee**. 
 * No finite noise budget can force an exit, regardless of its temporal structure. 
-* This property is unique among classical phase‑tracking architectures and is the mathematical basis for the engine’s claimed “Murphy‑hardened” resilience `(see the Polyrifringence Checklist)`.
+* This property is unique among classical phase‑tracking architectures and is the mathematical basis for the engine's claimed "Murphy‑hardened" resilience `(see the Polyrifringence Checklist)`.
 ---
 
 ### Ξ. Corollary 4: (Topological protection via the AΩ enclosure and ΔΩ contraction)  
 
 ---
-* The AΩ bounding map $Φ ↦ π·tanh(Φ/π)$ provides a **hard saturation barrier**: 
-* for any finite input $x$, $|tanh(x)| < 1$ so the output is strictly contained within $\mathcal{D}$. 
-* The derivative $sech²(x) → 0 as |x| → ∞$; consequently, the output saturates asymptotically toward $±π$ under extreme inputs, but the boundaries themselves are never attained. 
-* This topological compactification of the real line into the closed interval $[−π, π]$ provides a geometric guarantee of containment that does not depend on parameter tuning; 
+* The AΩ bounding map Φ ↦ π·tanh(Φ/π) provides a **hard saturation barrier**: 
+* for any finite input <i>x</i>, |tanh(<i>x</i>)| < 1 so the output is strictly contained within <i>D</i>. 
+* The derivative sech²(<i>x</i>) → 0 as |<i>x</i>| → ∞; consequently, the output saturates asymptotically toward ±π under extreme inputs, but the boundaries themselves are never attained. 
+* This topological compactification of the real line into the closed interval [−π, π] provides a geometric guarantee of containment that does not depend on parameter tuning; 
 * the enclosure exists regardless of coupling strength, noise variance, or initial condition.
-> * The restoring force that draws the system back toward zero is provided by the ΔΩ step (the Riemann‑residue pinch, line 3 of the kernel), which acts as a gradient‑descent correction on the phase‑error potential. 
+> * The restoring force that draws the system back toward zero is provided by the ΔΩ step (the Riemann‑residue pinch, line 3 of the kernel), which acts as a gradient‑descent correction on the phase‑error potential. 
 * Together, **ΔΩ contracts toward the origin; AΩ encloses the entire trajectory within a finite phase volume**. 
 * The separation of roles (contractive restoring force plus absolute saturation boundary) explains why the engine does not require tuning to remain bounded.
 ---
@@ -5041,34 +5051,33 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 ### Ξ. Corollary 5: (Computational fault‑tolerance and inherited coherence) 
 
 ---
-* In any computational task that relies on phase coherence, such as the child‑beam cascade of `§Ω.7, the SGO of §Ω.SGO`, or the recursive propagation of multi‑gem chains in `§7`, the kernel’s absolute containment guarantee implies that no individual phase state can ever leave the valid operating region. 
+* In any computational task that relies on phase coherence, such as the child‑beam cascade of `§Ω.7`, the SGO of `§Ω.SGO`, or the recursive propagation of multi‑gem chains in `§7`, the kernel's absolute containment guarantee implies that no individual phase state can ever leave the valid operating region. 
 * Consequently, the mean time to a catastrophic containment failure is infinite.
 > * Downstream processes inherit this containment: the phase‑beam aggregation, variation operators, and recombination gate all operate on states that are individually bounded. 
 > * The only residual error source is the continuous, bounded degradation described by the λ‑cycle geometry, which is fully characterised by the exergy half‑life envelope `(§10)`. 
 > * The system therefore operates in a regime where failures are predictable, asymptotically bounded, and never abrupt. 
-> * The Euclid‑5 diagnostic (< 0.1 mrad drift) provides the quantitative threshold for acceptable soft degradation, while the λ‑cycle envelope gives the timescale over which that degradation occurs. 
+> * The Euclid‑5 diagnostic (< 0.1 mrad drift) provides the quantitative threshold for acceptable soft degradation, while the λ‑cycle envelope gives the timescale over which that degradation occurs. 
 > * This property directly enables the Derived Capabilities documented in the `README` and the Capabilities section of the visualiser.
 ---
 
 ### Ξ. Corollary 6: (Infinite exergy persistence horizon)  
 
 --- 
-* Because coherence containment is never lost, the usable‑exergy fraction $χ(t) = 2^{−t/t_{1/2}}$ `(defined in ⌭ Zero-Point Exergy (ZPX))` decays geometrically according to the λ‑cycle envelope rather than collapsing through a catastrophic loss of containment. 
+* Because coherence containment is never lost, the usable‑exergy fraction χ(<i>t</i>) = 2<sup>−<i>t</i>/<i>t</i><sub>1/2</sub></sup> `(defined in ⌭ Zero-Point Exergy (ZPX))` decays geometrically according to the λ‑cycle envelope rather than collapsing through a catastrophic loss of containment. 
 * The ΔΩ‑modified decay constant: 
-> * $$λ_cycle^{(ΔΩ)} = λ_cycle – ΔΩ$$ 
+> * λ<sub>cycle</sub><sup>(ΔΩ)</sup> = λ<sub>cycle</sub> − ΔΩ 
 > * `(§11)` further extends the half‑life: 
-> * $$t_{1/2} = ln 2 / λ_cycle^{(ΔΩ)}.$$
-* In the Zero‑Point Exergy (ZPX) limit, where $ΔΩ → 0$ and $λ_cycle → 0$, the half‑life diverges:
-* $$\lim_{\text{ZPX}} t_{1/2} = \infty,$$
+> * <i>t</i><sub>1/2</sub> = ln 2 ⁄ λ<sub>cycle</sub><sup>(ΔΩ)</sup>.
+* In the Zero‑Point Exergy (ZPX) limit, where ΔΩ → 0 and λ<sub>cycle</sub> → 0, the half‑life diverges:
+* lim<sub>ZPX</sub> <i>t</i><sub>1/2</sub> = ∞,
 * providing a computational analogue of a zero‑point state without violating any thermodynamic law. 
-> * The temporal extension ratio $Ξ$ and the exergy half‑life $t_{1/2}$ are thus dual descriptions of the same underlying structural invariant: 
+> * The temporal extension ratio Ξ and the exergy half‑life <i>t</i><sub>1/2</sub> are thus dual descriptions of the same underlying structural invariant: 
 > * the engine loses neither containment nor functional persistence as the simulation horizon grows without bound.  
-> * The invariant coherent scaffold $Λ_s$ ($E_u = 0.5$, see `THEORY.md §Λ.2`) anchors this persistence: 
+> * The invariant coherent scaffold Λ<sub><i>s</i></sub> (<i>E</i><sub><i>u</i></sub> = 0.5, see `THEORY.md §Λ.2`) anchors this persistence: 
 > * because the scaffold never decays, the attractor basin retains a fixed origin toward which the ΔΩ operator contracts perpetually. 
-> * The dynamic anergy channel $Λ_a$ is the only domain in which entropy is expressed; 
- > * the scaffold itself remains untouched, enabling infinite exergy cycling without thermodynamic violation. 
- > * This structural separation (an invariant reference plus a contractively governed dynamic domain) is the architectural basis for $Ξ → ∞$ and for every corollary listed above.
-
+> * The dynamic anergy channel Λ<sub><i>a</i></sub> is the only domain in which entropy is expressed; 
+> * the scaffold itself remains untouched, enabling infinite exergy cycling without thermodynamic violation. 
+> * This structural separation (an invariant reference plus a contractively governed dynamic domain) is the architectural basis for Ξ → ∞ and for every corollary listed above.
 ---
 <div align="center">
   <a href="https://github.com/Wotcnt/Polyrifringence-Engine/blob/main/CREATOR_DISCLAIMER.md">
