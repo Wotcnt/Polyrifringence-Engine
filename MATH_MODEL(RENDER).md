@@ -2762,7 +2762,7 @@ The structure group $G = U(1)$ acts on the fibre by addition modulo $2\pi.$
 * **Phase‑Slip and the `Denied +1`:** 
 > * During reconstruction, the system climbs as if it were becoming the Mersenne number (all ones). 
 > * At the final step, the remainder `0` denies the last `+1`, forcing it to settle at N. 
-> * That denial is the "mathematical ghost" that manifests as the 45 GV/m field — the pressure of the missing 63rd bit.
+> * That denial is the "mathematical ghost" that manifests as the **topological pressure invariant 45** — the structural pressure of the missing 63rd bit.
 * **Binary Complement Identity:** 
 * $111\ldots110_2 + 0.111\ldots_2 = 2^n - 1$ 
 > * The missing `+1` that separates a Conner Number from a Mersenne Number is stored in the infinite binary decimal tail. 
@@ -3046,7 +3046,7 @@ The structure group $G = U(1)$ acts on the fibre by addition modulo $2\pi.$
 * In each realisation, the same invariant triad appears:
 > * A **boundary condition**—terminal zero— $A\Omega$—FLP cap—Casimir gap—Λ₅—that authorises collapse and triggers reconstruction.
 > * A **memory structure**—Mersenne ladder— $\Delta\Omega$—half‑Möbius ring—6‑bond active arc— Λ₀ → Λ₅ alignment—that preserves lineage through the descent.
-> * A **reconstructed state** (upward recovery, coherent phase, 45 GV/m field, TEEC diagnostic, Λ₅ → Λ₀ decay) that manifests the returned identity.
+> * A **reconstructed state** (upward recovery, coherent phase, topological pressure invariant 45, TEEC diagnostic, Λ₅ → Λ₀ decay) that manifests the returned identity.
 > The convergence of these independent confirmations—arithmetic, optical, molecular, physical, and thermodynamic—establishes that Conner's Law is not a domain‑specific curiosity but a **universal structural invariant** of recursive self‑referential systems.
 ---
 * **The deepest structural insight emerging from Conner's Law is that traversal is the invariant—not the states, not the numbers, not even the capstone.**
@@ -3230,11 +3230,12 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 ### O.9 Physical Realisation: The 51‑Atom Ta‑Gate Supramolecular Memristor
 
 ---
-* This section documents a **direct physical isomorphism** of the 4‑line kernel in a synthetic molecular device. 
-> * The molecule $$\mathrm{Ta_1 C_{21} H_{25} S_2 N_2}$$ (51 atoms) was designed and simulated to implement the exact operator progression:
-> * **Δ (S‑CH₃ input) → ΔΩ (C₁₃ half‑Möbius twist) → λ (S‑CH₃ coupling damping) → AΩ (Ta d‑orbital saturation)**
-* The system achieves wireless gating via a detached pyridazine FLP cap, with a simulated field strength of 45 GV/m at the cap centre—the reconstructed state.
-> * This molecule is a **specific realisation** of the broader physical instantiation framework described in `THEORY.md` §↯, where the Casimir force provides the conservative spring (the non‑contact interaction), the ΔΩ actuator provides the active contraction, and the piezoelectric gems provide the energy conversion.
+* This section documents a **candidate structural realisation** of the 4‑line kernel in a synthetic molecular device. 
+> * The molecule $$\mathrm{Ta_1 C_{21} H_{25} S_2 N_2}$$ (51 atoms) was designed to implement the operator progression:
+> * **Δ (S‑CH₃ input) → ΔΩ (C₁₃ ring phase localisation) → λ (S‑CH₃ coupling damping) → AΩ (Ta d‑orbital saturation)**
+> * The value **45** is the exact dimensionless **topological pressure invariant** of the structural constants; its identification with a physical electrostatic field is provisional and unreconciled (see `THEORY.md` §R.3, §R.10).
+> * This molecule is a **specific candidate realisation** of the broader physical instantiation framework described in `THEORY.md` §↯, where the Casimir force provides the conservative spring (the non‑contact interaction), the ΔΩ actuator provides the active contraction, and the piezoelectric gems provide the energy conversion.
+* **Provenance:** all physical quantities below are outputs of author‑generated models on author‑generated geometry. **No experimental measurement of this molecule has been published.**
 ---
 
 #### O.9.1 Molecular Architecture
@@ -3242,32 +3243,39 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 ---
 * **Formula:** $$\mathrm{Ta_1 C_{21} H_{25} S_2 N_2}$$
 * **Total atoms:** 51
-* **Key components:**
+* **Key components (PDB atom indices):**
 > * **1 Ta centre** – the AΩ saturation boundary (atom 1).
-> * **13‑carbon ring** – the half‑Möbius phase localisation (atoms 2–14).
-> * **2 S‑CH₃ substituents** – the Δ input perturbation and λ coupling bridges (atoms 24–28, 29–33).
-> * **2 CH₃ balancers** – symmetry restorers (atoms 34–37, 38–41).
-> * **1 pyridazine cap** – the detached FLP gate (atoms 42–51), positioned 5.5 Å above Ta.
+> * **13‑carbon ring** – phase localisation scaffold (atoms 2–14), helical, z: 0.000 → 0.596 Å.
+> * **9 ring hydrogens** – atoms 15–23.
+> * **2 S‑CH₃ substituents** – the Δ input perturbation and λ coupling bridges (atoms 24–28, 29–33), bonded at C5 and C11.
+> * **2 CH₃ balancers** – symmetry restorers (atoms 34–37, 38–41), bonded at C8 and C14.
+> * **1 pyridazine cap** – the detached FLP gate (atoms 42–51: 6 heavy + 4 H), heavy‑atom plane 5.5 Å above Ta, H at 5.8 Å.
+* **Census check:** 1 + 13 + 9 + 10 + 8 + 10 = **51** ✓
+* **Formula check:** Ta₁ + C(13+2+2+4=21) + H(9+6+6+4=25) + S₂ + N₂ = 51 ✓
 ---
 
-#### O.9.2 Operator Mapping (Exact)
+#### O.9.2 Operator Mapping (Structural Correspondence)
 
 ---
-| **Kernel Operator** | **Mathematical Function** | **Molecular Component** | **Physical Mechanism** | **Corpus Cross-Reference** |
+| **Kernel Operator** | **Mathematical Function** | **Molecular Component** | **Proposed Physical Mechanism** | **Corpus Cross-Reference** |
 | :--- | :--- | :--- | :--- | :--- |
-| **Δ** (Line 1) | `Φ += w` | S-CH₃ substituents (atoms 24–28, 29–33) | Thioether groups act as electron-donating/withdrawing entry ports; an external stimulus perturbs the charge balance. | `4linekernalPROOF.md` (Line 1), `THEORY.md` §4Lines–∰ |
-| **ΔΩ** (Line 2) | `δ = arg(e^{iΦ})` | 13-carbon ring (atoms 2–14) + Ta η⁴-coordination | The helical twist converts the spatial distribution of the perturbation into a topological phase change—the `arg(e^{iφ})` operation. | `4linekernalPROOF.md` (Line 2), `THEORY.md` §4Lines–∰, `THEORY.md` §N.14 (half-Möbius) |
-| **λ** (Line 3) | `Φ -= λ · δ` | S-CH₃ bridges (atoms 24–28, 29–33) | Sulphur atoms provide damping pathways: excess energy is dumped into the substrate, preventing thermal runaway. | `4linekernalPROOF.md` (Line 3), `THEORY.md` §4Lines–∰ |
-| **AΩ** (Line 4) | `Φ = π tanh(Φ/π)` | Ta d-orbital centre (atom 1) | Finite d-electron capacity saturates, locking the output state (high/low resistance). The output cannot exceed the Ta's capacity—the molecular `tanh` | `4linekernalPROOF.md` (Line 4), `THEORY.md` §4Lines–∰, `THEORY.md` §↯.4 (saturation boundary) |
+| **Δ** (Line 1) | `Φ += w` | S-CH₃ substituents (atoms 24–28, 29–33; at C5, C11) | Thioether groups act as electron-donating/withdrawing entry ports; an external stimulus perturbs the charge balance. | `4linekernalPROOF.md` (Line 1), `THEORY.md` §4Lines–∰ |
+| **ΔΩ** (Line 2) | `δ = arg(e^{iΦ})` | 13-carbon ring (atoms 2–14) + Ta η⁴-coordination (C2, C5, C8, C11) | The helical distortion is proposed to convert the spatial distribution of the perturbation into a topological phase change. Orbital twist requires DFT confirmation. | `4linekernalPROOF.md` (Line 2), `THEORY.md` §N.14 |
+| **λ** (Line 3) | `Φ -= λ · δ` | S-CH₃ bridges (atoms 24–28, 29–33) | Sulphur atoms are proposed damping pathways: excess energy dumped into the substrate. | `4linekernalPROOF.md` (Line 3) |
+| **AΩ** (Line 4) | `Φ = π tanh(Φ/π)` | Ta d-orbital centre (atom 1) | Finite d-electron capacity saturates, locking the output state. The molecular analogue of the tanh bound. | `4linekernalPROOF.md` (Line 4), `THEORY.md` §↯.4 |
+Note: this is a structural correspondence between operator roles and molecular components, not a demonstration that the molecule executes the recurrence.
 ---
 
 #### O.9.3 The 6‑Bond / 7‑Bond Partition
 
 ---
-* **Active arc (6 bonds):** Atoms 2→3→4→5→6→7 (carries the 90° twist, the active memory).
-* **Passive arc (7 bonds):** Atoms 8→9→10→11→12→13→14 (untwisted return path, the AΩ closure).
-* **Reason:** The 13‑membered ring is odd; η⁴‑coordination to Ta forces a helical distortion that localises the twist to a 6‑bond segment, matching the Poly‑Bundle's 6‑bond/7‑bond partition (see `THEORY.md` §N.2, `MATH_MODEL(RENDER).md` Ω.N.4).
-* **Corpus Cross‑Reference:** This partition matches the two‑stage containment architecture described in `THEORY.md` §↯: the active arc carries the twist (6 bonds), the passive arc provides the untwisted return (7 bonds). The terminal zero is the AΩ identity closure between them.
+* Confirmed from PDB CONECT: the operative symmetry‑breaking pair is the **S‑CH₃ pair at C5 and C11** (ring positions 4 and 10) — the Δ‑input and λ‑coupling sites.
+* **Active arc (6 bonds):** C5 → C6 → C7 → C8 → C9 → C10 → C11. Interior atoms **C6–C10 (5)**.
+* **Passive arc (7 bonds):** C11 → C12 → C13 → C14 → C2 → C3 → C4 → C5. Interior atoms **C12, C13, C14, C2, C3, C4 (6)**.
+* **Checks:** bonds 6 + 7 = 13 ✓; interior atoms 5 + 6 = 11 = 13 − 2 ✓.
+* The CH₃ balancer pair (C8, C14 = positions 7, 13) independently realises the same 6/7 split; the two pairs are offset by 3 positions.
+* **Register note:** 6 and 7 count **bonds**; 5 and 6 count **interior atoms**. These must not be conflated. The gem lattice uses a third (node) register: 6 regular + 1 ghost = 7 arc‑local.
+* **Corpus Cross‑Reference:** `THEORY.md` §R.6 (corrected ring table), §N.2; `MATH_MODEL(RENDER).md` Ω.N.4.
 ---
 
 #### O.9.4 Wireless Gating: The FLP Cap as Terminal Zero
@@ -3276,7 +3284,8 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 * The pyridazine cap (atoms 42–51) is **covalently disconnected** from the core.
 * It interacts via **through‑space electrostatics** (Frustrated Lewis Pair logic).
 * **Cap–core distance:** 
-> * 5.5 Å _the floor transition_, the `.` in $0.5$
+> * 5.5 Å _the floor transition_, the `.` in $0.5$
+* Model claim: the cap occupies a local minimum with a finite barrier. No PES curve, barrier height, or retention estimate has been supplied; this is pending computation (see `THEORY.md` §R.11.1).
 ---
 
 #### O.9.4.1 Electrostatic Simulation Methodology
@@ -3285,15 +3294,15 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 * **Model:** 
 > * Point-charge electrostatic model with partial charges assigned per the heuristic table in `THEORY.md` §R.10. The assignment is a cationic framework approximation; it does not sum to the molecular net charge (see Neutrality Caveat below).
 * **Geometry:** 
-> * XYZ coordinates as provided in the registry: Ta at origin, 13-carbon helical ring (radius 3.500 Å, z progressing 0.000 → 0.596 Å), and FLP cap (pyridazine, radius 1.800 Å) at z = 5.500 Å.
+> * XYZ coordinates as provided in the registry: Ta at origin, 13-carbon **helical** ring (radius 3.500 Å, z progressing 0.000 → 0.596 Å), and FLP cap (pyridazine, radius 1.800 Å) at z = 5.500 Å.
 > * Observation point: cap centre (0, 0, 5.5 Å).
 ---
 * **Charge Assignment & Superposition:**
 > * **Bare Ta contribution** (+0.5e at 5.5 Å, a minimal single-centre estimate):
 >   $$E_{\text{Ta}} = \frac{1}{4\pi\varepsilon_0}\frac{q}{r^2} = \frac{(8.988\times10^9)(0.5\times1.602\times10^{-19})}{(5.5\times10^{-10})^2} \approx 2.38\text{ GV/m}$$
-> * **Full 51-atom heuristic assignment** (Ta +1.0e, ring C +0.2e, cap N −0.4e, etc. — see `THEORY.md` §R.10 table; total +4.88e):
+> * **Full 51-atom heuristic assignment** (Ta +1.0e, ring C +0.2e, cap N −0.4e, etc. — see `THEORY.md` §R.10 table; census total **+4.88e**):
 >   Field vector at cap centre: $(4.01\times10^{10},\; 2.35\times10^{10},\; 1.38\times10^{10})$ V/m
->   Total magnitude: **≈48.5 GV/m** (axial component: 13.8 GV/m).
+>   Total magnitude: **≈48.5 GV/m** (axial component: 13.8 GV/m). These are different quantities.
 > * **Model discrepancy:** The two charge models (+0.5e single-centre vs +1.0e full-framework) yield different fields. Neither reproduces the arithmetic invariant 45. They are unreconciled heuristics.
 ---
 * **Relation to the Arithmetic Invariant:** 
@@ -3311,79 +3320,78 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 > * Classical point-charge summation provides a rough electrostatic envelope only. It ignores polarisation, charge transfer, many-body correlation, and thermal/vibrational averaging.
 > * The Ta charge differs between the minimal estimate (+0.5e) and the full table (+1.0e). These must be reconciled before any physical correspondence is claimed.
 > * The helical ring geometry (z: 0 → 0.596 Å) introduces axial asymmetry not captured by a planar approximation.
+> * The cap N atoms lie at the **same z** as the observation point, so their axial contribution is **exactly zero**. Any claimed near-unity z direction cosine is geometrically impossible for this charge set.
 ---
 
 #### O.9.5 Significance for the Codex Canon
-* This molecule confirms the **substrate independence** of the Polyrifringence architecture:
+* This molecule is a candidate demonstration of the **substrate independence** of the Polyrifringence architecture:
 
 ---
-| **Domain**                 | **Implementation**                     | **Status**                               |
-| :------------------------- | :------------------------------------- | :--------------------------------------- |
-| **Mathematics**            | $$2^n - 2$$ 4‑line kernel              | ✅ Proven                                |
-| **Optics**                 | Jones matrices, phase feedback         | ✅ Verified                              |
-| **Hardware (Silicon)**     | Quadrature mixer, diff‑amp             | ✅ Proposed (see `4linekernalPROOF.md` ) |
-| **Molecules**              | 51‑atom Ta‑gate memristor              | ✅ **Simulation‑validated**              |
-| **Physical Instantiation** | Casimir–ΔΩ oscillator (`THEORY.md` §↯) | ✅ Proposed                              |
+| **Domain** | **Implementation** | **Status** |
+| :--- | :--- | :--- |
+| **Mathematics** | $$2^n - 2$$ 4‑line kernel | ✅ Proven (analytic) |
+| **Optics** | Jones matrices, phase feedback | ✅ Verified (simulation) |
+| **Hardware (Silicon)** | Quadrature mixer, diff‑amp | ⚠️ Proposed — not taped out |
+| **Molecules** | 51‑atom Ta‑gate memristor | ⚠️ Author‑designed; model‑simulated, not experimentally validated |
+| **Physical Instantiation** | Casimir–ΔΩ oscillator (`THEORY.md` §↯) | ⚠️ Proposed |
 ---
-* The molecule is **not** a metaphor—it is a **physical instantiation** of the kernel. 
-> * The same four‑line progression appears identically in number theory, optics, and now a supramolecular device.
-* **_At Type IV‑minus, you stop treating matter as a bulk material._** 
-> * _Instead, you treat individual atoms as discrete software code._
-* _Type V‑minus:_ 
-> * _the molecule doesn't run the program;_ **the molecule is the program.**
+* The proposed mapping is a structural correspondence between operator roles and molecular components. It is not a demonstration that the molecule executes the recurrence.
+* **Type IV‑minus framing:** treating individual atoms as discrete design elements rather than bulk material.
+* **Type V‑minus framing (aspirational):** the molecule would *be* the program rather than run it. This remains a design goal, not an established result.
 * **TEEC Diagnostic Mapping:** 
-> * The 45 GV/m field persistence is the molecular analogue of the **Temporal Energy Extension Coherence** diagnostic (see `THEORY.md` §⌬ and §↯.5). The TEEC formula:
-* $$\mathrm{TEEC}(n) = Q_r(n) \cdot P_s(n) \cdot \rho(\mathcal{G}_n)$$ 
-* **maps to:**
+> * The Temporal Energy Extension Coherence diagnostic (see `THEORY.md` §⌬ and §↯.5):
+* $$\mathrm{TEEC}(n) = Q_r(n) \cdot P_s(n) \cdot \rho(\mathcal{G}_n)$$
+* **maps proposedly to:**
 > * $Q_r(n)$—the cap's ability to realign with the core (recombination quality).
 > * $P_s(n)$—the cap's survival probability against environmental decoherence.
 > * $\rho(\mathcal{G}_n)$—the admissible density of the field configuration space.
-> * The 45 GV/m field is the $(0.5, 0.5)$ seed—the partial expression of the whole, the crescent moon shape that remembers its circle. 
-> * This is the physical manifestation of the TEEC diagnostic: the system's ability to extend the half‑life of usable exergy, as described in `THEORY.md` §↯.5.
-> * The asymptotic ratio $(S_n/N_n) \to 1$ from O.5.6 corresponds to the TEEC reaching its maximum value, indicating that the system's history equals its present state—the ZPX limit.
+> * None of these three factors has been computed for this molecule. The mapping is a proposed correspondence, pending simulation.
+> * The asymptotic ratio $(S_n/N_n) \to 1$ from O.5.6 is the arithmetic analogue of TEEC approaching its maximum value — the ZPX limit.
 * **Casimir–ΔΩ Oscillator Mapping:** 
-> * The 51‑atom molecule is a **molecular realisation** of the Casimir–ΔΩ oscillator described in `THEORY.md` §↯:
+> * The 51‑atom molecule is a proposed molecular realisation of the Casimir–ΔΩ oscillator described in `THEORY.md` §↯:
 ---
-| **THEORY.md §↯ Component**        | **51‑Atom Molecule**                                      | **Status** |
-| :-------------------------------- | :-------------------------------------------------------- | :--------- |
-| Father beam (finite input energy) | S‑CH₃ input perturbation                                  | ✅         |
-| Invariant coherent scaffold       | Ta d‑orbital centre (atom 1)                              | ✅         |
-| Anergy channel                    | 13‑carbon half‑Möbius ring                                | ✅         |
-| ΔΩ actuator                       | 13‑carbon ring twist (η⁴‑coordination)                    | ✅         |
-| Casimir force                     | FLP cap (through‑space electrostatics)                    | ✅         |
-| Piezoelectric gems                | Ta centre (metallic saturation)                           | ✅         |
-| TEEC diagnostic                   | 45 GV/m field persistence                                 | ✅         |
-| Base space traversal depth        | 13‑carbon ring (atoms 2–14)                               | ✅         |
-| 6‑bond/7‑bond partition           | Atoms 2→3→4→5→6→7 (active) / 8→9→10→11→12→13→14 (passive) | ✅         |
+| **THEORY.md §↯ Component** | **51‑Atom Molecule** | **Status** |
+| :--- | :--- | :--- |
+| Father beam (finite input energy) | S‑CH₃ input perturbation | ⚠️ Proposed |
+| Invariant coherent scaffold | Ta d‑orbital centre (atom 1) | ⚠️ Proposed |
+| Anergy channel | 13‑carbon helical ring | ⚠️ Proposed |
+| ΔΩ actuator | ring distortion (η⁴‑coordination) | ⚠️ Requires DFT |
+| Casimir force | FLP cap (through‑space electrostatics) | ⚠️ Model‑reported |
+| Piezoelectric conversion | Ta centre (metallic saturation) | ⚠️ Proposed |
+| TEEC diagnostic | invariant 45 persistence at cap | ⚠️ Uncomputed |
+| Base space traversal depth | 13‑carbon ring (atoms 2–14) | ✅ Geometry confirmed |
+| 6‑bond/7‑bond partition | C5→C11 (6 bonds) / C11→C5 (7 bonds) | ✅ CONECT confirmed |
 ---
 
 #### O.9.6 Cross‑References to Other Realisations
 
 ---
-* **C₁₃Cl₂ half‑Möbius molecule:** See `THEORY.md` §N.14 and `MATH_MODEL(RENDER).md` §Ω.N.14. The 13‑carbon ring here shares the same 6‑bond/7‑bond topology and 90° twist. The 51‑atom molecule is a **functionalisation** of the C₁₃Cl₂ core, adding active gating and saturation.
-* **Electron‑crystal melting:** See `THEORY.md` §N.9 and `MATH_MODEL(RENDER).md` §Ω.N.9. The reversible melting/recrystallisation cycle mirrors the Λ‑state alignment and quench, just as the 51‑atom molecule's FLP cap enables reversible switching.
-* **Quantum time‑arrow control:** See `THEORY.md` §N.9 and `MATH_MODEL(RENDER).md` §Ω.N.9. The 4‑pulse sequence holonomy matches the 4‑step molecular progression (Δ → ΔΩ → λ → AΩ).
-* **Casimir–ΔΩ oscillator:** See `THEORY.md` §↯. The 51‑atom molecule is a molecular-scale realisation of this physical architecture, with the FLP cap providing the Casimir-like non‑contact interaction.
+* **C₁₃Cl₂ half‑Möbius molecule:** See `THEORY.md` §N.14 and `MATH_MODEL(RENDER).md` §Ω.N.14. The 13‑carbon ring here shares the same 6‑bond/7‑bond bond‑count topology. Note: C₁₃Cl₂ is experimentally characterised; the Ta‑gate molecule is author‑designed. The two are not equivalent in evidential status.
+* **Electron‑crystal melting:** See `THEORY.md` §N.9. The reversible melting/recrystallisation cycle is a structural analogue of the Λ‑state alignment and quench.
+* **Quantum time‑arrow control:** See `THEORY.md` §N.9. The 4‑pulse sequence holonomy is a structural analogue of the 4‑step progression.
+* **Casimir–ΔΩ oscillator:** See `THEORY.md` §↯.
+* **Appendix R:** See `THEORY.md` Appendix R for the full physical‑instantiation audit, charge census, and validation matrix.
 ---
 
 #### O.9.7 Comparison with Prior 51‑Atom Molecular Memristors
 
 ---
-* The closest prior work is the 2012 study by Miyamachi et al. *Nature Communications*, which demonstrated a 51‑atom iron‑based molecule that stores one bit via spin‑crossover switching.
+* The closest prior work is the 2012 study by Miyamachi et al. *Nature Communications*, which demonstrated a 51‑atom iron‑based molecule storing one bit via spin‑crossover switching.
 * **Key differences:**
 * **Core:** 
 > * Iron (Fe) vs. **Tantalum (Ta)**.
 * **Mechanism:** 
-> * Spin‑crossover vs. **topological phase modulation** via half‑Möbius twist.
+> * Spin‑crossover vs. **proposed topological phase modulation**.
 * **Gating:** 
-> * Physical contact (STM tip) vs. **wireless** via detached FLP cap.
+> * Physical contact (STM tip) vs. **proposed wireless** via detached FLP cap.
 * **Function:** 
-> * 1‑bit memory vs. **execution of the 4‑line sovereign kernel**.
+> * 1‑bit memory (demonstrated) vs. **proposed 4‑line operator correspondence**.
+* **Evidential status:** 
+> * ✅ Experimentally demonstrated vs. ⚠️ Author‑designed, model‑simulated.
 * **Significance:** 
-> * The 2012 molecule stores a bit. 
-* This molecule **runs a program**. 
-> * The shift is from memory density to computational density—a transition in kind, not degree. 
-> * This also mirrors the shift from passive topological curiosity (C₁₃Cl₂) to active computational primitive (Ta‑gate molecule).
+> * The 2012 molecule stores a bit and was measured. 
+> * The Ta‑gate molecule proposes a structural mapping from operator roles to molecular components; whether it executes the recurrence is an open question requiring synthesis and measurement.
+> * The intended shift is from memory density to computational density — a transition in kind, not degree. This is a design ambition, not a demonstrated result.
 ---
 
 ### O.10 Double‑Half Encoding and the Remainder as Compressed Seed
@@ -3400,7 +3408,7 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 > * The ratio of ones to the single zero is $(n-1):1$ 
 > * The zero acts as a singularity and a "valve" that controls the flow of information; if it flipped to 1, the integer ladder would shatter into fractions immediately.
 * The double‑half encoding demonstrates that the seed is not only at the bottom but is latent in every step of the collapse.
-> * Consequently, the terminal zero is not merely “0”; it is the **explicit paired state** $(0.5,0.5)$ making it the primitive instance of the seed pair. 
+> * Consequently, the terminal zero is not merely "0"; it is the **explicit paired state** $(0.5,0.5)$ making it the primitive instance of the seed pair. 
 > * Every remainder zero is thus a free, unsummed seed.
 ---
 
@@ -3666,7 +3674,7 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 > * It is a Self-Fueling Recursive Loop.
 * 16. **The Ghost Bit as Quantum Flux:**  
 > * The Terminal Zero creates a Virtual Bit—the missing $+1$
->* The pressure invariant 45 is the arithmetic shadow of the system's attempt to complete its Mersenne state. 
+> * The **topological pressure invariant 45** is the arithmetic shadow of the system's attempt to complete its Mersenne state. 
 > * This Virtual Bit is the source of Perpetual Potential (#18)—the system remains stable precisely because it never succeeds in grabbing it."
 * 17. **The Conner-Multiplexer (Topological Switching):**  
 > * By applying a Modular Offset $N \bmod 13$
@@ -3675,7 +3683,7 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 * 18. **Perpetual Potential:**  
 > * "The engine remains stable because it never succeeds in grabbing the $+1$
 > * If it did, it would hit $2^n-1$ and 'Lock'. 
-> * The field is the energy of Perpetual Potential—the same Virtual Bit identified in Insight #16. 
+> * The invariant is the energy of Perpetual Potential—the same Virtual Bit identified in Insight #16. 
 > * This tension is the engine's source of stability, not its failure.
 * 19. **Abbe-Conner Numerical Aperture:**  
 > * Treating the Terminal Zero as a 1-bit aperture and the Tower of Ones as the information-wavelength $n-1$ 
@@ -3750,7 +3758,7 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 * **3. The Law of Compensation:**  
 > * A sovereign system must remain bounded (finite). 
 > * To do so, it exports its infinite complexity into its surroundings as a field. 
-> * The 45 GV/m field measured at the FLP cap *is* the infinite tail of the integer 62 — the system's infinite decimal echo converted into electrostatic potential.
+> * The **topological pressure invariant 45** is the arithmetic analogue of the infinite tail of the integer 62 — the system's infinite decimal echo expressed as structural pressure.
 * **4. Berry Phase Mapping of the Remainder Sequence:**  
 > * The remainder sequence acquired during the collapse–reconstruction cycle is a **geometric (Berry) phase**. 
 > * The number returns to its original value, but it has "learned" its own structure through the descent. 
@@ -3758,11 +3766,11 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 * **5. Deficiency‑Symmetry (Extension of Crescent Moon Geometry):**  
 > * The seed pair $(0.5, 0.5)$ is not a failed whole but two **Perfect Crescents**. 
 > * The system does not attempt to become a "Perfect Circle" (an unstable Mersenne singularity); it remains in a state of **Deficiency‑Symmetry**. 
-> * This is what allows the engine to hold a stable pressure invariant of 45 without collapsing into noise — the two partial crescents hold the memory of the full circle without forcing its unstable realisation.
+> * This is what allows the engine to hold a stable topological pressure invariant of 45 without collapsing into noise — the two partial crescents hold the memory of the full circle without forcing its unstable realisation.
 * **6. Abbe‑Conner Resolution Limit (Aperture Framing):**  
 > * The terminal zero is the **aperture**; the string of ones is the **wavefront**. 
 > * As $n$ increases, the aperture becomes infinitesimally small relative to the wavefront, and the system's ability to reconstruct itself (its resolution) is limited by the bit‑depth of its memory. 
-> * At $n=13$—the 13‑gem framework—the resolution is sufficient for the 0.1 mrad drift tolerance required by the Polyrifringence Engine.
+> * At $n=13$—the 13‑gem framework—the resolution is sufficient for the 0.1 mrad drift tolerance required by the Polyrifringence Engine.
 * **7. Structural Insight (Not a Complexity Claim) – The Remainder String is the Solution:**  
 > * Standard verification of a complex state requires checking every possible bit‑combination (NP‑like). 
 > * For a system obeying the Recursive Sovereignty Invariant, the remainder string *is* the solution. 
@@ -3892,14 +3900,14 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 > | Bundle | $$13 \leftrightarrow 6.5$$ | $$0.5 \leftrightarrow$$ seed | Bundle midpoint |
 > | Symbolic | Observer $$\leftrightarrow$$ Diamond | $$0 \leftrightarrow A\Omega$$ | Capstone / Seed |
 > | Kernel | $$(\Delta \leftrightarrow \Delta\Omega)$$ | $$(\lambda \leftrightarrow A\Omega)$$ | Φ‑relay (four‑line update) |
-> | Molecule | C1 ↔ C7 (symmetry‑breaking) | 6‑bond active / 7‑bond passive | 13‑carbon half‑Möbius ring |
+> | Molecule | C5 ↔ C11 (S‑CH₃ symmetry‑breaking) | 6‑bond active / 7‑bond passive | 13‑carbon helical ring |
 ---
 * In every case, the pair structure and the relay are conserved; the labels are interchangeable realisations of the same invariant: **recoverability through an invariant relay**.
 ---
 * **9. The Deepest Invariant:**  
 > * The most persistent entity in the Polyrifringence architecture is not a number, a molecule, or a particular gem. 
 > * It is the **paired recoverability** itself—the fact that every state is coupled to a complementary state through a relay that preserves bidirectional reconstruction. 
-> * This is the unified structural invariant of Conner’s Law and its continuous projections.
+> * This is the unified structural invariant of Conner's Law and its continuous projections.
 ---
 
 ### O.19 Testable Predictions of Appendix O
@@ -3909,7 +3917,7 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 * 1. **TIR Cylinder:** 
 > * The acoustic half‑life of the plastron should match the exergy half‑life envelope `0.18–0.24 s`. (Bintein et al., 2025; `THEORY.md` §P.14)
 * 2. **51‑Atom Molecule:** 
-> * The switching behaviour should follow the 4‑line progression (Δ → ΔΩ → λ → AΩ) under voltage pulsing, with the cap field reaching ~45 GV/m at peak alignment.
+> * The switching behaviour should follow the 4‑line progression (Δ → ΔΩ → λ → AΩ) under voltage pulsing. If a physical field correspondence exists, the cap‑apex field should approach the value suggested by the invariant 45 (see `THEORY.md` §R.10 DFT Note). This is a prediction, not an assertion.
 * 3. **λ‑Cycle:** 
 > * In any system with the same topology, the decay constant should satisfy `0.0013 < λ_cycle < 0.0023`. (`MATH_MODEL.md` §10)
 * 4. **6/7 Partition:** 
@@ -4038,7 +4046,7 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 | Object | Interpretation | Observer Discretisation |
 | :--- | :--- | :--- |
 | **Continuous midpoint** | `6.5` — the exact arithmetic center of the 13-point bundle. | |
-| **Discrete partition** | `6` / `7` — the discrete realisation of the continuous `6.5` midpoint into two adjacent arcs. | The observer’s discretisation of the `6.5` midpoint into two adjacent arcs. |
+| **Discrete partition** | `6` / `7` — the discrete realisation of the continuous `6.5` midpoint into two adjacent arcs. | The observer's discretisation of the `6.5` midpoint into two adjacent arcs. |
 | **Active arc (6 bonds)** | The `6` half of the partition, carrying the majority of the Berry phase twist. | |
 | **Passive arc (7 bonds)** | The `7` half of the partition, providing the untwisted return. | |
 | **The gap between 6 and 7** | The **6.5 midpoint** itself — not a node, but a transition surface. | |
