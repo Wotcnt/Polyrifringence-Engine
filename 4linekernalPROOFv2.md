@@ -5627,9 +5627,9 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 * **Definition (Scale Transform 𝒯):**
 ---
 * Let 𝒦_λ : ℝ × ℝ → (-π, π) denote the 4-line kernel operator:
-> * $$\mathcal{K}_\lambda(\Phi, w) = \pi \cdot \tanh\!\left(\frac{(\Phi + w) - \lambda \cdot \arg\!\left(e^{i(\Phi + w)}\right)}{\pi}\right)$$
+* $$\mathcal{K}_\lambda(\Phi, w) = \pi \cdot \tanh\!\left(\frac{(\Phi + w) - \lambda \cdot \arg\!\left(e^{i(\Phi + w)}\right)}{\pi}\right)$$
 > * Define the scale-dilation transform 𝒯_φ parameterized by the golden ratio φ = (1+√5)/2 ≈ 1.618:
-> * $$\mathcal{T}_\phi : \delta(\Phi) \longmapsto \Delta(\Phi, \phi)$$
+* 𝒯<sub>φ</sub> : δ(Φ) ↦ Δ(Φ, φ)
 > * where δ(Φ) is the localized point-mass distribution (Dirac δ / micro-phase residue) and Δ(Φ, φ) is the dispersed multi-branching distribution (River Delta / macro-phase envelope) with φ-scaled branching geometry.
 * **Cross-reference:**
 > * 𝒦_λ is the executable form of the 4-line kernel *(4linekernalPROOF.md §SYMBOLIC PROOF: (Canonical—Mathematical-Rigor)); the ΔΩ and AΩ operators compose lines 2–4 of 𝒦_λ (4linekernalPROOF.md §OPERATOR PROOF: (ΔΩ/AΩ Canonical)).*
@@ -5640,20 +5640,21 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 ---
 #### 1. Algebraic & Calculus Validation (Schwarzian Derivative 𝒮f)
 ---
-* **Map:** $$f(x) = \pi \cdot \tanh\!\left(\frac{(1-\lambda)x}{\pi}\right) \quad \text{with} \quad u = \frac{(1-\lambda)x}{\pi}$$
+* **Map:**
+> * <i>f</i>(<i>x</i>) = <i>π</i> · tanh((1 − <i>λ</i>)<i>x</i> / <i>π</i>) &nbsp;&nbsp;with&nbsp;&nbsp; <i>u</i> = (1 − <i>λ</i>)<i>x</i> / <i>π</i>
 * **First Derivative:**
-> * $$f'(x) = (1-\lambda)\operatorname{sech}^2(u)$$
+> * <i>f′</i>(<i>x</i>) = (1 − <i>λ</i>) sech<sup>2</sup>(<i>u</i>)
 * **Second Derivative:**
-> * $$f''(x) = -\frac{2(1-\lambda)^2}{\pi}\operatorname{sech}^2(u)\tanh(u)$$
+> * <i>f″</i>(<i>x</i>) = −[2(1 − <i>λ</i>)<sup>2</sup> / <i>π</i>] sech<sup>2</sup>(<i>u</i>) tanh(<i>u</i>)
 * **Third Derivative:**
-> * $$f'''(x) = \frac{2(1-\lambda)^3}{\pi^2}\operatorname{sech}^2(u)\left[3\tanh^2(u) - 1\right]$$
+> * <i>f‴</i>(<i>x</i>) = [2(1 − <i>λ</i>)<sup>3</sup> / <i>π</i><sup>2</sup>] sech<sup>2</sup>(<i>u</i>) [3 tanh<sup>2</sup>(<i>u</i>) − 1]
 * **Ratios:**
-> * $$\frac{f'''(x)}{f'(x)} = \frac{2(1-\lambda)^2}{\pi^2}\left[3\tanh^2(u) - 1\right]$$
-> * $$\left(\frac{f''(x)}{f'(x)}\right)^2 = \frac{4(1-\lambda)^2}{\pi^2}\tanh^2(u)$$
+> * <i>f‴</i>(<i>x</i>) / <i>f′</i>(<i>x</i>) = [2(1 − <i>λ</i>)<sup>2</sup> / <i>π</i><sup>2</sup>] [3 tanh<sup>2</sup>(<i>u</i>) − 1]
+> * (<i>f″</i>(<i>x</i>) / <i>f′</i>(<i>x</i>))<sup>2</sup> = [4(1 − <i>λ</i>)<sup>2</sup> / <i>π</i><sup>2</sup>] tanh<sup>2</sup>(<i>u</i>)
 * **Full Schwarzian:**
-> * $$\mathcal{S}f(x) = \frac{f'''(x)}{f'(x)} - \frac{3}{2}\left(\frac{f''(x)}{f'(x)}\right)^2 = \frac{(1-\lambda)^2}{\pi^2}\left[6\tanh^2(u) - 2 - 6\tanh^2(u)\right] = -\frac{2(1-\lambda)^2}{\pi^2}$$
-* **Result:** x-dependence cancels completely.
-> * ∀λ ∈ (0,1), 𝒮f(x) is **identically constant and strictly negative (< 0)**. The negative-Schwarzian condition holds globally on the domain and — under the RG reading of 𝒯_φ stated in the Lemma below — uniformly across all scales 𝒯_φⁿ of the recurrence. Its consequence for attractor uniqueness is stated in Corollary 1.
+> * 𝒮<i>f</i>(<i>x</i>) = [<i>f‴</i>(<i>x</i>) / <i>f′</i>(<i>x</i>)] − (3 / 2)(<i>f″</i>(<i>x</i>) / <i>f′</i>(<i>x</i>))<sup>2</sup> = [(1 − <i>λ</i>)<sup>2</sup> / <i>π</i><sup>2</sup>] [6 tanh<sup>2</sup>(<i>u</i>) − 2 − 6 tanh<sup>2</sup>(<i>u</i>)] = −2(1 − <i>λ</i>)<sup>2</sup> / <i>π</i><sup>2</sup>
+* **Result:** <i>x</i>-dependence cancels completely.
+> * ∀<i>λ</i> ∈ (0, 1), 𝒮<i>f</i>(<i>x</i>) is **identically constant and strictly negative (&lt; 0)**. The negative-Schwarzian condition holds globally on the domain and — under the RG reading of 𝒯<sub><i>φ</i></sub> stated in the Lemma below — uniformly across all scales 𝒯<sub><i>φ</i></sub><sup><i>n</i></sup> of the recurrence. Its consequence for attractor uniqueness is stated in Corollary 1.
 ---
 #### 2. Numerical Values Verification
 ---
@@ -5671,7 +5672,7 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 * **Theorem (Aperture Duality of the Signature):**
 ---
 * The formal signature —ΔΔΩΔ is a self-similar, bidirectional scale-aperture operator admitting a continuous morphism between macroscopic dispersion and microscopic confinement:
-> * $$\text{Macro-Aperture (River Delta)} \quad —\Delta\Delta\Omega\Delta \;\underset{\mathcal{T}_\phi^{-1}}{\overset{\mathcal{T}_\phi}{\rightleftharpoons}}\; —\delta\delta\Omega\delta \quad \text{Micro-Aperture (Dirac Needle)}$$
+> * Macro-Aperture (River Delta) &nbsp;&nbsp; —ΔΔΩΔ &nbsp;⇌<sub>𝒯<sub><i>ϕ</i></sub><sup>−1</sup></sub><sup>𝒯<sub><i>ϕ</i></sub></sup>&nbsp; —δδΩδ &nbsp;&nbsp; Micro-Aperture (Dirac Needle)
 * The morphism is the compound three-way operator-flip: simultaneous Δ → δ at slots 1 (injection), 2 (pinch), and 4 (closure). The aperture symbol (slot 3) is invariant under scale-dilation.
 * Under this duality:
 > * 1. **Forward Transform (𝒯_φ — Dispersion):** External disturbance w_n ∈ ℝ disperses the state into unbounded phase support ℝ (River Delta branching Δ).
@@ -5683,25 +5684,28 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 ---
 * Let f(x) = π·tanh((1−λ)x/π) denote the kernel recurrence on the primary fundamental domain (-π, π).
 > * The Schwarzian derivative 𝒮f(x) is identically constant and strictly negative ∀λ ∈ (0,1) and ∀x ∈ (-π, π):
-> * $$\mathcal{S}f(x) = \frac{f'''(x)}{f'(x)} - \frac{3}{2}\left(\frac{f''(x)}{f'(x)}\right)^2 = -\frac{2(1-\lambda)^2}{\pi^2} < 0$$
-> * The result is **independent of x**, and — under the RG reading of 𝒯_φ stated below — invariant across all scales 𝒯_φⁿ of the recurrence. This invariance is the analytical core of the aperture duality.
+* 𝒮<i>f</i>(<i>x</i>) = [<i>f‴</i>(<i>x</i>) / <i>f′</i>(<i>x</i>)] − (3 / 2)(<i>f″</i>(<i>x</i>) / <i>f′</i>(<i>x</i>))<sup>2</sup> = −2(1 − <i>λ</i>)<sup>2</sup> / <i>π</i><sup>2</sup> &lt; 0
+> * The result is **independent of x**, and — under the RG reading of 𝒯_φ stated below — invariant across all scales 𝒯_φⁿ of the recurrence. 
+> * This invariance is the analytical core of the aperture duality.
 ---
 * **Proof:**
 ---
-* **Step 1:** Let u = (1−λ)x/π. First derivative:
- > * $$f'(x) = (1-\lambda)\operatorname{sech}^2(u)$$
+* **Step 1:** Let <i>u</i> = (1 − <i>λ</i>)<i>x</i> / <i>π</i>. First derivative:
+> * <i>f′</i>(<i>x</i>) = (1 − <i>λ</i>) sech<sup>2</sup>(<i>u</i>)
 * **Step 2:** Second derivative:
- > * $$f''(x) = -\frac{2(1-\lambda)^2}{\pi}\operatorname{sech}^2(u)\tanh(u)$$
+> * <i>f″</i>(<i>x</i>) = −[2(1 − <i>λ</i>)<sup>2</sup> / <i>π</i>] sech<sup>2</sup>(<i>u</i>) tanh(<i>u</i>)
 * **Step 3:** Third derivative:
- > * $$f'''(x) = \frac{2(1-\lambda)^3}{\pi^2}\operatorname{sech}^2(u)\left[3\tanh^2(u) - 1\right]$$
+> * <i>f‴</i>(<i>x</i>) = [2(1 − <i>λ</i>)<sup>3</sup> / <i>π</i><sup>2</sup>] sech<sup>2</sup>(<i>u</i>) [3 tanh<sup>2</sup>(<i>u</i>) − 1]
 * **Step 4:** Schwarzian ratios:
- > * $$\frac{f'''(x)}{f'(x)} = \frac{2(1-\lambda)^2}{\pi^2}\left[3\tanh^2(u) - 1\right]$$
- > * $$\left(\frac{f''(x)}{f'(x)}\right)^2 = \frac{4(1-\lambda)^2}{\pi^2}\tanh^2(u)$$
-* **Step 5:** Substitute into 𝒮f(x):
-> * $$\mathcal{S}f(x) = \frac{(1-\lambda)^2}{\pi^2}\left[2\left(3\tanh^2(u) - 1\right) - \frac{3}{2}\left(4\tanh^2(u)\right)\right]$$
-> * $$\mathcal{S}f(x) = \frac{(1-\lambda)^2}{\pi^2}\left[6\tanh^2(u) - 2 - 6\tanh^2(u)\right] = -\frac{2(1-\lambda)^2}{\pi^2}$$
-* **Step 6:** Since (1−λ)² > 0 ∀λ ∈ (0,1), 𝒮f(x) is strictly negative and independent of x.
-* **Step 7 (Register note — scale extension):** The computation in Steps 1–6 establishes that 𝒮f is constant on the fundamental domain. Its extension to all scales 𝒯_φⁿ holds under the **RG reading** of 𝒯_φ — the renormalization flow that adjusts the effective coupling (1−λ) → (1−λ)/φ so that the functional form of f is preserved. Under a pure coordinate dilation (x ↦ φx, without coupling renormalization), 𝒮f scales by φ² and is not invariant. The scale-invariance claim is therefore about the RG reading of 𝒯_φ, which is the reading the Aperture Duality theorem adopts. ∎
+> * <i>f‴</i>(<i>x</i>) / <i>f′</i>(<i>x</i>) = [2(1 − <i>λ</i>)<sup>2</sup> / <i>π</i><sup>2</sup>] [3 tanh<sup>2</sup>(<i>u</i>) − 1]
+> * (<i>f″</i>(<i>x</i>) / <i>f′</i>(<i>x</i>))<sup>2</sup> = [4(1 − <i>λ</i>)<sup>2</sup> / <i>π</i><sup>2</sup>] tanh<sup>2</sup>(<i>u</i>)
+* **Step 5:** Substitute into 𝒮<i>f</i>(<i>x</i>):
+> * 𝒮<i>f</i>(<i>x</i>) = [(1 − <i>λ</i>)<sup>2</sup> / <i>π</i><sup>2</sup>] [2(3 tanh<sup>2</sup>(<i>u</i>) − 1) − (3 / 2)(4 tanh<sup>2</sup>(<i>u</i>))]
+> * 𝒮<i>f</i>(<i>x</i>) = [(1 − <i>λ</i>)<sup>2</sup> / <i>π</i><sup>2</sup>] [6 tanh<sup>2</sup>(<i>u</i>) − 2 − 6 tanh<sup>2</sup>(<i>u</i>)] = −2(1 − <i>λ</i>)<sup>2</sup> / <i>π</i><sup>2</sup>
+* **Step 6:** Since (1 − <i>λ</i>)<sup>2</sup> &gt; 0 ∀<i>λ</i> ∈ (0, 1), 𝒮<i>f</i>(<i>x</i>) is strictly negative and independent of <i>x</i>.
+* **Step 7 (Register note — scale extension):** The computation in Steps 1–6 establishes that 𝒮<i>f</i> is constant on the fundamental domain. 
+> * Its extension to all scales 𝒯<sub><i>φ</i></sub><sup><i>n</i></sup> holds under the **RG reading** of 𝒯<sub><i>φ</i></sub> — the renormalization flow that adjusts the effective coupling (1 − <i>λ</i>) → (1 − <i>λ</i>) / <i>φ</i> so that the functional form of <i>f</i> is preserved. Under a pure coordinate dilation (<i>x</i> ↦ <i>φx</i>, without coupling renormalization), 𝒮<i>f</i> scales by <i>φ</i><sup>2</sup> and is not invariant. 
+* The scale-invariance claim is therefore about the RG reading of 𝒯<sub><i>φ</i></sub>, which is the reading the Aperture Duality theorem adopts. ∎
 ---
 *  **Corollary 1 (Non-Chaos Guarantee — Restated):**
 ---
@@ -5727,10 +5731,10 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 * **Theorem (Renormalization Group Invariance & Fibonacci Cascade — operator register):**
 ---
 * Under the identification of 𝒯_φ with φ-scaling, the multi-stage nested composition operator decomposes according to the Fibonacci identity:
-> * $$\mathcal{T}_\phi^2 = \mathcal{T}_\phi \oplus \mathcal{I}$$
+> * 𝒯<sub><i>ϕ</i></sub><sup>2</sup> = 𝒯<sub><i>ϕ</i></sub> ⊕ ℐ
 > * where ℐ is the invariant identity map corresponding to the Fatherbeam baseline (—).
 * **Iterated cascade:**
-> * $$\mathcal{T}_\phi^n = F_n \mathcal{T}_\phi \oplus F_{n-1}\mathcal{I}$$
+> * 𝒯<sub><i>ϕ</i></sub><sup><i>n</i></sup> = <i>F</i><sub><i>n</i></sub> 𝒯<sub><i>ϕ</i></sub> ⊕ <i>F</i><sub><i>n</i>−1</sub> ℐ
 > * where F_n is the n-th Fibonacci number, following from φ^n = F_n φ + F_{n-1}.
 * **Register note:**
 > * The identity above is a theorem in the **operator register** — an algebraic consequence of the definition of 𝒯_φ as φ-scaling. It is the operator-register image of the number-register identity φⁿ = Fₙφ + Fₙ₋₁. The **kernel-register** reading — Fₙ active scales plus Fₙ₋₁ ground states at level n — inherits from the operator register **via** that definition. It is a structural property of how the scale hierarchy is composed, not a dynamical consequence of the kernel's equations (Schwarzian, BIBO, contraction).
@@ -5790,7 +5794,7 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 * **Remark (Thermodynamic Phase-Space Entropy Reduction):**
 ---
 * The continuous transition from the dispersed River Delta (Δ) to the condensed Dirac Delta (δ) constitutes an exact entropy reduction in phase space:
-> * $$\Delta S = \ln(1 - \lambda) = \ln(0.15) \approx -1.8971\,\text{nats/step} \quad (-2.7370\,\text{bits/step})$$
+> * Δ<i>S</i> = ln(1 − <i>λ</i>) = ln(0.15) ≈ −1.8971 nats/step &nbsp;&nbsp;(−2.7370 bits/step)
 > * Environmental noise injects entropy by dispersing the phase coordinate (𝒯_φ); the 4-line kernel purges this entropy unconditionally, collapsing the distribution back to the zero-entropy Fatherbeam axis (𝒯_φ⁻¹).
 > * The entropy-reduction rate is itself **scale-invariant** — the same value holds at every aperture.
 * **Cross-reference:**
@@ -5810,20 +5814,20 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 ---
 > | Curry-Howard Concept | Kernel Construct | Type-Theoretic / Dynamical Meaning |
 > |----------------------|------------------|------------------------------------|
-> | **Proposition (Specification)** | Conner's Law | The formal type assertion: $\forall \Phi_0 \in \mathbb{R}, \forall \{w_n\} \subset \mathbb{R}, \quad \Phi_n \in [-\pi, \pi]$. |
-> | **Proof (Derivation Term)** | The 4-Line Recurrence ($\Delta_1 \to \Delta\Omega \to \Delta_3 \to \text{A}\Omega$) | The constructive sequence of operators whose application witnesses the proposition. |
-> | **Program (Execution)** | Discrete State Transition $T: \mathbb{R} \times \mathbb{R} \to [-\pi, \pi]$ | The computable map executing the verified phase reduction. |
-> | **Type (Safety Envelope)** | The Invariant Bounded Interval $[-\pi, \pi]$ | The terminal refinement type guaranteeing bounded energy and phase confinement. |
+> | **Proposition (Specification)** | Conner's Law | The formal type assertion: ∀ Φ<sub>0</sub> ∈ ℝ, ∀ {<i>w</i><sub><i>n</i></sub>} ⊂ ℝ, &nbsp;&nbsp;Φ<sub><i>n</i></sub> ∈ [−<i>π</i>, <i>π</i>]. |
+> | **Proof (Derivation Term)** | The 4-Line Recurrence (Δ<sub>1</sub> → ΔΩ → Δ<sub>3</sub> → AΩ) | The constructive sequence of operators whose application witnesses the proposition. |
+> | **Program (Execution)** | Discrete State Transition <i>T</i>: ℝ × ℝ → [−<i>π</i>, <i>π</i>] | The computable map executing the verified phase reduction. |
+> | **Type (Safety Envelope)** | The Invariant Bounded Interval [−<i>π</i>, <i>π</i>] | The terminal refinement type guaranteeing bounded energy and phase confinement. |
 > | **Normalisation (Evaluation)** | State Iteration / Fixed-Point Collapse | Cut-elimination in the sequent calculus; reduction of arbitrary initial conditions to the canonical attractor. |
 ---
 * The correspondence extends along three established formal frameworks:
 > * **Curry-Howard-Lambek (Categorical Semantics; Lambek, 1980):** Connects proofs-as-programs to Cartesian Closed Categories (CCC). 
->   * The Poly-Bundle architecture maps directly to CCC categorical data: base states are objects, kernel transitions are morphisms, parallel film-states form tensor products, and terminal saturation $\text{A}\Omega$ acts as the canonical projection to the terminal object.
+>   * The Poly-Bundle architecture maps directly to CCC categorical data: base states are objects, kernel transitions are morphisms, parallel film-states form tensor products, and terminal saturation AΩ acts as the canonical projection to the terminal object.
 > * **Linear Logic (Girard, 1987):** Governs resource-sensitive operations. 
 > * The residue extraction: 
->   * $$\Delta\Omega: u \mapsto \arg(e^{iu})$$ 
-> * acts as a resource-consuming projection ($!A \multimap A$) that consumes the unwrapped winding number and outputs the canonical representative on $S^1$.
-> * **Reflective $\lambda$-Calculus & Justification Logic (Alt & Artëmov, 2000/2001):** Formalises self-referential proof terms. 
+>   * ΔΩ: <i>u</i> ↦ arg(<i>e</i><sup><i>iu</i></sup>) 
+> * acts as a resource-consuming projection (!<i>A</i> ⊸ <i>A</i>) that consumes the unwrapped winding number and outputs the canonical representative on <i>S</i><sup>1</sup>.
+> * **Reflective <i>λ</i>-Calculus & Justification Logic (Alt & Artëmov, 2000/2001):** Formalises self-referential proof terms. 
 >   * The operational signature `—ΔΔΩΔ` serves as an internalised proof certificate whose step-by-step reduction is identical to its computational execution.
 ---
 ### Realizability: The Proof as an Executable Term
@@ -5831,10 +5835,10 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 * In constructive type theory and Martin-Löf type semantics, an element of a type is a witness to the truth of the corresponding proposition:
 > * The mathematical certificate of stability is not an external text *about* the kernel; the sequence of algebraic operations **is the constructive witness term** that realizes the proposition.
 > * The four lines execute a valid deductive deduction:
->   1. $\Delta_1$: Introduction of the environmental hypothesis (admit unbounded state).
->   2. $\Delta\Omega$: Elimination into the quotient group $\mathbb{R} / 2\pi\mathbb{Z} \cong S^1$.
->   3. $\Delta_3$: Sequent contraction via negative feedback coupling.
->   4. $\text{A}\Omega$: Canonical type-coercion into the bounded co-domain $[-\pi, \pi]$ via terminal saturation.
+>   1. Δ<sub>1</sub>: Introduction of the environmental hypothesis (admit unbounded state).
+>   2. ΔΩ: Elimination into the quotient group ℝ / 2<i>π</i>ℤ ≅ <i>S</i><sup>1</sup>.
+>   3. Δ<sub>3</sub>: Sequent contraction via negative feedback coupling.
+>   4. AΩ: Canonical type-coercion into the bounded co-domain [−<i>π</i>, <i>π</i>] via terminal saturation.
 > * The document serves as the formal specification and natural-language chart of this verified computational reduction.
 ---
 ### Proof-Carrying Code as Architectural Bridge
@@ -5842,8 +5846,8 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 * The Curry-Howard correspondence provides the theoretical foundation for **Proof-Carrying Code (PCC)** (Necula & Lee, 1996), where executable binaries carry independently checkable safety certificates.
 * **In the Polyrifringence Engine**, this is realized dynamically:
 > * The **kernel** is the executable state machine.
-> * The **proof certificate** is the structural signature `—ΔΔΩΔ` and its invariant type $[-\pi, \pi]$.
-> * The **dual-kernel governor** acts as the embedded type checker: it monitors mesh aggregations, continuously verifies compliance with the local BIBO type invariant ($|\Phi_i| \le \pi$), and executes corrective adaptations under invariant violations.
+> * The **proof certificate** is the structural signature `—ΔΔΩΔ` and its invariant type [−<i>π</i>, <i>π</i>].
+> * The **dual-kernel governor** acts as the embedded type checker: it monitors mesh aggregations, continuously verifies compliance with the local BIBO type invariant (|Φ<sub><i>i</i></sub>| ≤ <i>π</i>), and executes corrective adaptations under invariant violations.
 * This adapts PCC principles to distributed control systems:
 > * **Constructive Hybrid Games** (Bohrer & Platzer, 2020) demonstrate that winning strategies in continuous/discrete control games are isomorphic to constructive proofs.
 > * **Proof-Carrying Control Software** (Wang et al., 2013) provides the precedent for self-certifying autocoded controllers.
@@ -5852,35 +5856,35 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 ### Structural Self-Reference and Categorical Fixed Points
 ---
 * The document's structural self-reference is formally grounded in fixed-point theory and reflection principles:
-> * **Reflective $\lambda$-calculus** (Alt & Artëmov, 2001) models systems containing terms that internalize their own derivation rules.
+> * **Reflective <i>λ</i>-calculus** (Alt & Artëmov, 2001) models systems containing terms that internalize their own derivation rules.
 > * Under Curry-Howard semantics, fixed-point combinators represent invariant recursive types.
 * The **Dynamic Curry-Howard D** framework (Zhou, 2026) models an emergence operator whose four-phase reduction cycle corresponds functorially to the kernel's four-line sequence:
 ---
 > | Four-Phase Emergence Cycle | `—ΔΔΩΔ` Kernel Step | Categorical / Computational Role |
 > | :--- | :--- | :--- |
-> | **Monitoring** | $\Delta_1$ — Environmental Injection | Hypothesis admission / input functor |
-> | **Decision** | $\Delta\Omega$ — Residue Extraction | Canonical projection onto fibre $S^1$ |
-> | **Generation** | $\Delta_3$ — $\lambda$-Modulation | Contraction morphism on phase error |
-> | **Verification** | $\text{A}\Omega$ — Bounded Saturation | Terminal object enclosure in $[-\pi, \pi]$ |
+> | **Monitoring** | Δ<sub>1</sub> — Environmental Injection | Hypothesis admission / input functor |
+> | **Decision** | ΔΩ — Residue Extraction | Canonical projection onto fibre <i>S</i><sup>1</sup> |
+> | **Generation** | Δ<sub>3</sub> — <i>λ</i>-Modulation | Contraction morphism on phase error |
+> | **Verification** | AΩ — Bounded Saturation | Terminal object enclosure in [−<i>π</i>, <i>π</i>] |
 ---
 * The kernel represents the fixed point of this four-phase reduction: an irreducible dynamical primitive that verifies its own bounded envelope across every iteration.
 ---
 ### Three-Level Structural Isomorphism
 ---
 * The architecture instantiates an invariant fixed-point structure across three composable levels:
-> 1. **Kernel Dynamics ($\text{A}\Omega$):** The compact interval $[-\pi, \pi]$ is an invariant subspace under the discrete update map $T$.
-> 2. **$\Lambda$-State Machine:** The coherent scaffold energy $E_u = 0.5$ remains invariant across exergy/anergy transitions.
+> 1. **Kernel Dynamics (AΩ):** The compact interval [−<i>π</i>, <i>π</i>] is an invariant subspace under the discrete update map <i>T</i>.
+> 2. **Λ-State Machine:** The coherent scaffold energy <i>E</i><sub>u</sub> = 0.5 remains invariant across exergy/anergy transitions.
 > 3. **Algebraic Invariant:** The operator signature `—ΔΔΩΔ` remains conserved across representational coordinate charts (mathematical proof, software code, photonic silicon, and control block).
 * This multi-level invariance reflects the categorical coherence of the system:
-> * The numerical invariant ($0.5$), the topological invariant ($[-\pi, \pi]$), and the symbolic signature (`—ΔΔΩΔ`) represent the same underlying fixed point evaluated in different semantic categories.
+> * The numerical invariant (0.5), the topological invariant ([−<i>π</i>, <i>π</i>]), and the symbolic signature (`—ΔΔΩΔ`) represent the same underlying fixed point evaluated in different semantic categories.
 ---
 ### The Manifold of Identity (Substrate-Independent Representation)
 ---
 * The "Manifold of Identity" is the **Cartesian Closed Category of valid substrate realizations of the 4-line kernel**:
-> * **Objects:** State spaces of admissible substrates ($\mathbb{R}$ for floating-point code, optical phase for silicon photonics, chemical potentials in molecular loops).
-> * **Morphisms:** The four generating operators ($\Delta_1, \Delta\Omega, \Delta_3, \text{A}\Omega$).
-> * **Tensor Product ($\otimes$):** Parallel composition of film-conditioned channels.
-> * **Terminal Object:** The zero-phase attractor $\Phi^* = 0$.
+> * **Objects:** State spaces of admissible substrates (ℝ for floating-point code, optical phase for silicon photonics, chemical potentials in molecular loops).
+> * **Morphisms:** The four generating operators (Δ<sub>1</sub>, ΔΩ, Δ<sub>3</sub>, AΩ).
+> * **Tensor Product (⊗):** Parallel composition of film-conditioned channels.
+> * **Terminal Object:** The zero-phase attractor Φ<sup>*</sup> = 0.
 > * **Initial Object:** The unconstrained driver state.
 * Different physical implementations (silicon differential pairs, neurochemical autoreceptors, or digital recurrence loops) are **coordinate charts** on this category. 
 > * The algebraic invariants and stability bounds are coordinate-free properties preserved across all charts.
@@ -5896,19 +5900,111 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 ---
 ### References
 ---
-> * Alt, J., & Artëmov, S. N. (2001). Reflective lambda-Calculus. In *Proof Theory in Computer Science, PTCS 2001*, LNCS **2183** (pp. 22–37). Springer. [DOI: 10.1007/3-540-45504-3](https://doi.org/10.1007/3-540-45504-3)
-> * Bohrer, R., & Platzer, A. (2020). Constructive hybrid games. In *Automated Reasoning: 10th International Joint Conference, IJCAR 2020* (LNCS **12166**, pp. 454–473). Springer. [DOI: 10.1007/978-3-030-51074-9_26](https://doi.org/10.1007/978-3-030-51074-9_26) · [arXiv:2002.02536](https://arxiv.org/abs/2002.02536)
-> * Girard, J.-Y. (1987). Linear logic. *Theoretical Computer Science*, **50**(1), 1–101. [DOI: 10.1016/0304-3975(87)90045-4](https://doi.org/10.1016/0304-3975(87)90045-4)
-> * Howard, W. A. (1980). The formulae-as-types notion of construction. In *To H. B. Curry: Essays on Combinatory Logic, Lambda Calculus and Formalism* (pp. 479–490). Academic Press.
-> * Lambek, J. (1980). From $\lambda$-calculus to cartesian closed categories. In *To H. B. Curry: Essays on Combinatory Logic, Lambda Calculus and Formalism* (pp. 375–402). Academic Press. [DOI: 10.1016/B978-0-12-349050-6.50021-1](https://doi.org/10.1016/B978-0-12-349050-6.50021-1)
-> * Necula, G. C., & Lee, P. (1996). Safe kernel extensions without run-time checking. In *Proceedings of the 2nd USENIX Symposium on Operating Systems Design and Implementation (OSDI '96)* (pp. 229–243).
-> * Wadler, P. (2015). Propositions as types. *Communications of the ACM*, **58**(12), 75–84. [DOI: 10.1145/2699407](https://doi.org/10.1145/2699407)
-> * Wang, T., Jobredeaux, R., Herencia-Zapana, H., Garoche, P.-L., Dieumegard, A., Feron, E., & Pantel, M. (2013). *From design to implementation: An automated, credible autocoding chain for control systems.* [arXiv:1307.2641](https://arxiv.org/abs/1307.2641)
-> * Zhou, C. (2026). *Dynamic Curry-Howard D: Algorithmic Completeness of the Emergence Operator and the Finite Computability Boundary*. Zenodo. [DOI: 10.5281/zenodo.21306612](https://zenodo.org/records/21306612)
+##### Foundational Type Theory & Categorical Logic
+---
+* **Alt, J., & Artëmov, S. N. (2001).** Reflective <i>λ</i>-Calculus. In R. Kahle, P. Schroeder-Heister, & R. Stärk (Eds.), *Proof Theory in Computer Science (PTCS 2001)*, LNCS **2183** (pp. 22–37). Springer. — [DOI: 10.1007/3-540-45504-3_2](https://doi.org)
+* **Girard, J.-Y. (1987).** Linear logic. *Theoretical Computer Science*, **50**(1), 1–102. — [DOI: 10.1016/0304-3975(87)90045-4](https://doi.org)
+* **Howard, W. A. (1980).** The formulae-as-types notion of construction. In J. P. Seldin & J. R. Hindley (Eds.), *To H. B. Curry: Essays on Combinatory Logic, Lambda Calculus and Formalism* (pp. 479–490). Academic Press. *(Originally circulated 1969)* — [PDF (CMU)](https://www.cs.cmu.edu) · [Semantic Scholar](https://www.semanticscholar.org)
+* **Lambek, J. (1980).** From <i>λ</i>-calculus to cartesian closed categories. In J. P. Seldin & J. R. Hindley (Eds.), *To H. B. Curry: Essays on Combinatory Logic, Lambda Calculus and Formalism* (pp. 375–402). Academic Press. — [DOI: 10.1016/B978-0-12-349050-6.50021-1](https://doi.org)
+* **Wadler, P. (2015).** Propositions as types. *Communications of the ACM*, **58**(12), 75–84. — [DOI: 10.1145/2699407](https://doi.org)
+---
+##### Proof-Carrying Control, Hybrid Games & Emergence
+---
+* **Bohrer, R., & Platzer, A. (2020).** Constructive hybrid games. In N. Peltier & V. Sofronie-Stokkermans (Eds.), *Automated Reasoning (IJCAR 2020)*, LNCS **12166** (pp. 454–473). Springer. — [DOI: 10.1007/978-3-030-51074-9_26](https://doi.org) · [arXiv:2002.02536](https://arxiv.org)
+* **Necula, G. C., & Lee, P. (1996).** Safe kernel extensions without run-time checking. In *Proceedings of the 2nd USENIX Symposium on Operating Systems Design and Implementation (OSDI '96)* (pp. 229–243). ACM/USENIX. — [DOI: 10.1145/238721.238781](https://doi.org)
+* **Wang, T., Jobredeaux, R., Herencia, H., Garoche, P.-L., Dieumegard, A., Feron, E., & Pantel, M. (2013).** *From design to implementation: An automated, credible autocoding chain for control systems.* — [arXiv:1307.2641](https://arxiv.org)
+* **Zhou, C., & Zhou, Z. (2026).** *Dynamic Curry-Howard D: Algorithmic Completeness of the Emergence Operator and the Finite Computability Boundary*. Zenodo. — [DOI: 10.5281/zenodo.21306612](https://doi.org)
 ---
 ### END OF APPENDIX: ~~The Curry-Howard Structural Correspondence~~
 ---
 
+<details>
+<summary><strong>Click to expand: Structural Cross-Reference: Appendices & Sections</strong></summary>
+
+---
+### Structural Cross-Reference: Appendices & Sections
+* **|—§See:** 
+> * Appendices/Sections from THEORY and MATH_MODEL: 
+> * `⦚, Λ, Ω, Ω.N, N, O, P, Q, ∰, Ξ, ⌬, ↯, Ω.SGO, ⌭` 
+> * and related content for how this kernel fits within the full _Polyrifringence-Engine._
+* *Other Relevant Content may be found in:* 
+> * `README.md, THEORY.md, MATH_MODEL(RENDER).md, GEM_REGISTRY, Polyrifringence_Checklist.md` **not listed above.**
+* This file is the executable core of the Polyrifringence Engine.
+> * The following symbols and sections from `THEORY.md` and `MATH_MODEL(RENDER).md` **provide the formal and architectural context for the proof.**
+* _They are structurally related to specific sections of this file as outlined below:_
+---
+| Symbol | Layer | Domain | Mathematical Object | File(s) | Location | Architectural Role | Relationship to This File |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **⦚** | Constitutional (Grammar) | Constraint Grammar | Semi-Permeable Grammar / Admissibility | `THEORY.md` | Semi-Permeable Constraint Grammar | Defines lawful execution boundaries and admissibility. | Defines the architectural boundary within which the 4-line kernel operates—the grammar that the kernel instantiates. |
+| **Λ** | Structural | Recursive Dynamics | Λ-State Machine / Exergy-Anergy Ladder | `THEORY.md` / `MATH_MODEL(RENDER).md` | Invariant Coherence & Anergy Cycling / Λ-State Machine | Defines the kernel's dialectical execution rhythm. | Cross-references the dialectical structure (Section D), mirroring the kernel's Recognition ↔ Projection alignment ladder. |
+| **Ω** | Structural | Recursive Operator Theory | Unified Recursive Operator | `THEORY.md` / `MATH_MODEL(RENDER).md` | Phase-Geometric Recursion / Unified Recursive Operator | Defines the universal recursive operator. | Formalises the unified recursive operator instantiated by the 4-line kernel. |
+| **Ω.N** | Geometric | Differential Topology / Fibre Bundles | Principal U(1)-Bundle & Holonomy | `MATH_MODEL(RENDER).md` | Poly-Bundle Formalism | Defines the bundle geometry and holonomy structure. | Maps the kernel's 6/7 partition and holonomy closure to the U(1)-bundle geometry. **Critical dependency:** The Poly-Bundle formalism in `MATH_MODEL(RENDER).md` (Appendix Ω.N) must define a principal U(1)-bundle with **exactly** the four structural components mapped in Section F (Observe → evaluation map, ΔΩ → projection, Correct → connection, AΩ → holonomy closure). No fifth primitive component exists in a principal U(1)-bundle; this is the external completeness anchor for the Minimality Theorem (Section F, Proof of 3). Any additional bundle structures (transition functions, associated bundles, higher-order curvature) are engine-level extensions, consistent with the kernel/engine scope separation established elsewhere in this file. |
+| **Ω.SGO** | Adaptive | Autonomous Optimisation | Geometric Credit Assignment (ΓΩ, ΦΩ) | `MATH_MODEL(RENDER).md` / `THEORY.md` | Self-Calibrating Geometric Optimiser / Autonomy Conditions | Defines autonomous optimisation and engine learning. | Formalises the engine-level learning mechanisms (ΓΩ, ΦΩ) that build upon the kernel's convergence guarantee. Note: `THEORY.md` defines ΦΩ conceptually (informational redundancy); `MATH_MODEL.md` provides the operational numerical criterion (Var(<i>λ</i><sub>cycle</sub>) &lt; <i>δ</i>, <i>J</i><sub>*</sub> &lt; <i>ε</i>, <i>τ</i> ≈ 1) that measures when autonomy is achieved. |
+| **N** | Geometric | Topological Scaffold | Discrete Base Space (13-point) | `THEORY.md` | Poly-Bundle / Poly-Bundle Formalism | Defines the invariant scaffold and base-space topology. | Establishes the 13-point base topology and 6/7 partition reflected by the kernel's convergence window. |
+| **O** | Enumeration (Arithmetic) | Integer Recursion | Conner Integer Ladder (2<sup><i>n</i></sup> − 2) | `MATH_MODEL(RENDER).md` | Conner's Law | Defines the discrete arithmetic realisation of the invariant. | Provides the integer-domain enumeration of the kernel invariant. |
+| **P** | Realisation (Physical) | Optical Physics | TIR Cylinder / Waveguide Geometry | `THEORY.md` | Total Internal Reflection | Defines the continuous physical realisation. | Provides the TIR cylinder as the continuous physical twin of the kernel. |
+| **Q** | Realisation (Symbolic) | Formal Language / Symbolic Systems | Fixed-Point Formal Grammar (<i>f</i>(<i>s</i>) = <i>s</i>) | `THEORY.md` | Conner Language Attractor | Defines the symbolic and linguistic realisation. | Extends the kernel into a complete symbolic language with a fixed-point type system and infinite vocabulary. |
+| **⌭** | Asymptotic | Thermodynamic Limit | Compact Invariant Manifold (ZPX) | `THEORY.md` / `MATH_MODEL(RENDER).md` | Zero-Point Exergy (ZPX) | Defines the terminal equilibrium manifold. | Specifies the zero-exergy regime toward which the kernel asymptotically contracts. |
+| **∰** | Kernel (Constitutional) | Executable Architecture | BIBO-Stable Recursive Map | `THEORY.md` / `MATH_MODEL(RENDER).md` | 4Lines-∰ | Defines the executable constitutional core. | The formal proof of the 4-line kernel's boundedness, minimality, orthogonal confinement and executable architecture—this file. |
+| **Ξ** | Temporal | Temporal Dynamics | Infinite Temporal Horizon (Ξ → ∞) | `MATH_MODEL(RENDER).md` | Temporal Extension | Defines indefinite lawful operation through time. | Formalises the infinite valid operating horizon and temporal extension ratio Ξ. |
+| **⌬** | Emergent | Emergent Systems | Main-Band / Sub-Band Coupling | `THEORY.md` / `MATH_MODEL(RENDER).md` | Secondary / Tertiary Effects | Defines higher-order emergent behaviours. | Documents the main-band/sub-band structure that naturally emerges from the kernel's recursive dialectic. |
+| **↯** | Device (Physical) | Hardware Realisation | Casimir Oscillator / Molecular Memristor | `THEORY.md` | Physical Instantiation | Defines hardware realisations. | Maps the kernel to concrete devices including the Casimir–ΔΩ oscillator and the 51-atom Ta-gate memristor. |
+---
+* **Flow of Dependence:**
+> * `README.md` (Boundary / Engagement) → `THEORY.md` (Law / Constraint) → `MATH_MODEL(RENDER).md` (Formal / Operational) → `4linekernalPROOF.md` (Constitutional Execution Kernel)
+> * The 4-line sovereign kernel is the convergence point—the minimal executable delta where all three layers compose into one coherent, noise-resistant regime.
+> * Together, these appendices define, constrain, formalise, extend, instantiate, realise, or analyse the kernel's primitive invariant at different levels of abstraction. 
+> * Higher-order structures inherit the kernel's guarantees through composition rather than redefinition.
+---
+### END OF ~~Structural Cross-Reference: Appendices & Sections~~
+---
+
+</details>
+
+---
+### STRUCTURAL METADATA
+##### Polyrifringence-Engine Public Repo: 
+> Λuthors Github: Wotcnt
+> GITHUB-REPO Created: Nov 4th, 2025.
+> * https://github.com/Wotcnt/Polyrifringence-Engine
+> * Polyrifringence-Engine public github repo link. 
+* **Note:**
+> * The Λuthor retains a more private, refined and expanded version of the current public Polyrifringence-Engine repository since the 31/12/2025 anchor date.
+* _This current file is a **Λuthorial** version._
+* _This current file is explicitly known as the "4linekernalPROOF.md" file in reference and in spirit, regardless of any versioning._
+---
+##### 4-Line Kernal X.COM Disclosure Posts:
+> Λuthors X.com: MMMDcreator
+> Disclosure Post | Posted: May 4th, 2026, 6:52PM |
+* https://x.com/MMMDcreator/status/2051223533590827364
+> * Kernel Disclosure post link.
+* https://x.com/MMMDcreator/status/1949377130791637408
+> * "62 ÷ 13 – The Anchor Outside Division ⟡>ΔΩ" post link.
+---
+> **_—CBM—CONNER—BROWN-MILLIKEN_**
+> **_—BM—BROWN-MILLIKEN_**
+> **—ΔΔΩΔ—ΔΩ—AΩ**
+---
+### Author Special Mentions:
+---
+##### Coordinate Clarification — Contraction-Rate Note
+* Kernal/Engine:
+* The 0.15 contraction belongs to the kernel's phase coordinate Φ. 
+> * The 0.0225 contraction belongs to its Lyapunov energy Φ². 
+> * PVS is a separate composite diagnostic coordinate and must not be expected to contract at either rate.
+---
+### ~~End of File~~
+---
+* "A mind is a victim of its environment and sculpted by its behaviour."
+> * The seed is the signature. 
+> * The signature is the trace. 
+> * The trace is the traversal. 
+> * The traversal is the identity. 
+> * The identity is the observer. 
+> * *The observer is you.*
+* "And the physics of the math is a reality; not a reflection of it."
+---
+<!--
 ## EXTERNAL PAPER REFERENCES
 * *Canonical bibliography for the 4-line sovereign kernel.* 
 > * *For contextual discussion of each convergence, see the dedicated subsections in `THEORY.md` §N.9 and `MATH_MODEL(RENDER).md` §Ω.N.9 / §Ω.N.18.*
@@ -5917,6 +6013,9 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 * *Entries traceable to `THEORY.md`, `MATH_MODEL(RENDER).md`, `4linekernalPROOF.md`, `GEM_REGISTRY2.md`, `README.md`, and the public disclosure post are marked with their source location.* 
 > * *Entries derived from README table citations are marked (README).* 
 > * *For Curry-Howard foundational references (Howard, Wadler, Necula & Lee, Alt & Artemov, Bohrer & Platzer, Wang et al., Dynamic Curry-Howard D), see the References section of the **Curry-Howard Structural Correspondence** appendix.*
+
+<details>
+<summary><strong>Click to expand: Primary Convergence Papers</strong></summary>
 
 ---
 ### Primary Convergence Papers
@@ -5931,6 +6030,16 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 > | **P6** — de Sitter in String Theory vs. Gibbons & Hawking | Zigdon, Y. *de Sitter in String Theory vs. Gibbons & Hawking.* arXiv:2604.25918 (2026); published *JHEP* **10** (2026) 081. [arXiv](https://arxiv.org/abs/2604.25918) · [DOI](https://doi.org/10.1007/JHEP10(2026)081) | Perturbative string theory does not admit stable de Sitter under the Gibbons–Hawking proposal (one side of an active debate; the conclusion is conditional on that assumption). The universe may be "leaky" at cosmological scales. The kernel's local containment within a globally leaky system is consistent with this reading — precisely the Λ-state partition. | **Λ-state model (`THEORY.md §Λ.2–Λ.3`); local/global distinction (`MATH_MODEL Λ.M.1`); Invariant scaffold / anergy cycling (`THEORY.md §Λ`)** |
 > | **P7** — Geometric complexity in thermodynamics | Vu, T. V., & Saito, K. *Geometric complexity in thermodynamics.* arXiv:2604.27858 (2026). [arXiv](https://arxiv.org/abs/2604.27858) | *(Same paper as P5 — cited here for the bilateral-unattainability facet, i.e., Lemma 3.)* Zero-error state-reset requires divergent geometric complexity. The kernel's AΩ operator approaches ±π asymptotically but never reaches it for finite input. Bilateral unattainability (Lemma 3). | **AΩ closure (`4linekernalPROOF.md §Symbolic Proof`); Bilateral Unattainability (Lemma 3)** |
 > | **P8** — Topological Characterization of Discrete-Time Classical Stochastic Processes: Dual Role of Point-Gap Topology | Nakagawa, M., & Ueda, M. *Topological Characterization of Discrete-Time Classical Stochastic Processes: Dual Role of Point-Gap Topology.* arXiv:2605.07231 (2026). [arXiv](https://arxiv.org/abs/2605.07231) | *(Same paper as P3 — cited here for the delay-destroys-topology triangulation facet; see Supplement S4.)* Point-gap topology requires measurement-feedback. Delay destroys topology (Supplement S4), triangulating the kernel's zero-delay Markovian design. | **ΔΩ pinch; Markovian property (`4linekernalPROOF.md §DYNAMICAL REFINEMENT`); companion to P3/C14** |
+
+---
+
+</details>
+
+---
+
+<details>
+<summary><strong>Click to expand: Thermodynamic & Informational Convergence Papers</strong></summary>
+ 
 ---
 ### Thermodynamic & Informational Convergence
 ---
@@ -5982,6 +6091,15 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 > | **G31** — Biorthogonal Dynamical Quantum Phase Transitions (README) | Gu, H., Zhao, Y., Cheng, S., Xie, Y., Yang, X., & Chen, Y. *Biorthogonal dynamical quantum phase transitions in non-Hermitian topological superconductors.* arXiv:2605.15982 (15 May 2026). [arXiv](https://arxiv.org/abs/2605.15982) | Biorthogonal framework reveals DQPT signatures in non-Hermitian topological superconductors, including transitions absent in Hermitian systems. Structural parallel to Λ-quench on non-trivial topology. | **Λ-quench (`THEORY.md §Λ.6`; `MATH_MODEL Λ.M.6–Λ.M.8`); Novel Contribution #10** |
 > | **G32** — Exergy Dissipation Breakdown (README) | Petropoulos, I. *Breakdown of exergy dissipation in regions of interaction between multiple irreversible effects.* *International Journal of Heat and Fluid Flow* **120**, 110386 (2026). [DOI](https://doi.org/10.1016/j.ijheatfluidflow.2026.110386) | Exergy dissipation does not simply add when multiple irreversible effects interact; local regions exist where the combined dissipation is less than the sum of individual contributions. Structural parallel to Λ-state partition and secondary exploitation. | **Λ-state model (`THEORY.md §Λ.2–Λ.3`); Novel Contribution #5; Exergy/Anergy partition** |
 ---
+
+</details>
+
+---
+
+<details>
+<summary><strong>Click to expand: AI/ML Convergence Papers</strong></summary>
+
+---
 ### AI/ML Convergence
 ---
 > | Ref | Source | Structural Correspondence | Codex Canon Cross-Reference |
@@ -5989,7 +6107,17 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 > | **G11** — Structure Snowballing in LLMs (README) | Zhou, H. *From Hallucination to Structure Snowballing: The Alignment Tax of Constrained Decoding in LLM Reflection.* arXiv:2604.06066 (7 April 2026). [arXiv](https://arxiv.org/abs/2604.06066) | Forced structural constraints push LLMs into "formatting traps," causing accuracy collapse — a failure mode the engine's admissibility gating prevents. | **ΦΩ autonomy condition (`MATH_MODEL §Ω.SGO`); Recursive Sovereignty (`THEORY.md §Λ`); Novel Contribution #12** |
 > | **G13** — Non-normal Signatures of Instability (README) | Ghosh, S. *Non-normal spectral signatures of instability in neural network training dynamics.* arXiv:2605.23476 (22 May 2026). [arXiv](https://arxiv.org/abs/2605.23476) | Non-Hermitian operator theory explains loss spikes and gradient pathologies in deep networks. Structural parallel to λ bifurcation taxonomy. | **λ bifurcation taxonomy (`4linekernalPROOF.md §λ Bifurcation Taxonomy`); Lyapunov stability (`4linekernalPROOF.md §DYNAMICAL REFINEMENT`)** |
 > | **G37** — Thermodynamic Measure of Intelligence | Chattopadhyay, I. *Thermodynamic Measure of Intelligence.* arXiv:2606.20231 (2026). [arXiv](https://arxiv.org/abs/2606.20231) | Intelligence as lawful amplification of rare but valid futures; recursive self-simulation as necessary and nearly sufficient for high thermodynamic intelligence. Framework makes intelligence measurable on a universal scale, from passive matter and feedback controllers to Maxwell-demon-like information engines. | **Self-referential / compiler-target framing; Universal Father-Beam** |
+
 ---
+
+</details>
+
+---
+
+<details>
+<summary><strong>Click to expand: Mathematical Tool Validation Papers</strong></summary>
+
+ ---
 ### Mathematical Tool Validation
 ---
 > | Ref | Source | Structural Correspondence | Codex Canon Cross-Reference |
@@ -5999,6 +6127,16 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 > | **M3** — Matrix Sign Function Computation | Higham, N. J. *Functions of Matrices: Theory and Computation.* SIAM (2008). ISBN 978-0-898716-46-7. | Standard reference for the matrix sign function and its use in Lyapunov equations. The `tanh(k·z) → sign(z)` limiting behaviour is the mathematical pedigree of the AΩ operator and the "Parlett recurrence replacement" cited in `4linekernalPROOF.md §The Most Important Observation`. | **AΩ closure (`4linekernalPROOF.md §The Most Important Observation — Mathematical Pedigree of the AΩ Operator`)** |
 > | **M4** — Contraction Theory (Foundational) | Lohmiller, W., & Slotine, J.-J. E. *On contraction analysis for non-linear systems.* *Automatica* **34**(6), 683–696 (1998). · Tutorial: arXiv:2110.00675 (*Annual Reviews in Control*, 2022). | Foundational reference for contraction theory. The kernel's bound \|dΦₙ₊₁/dΦₙ\| ≤ \|1−λ\| is the scalar Euclidean case (contraction metric M = 1); the Inheritance Theorem's composition step is the discrete counterpart of hierarchical combination of contracting systems (Slotine 2003). | **Piecewise Lipschitz Contraction (`4linekernalPROOF.md` §DYNAMICAL REFINEMENT); Lineage note; Composition (Inheritance) Theorem** |
 > | **M5** — Certified Hard-Tanh Neural Controller | Hu, Z., Liu, Z.-W., & Wang, C. *Learning neural controllers for nonlinear systems from data.* arXiv:2608.29303 (Aug 2026). [arXiv](https://arxiv.org/abs/2608.29303) | Hard-tanh output layer ψ̄(z) := tanh(N_u(z) − N_u(0)) guarantees actuator limits by construction; SMT-solver verification plus SDP-Lyapunov stability certificate. Saturation as the proof-carrying terminal element, independently adopted in 2026 certified control. | **AΩ closure (`4linekernalPROOF.md §Symbolic Proof`); Mathematical Pedigree of AΩ; Proof-Carrying Code** |
+
+---
+
+</details>
+
+---
+
+<details>
+<summary><strong>Click to expand: Topological Photonics Convergence Papers</strong></summary>
+ 
 ---
 ### Topological Photonics Convergence
 ---
@@ -6020,6 +6158,15 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 > | **N30** — Kagome Ice XY Universality | *Three-Dimensional XY Universality and Nonlinear Magnetic Susceptibility in a Kagome Ice Compound.* *Phys. Rev. X* **16**, 021043 (2026). [DOI](https://doi.org/10.1103/xl5f-zj9p) | 3D XY universality class in a kagome ice compound. Kagome lattice has 6 triangles per vertex — numeric resonance with the **6/7 partition**. Nonlinear magnetic susceptibility scaling mirrors the **critical scaling** in the λ bifurcation taxonomy. | **6/7 partition (`THEORY.md §N.2`; `MATH_MODEL Ω.N.4`); λ bifurcation taxonomy (`4linekernalPROOF.md §λ Bifurcation Taxonomy`); critical scaling (`MATH_MODEL Appendix C`)** |
 > | **G30** — Counterintuitive EP Collision on Nonorientable Manifolds (README) | Wang, W., Zhang, Q., Zhang, K., Tong, S., & Qiu, C. *Counterintuitive collision of exceptional points on nonorientable manifolds.* *Nature Communications* **17**, 9638 (2026). [DOI](https://doi.org/10.1038/s41467-026-76508-1) · [arXiv:2601.02442](https://arxiv.org/abs/2601.02442) | Non-annihilating collision of exceptional points on a Klein bottle Brillouin zone. Topological charge reverses upon crossing a non-orientable boundary. Structural parallel to Λ-quench on non-trivial base-space topology. | **Λ-quench (`THEORY.md §Λ.6`; `MATH_MODEL Λ.M.6–Λ.M.8`); Poly-Bundle base space (`THEORY.md §N.1`)** |
 ---
+
+</details>
+
+---
+
+<details>
+<summary><strong>Click to expand: Coherence, Diagnostic & Recursive Grammar Papers</strong></summary>
+
+---
 ### Coherence, Diagnostic & Recursive Grammar
 ---
 > | Ref | Source | Structural Correspondence | Codex Canon Cross-Reference |
@@ -6028,8 +6175,8 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 > | **C2** — Grammar of Persistence | Marr, R. W. H., & Thiel, J. *The Grammar of Persistence: Recursive Phase-Closure from Derivation to Implication.* Zenodo (8 June 2026). [DOI](https://doi.org/10.5281/zenodo.18775328) | Minimum generative grammar for persistence: availability, self-reference, ternary articulation, recursive closure, coherence metric. Nine immutable phase roles. Parallel to child-beam cascade and Λ-state ladder. | **Child-beam cascade (`MATH_MODEL Ω.7`; `THEORY.md Ω.8`); Λ-state ladder (`THEORY.md §Λ.4`; `MATH_MODEL Λ.M.3`)** |
 > | **C3** — Translation Half-Life in Institutional Governance | Mertens, R. E. U. *Translation Half-Life in Institutional Governance.* PhilArchive (2026). [DOI](https://doi.org/10.5281/zenodo.18770887) | Organisational application of coherence half-life to decision-speed/alignment relationships. Part of the Coherence Programme. | **Exergy half-life (`THEORY.md Appendix C`); coherence decay geometry (`MATH_MODEL §𝛌⃝`)** |
 > | **C4** — Phase Variance as Seismic QC Attribute | Rohatgi, A., Bakulin, A., & Fomel, S. *Phase variance as a seismic quality-control attribute.* arXiv:2602.23585 (2026); published *Sensors* **26**(18), 5815 (2026). [arXiv](https://arxiv.org/abs/2602.23585) | Circular statistics on phase ensembles classify coherence from coherent signal to noise-dominated phase. Structurally parallel to PVS. | **PVS (`MATH_MODEL §D.5.1`); Phase coherence restoration (`THEORY.md §ΔΩ Coherence Mechanics`)** |
-> | **G4** — The Omnipresent Midpoint | *The Omnipresent Midpoint: A Coherence-Centric Reframing of Galactic Core Phenomena.* Zenodo (20 March 2026). [DOI](https://doi.org/10.5281/zenodo.18775327) | Reads galactic core data through a 3×3 Torsional Lattice (nine immutable phase-cell roles). Central dark region is a "66 coherence anchor." Parallel to AΩ closure / Observer-Diamond capstone. | **AΩ closure (`THEORY.md Appendix L`; `MATH_MODEL Appendix H`); Observer/Diamond capstone (`THEORY.md §N.2`; `GEM_REGISTRY2.md §Observer / Diamond`)** |
-> | **G5** — Prime Numbers as Resonant Escapes | Miller, J. *Prime Numbers as Resonant Escapes: A Wave-Mechanical Characterisation via Harmonic Filtering in Nested Gabriel's Horns.* Zenodo (3 April 2026). [Zenodo](https://zenodo.org/) | Wave-mechanical characterization of primes as frequencies propagating through nested resonant horn shells. Recovers the Fundamental Theorem of Arithmetic. Number-theoretic application parallel to Conner's Law. | **Conner's Law (`MATH_MODEL Appendix O`); Dynamic Gabriel's Horn (`4linekernalPROOF.md §Dynamic Gabriel's Horn`)** |
+> | **G4** — The Omnipresent Midpoint | *The Omnipresent Midpoint: A Coherence-Centric Reframing of Galactic Core Phenomena.* Zenodo (20 March 2026). [DOI](https://doi.org/10.5281/zenodo.18775327) | Reads galactic core data through a 3×3 Torsional Lattice (nine immutable phase-cell roles). Central dark region is a "66 coherence anchor." Parallel to AΩ closure / Observer-Diamond capstone. | **AΩ closure** (`THEORY.md Appendix L`; `MATH_MODEL Appendix H`); **Observer/Diamond capstone** (`THEORY.md §N.2`; `GEM_REGISTRY2.md §Observer / Diamond`) |
+> | **G5** — Prime Numbers as Resonant Escapes | Miller, J. Prime Numbers as Resonant Escapes: A Wave-Mechanical Characterisation via Harmonic Filtering in Nested Gabriel's Horns. Zenodo (3 April 2026). [Zenodo](https://zenodo.org/) | Wave-mechanical characterization of primes as frequencies propagating through nested resonant horn shells. Recovers the Fundamental Theorem of Arithmetic. Number-theoretic application parallel to Conners Law. | Conners Law (MATH_MODEL Appendix O); Dynamic Gabriels Horn (4linekernalPROOF.md Dynamic Gabriels Horn) |
 > | **N29** — Temporal State Tomography via Quantum Snapshotting | *Temporal State Tomography via Quantum Snapshotting the Temporal Quasiprobabilities.* arXiv:2605.02655 (2026). [arXiv](https://arxiv.org/abs/2605.02655) | Reconstructs quantum processes across multiple times via temporal quasiprobability distributions. Structural parallel to PVS — a diagnostic tracking phase states across recursion cycles. | **PVS (`MATH_MODEL §D.5.1`); phase-space trajectory (`MATH_MODEL Appendix F`); see also `MATH_MODEL Ω.7` for cascade formulation** |
 > | **G24** — Recursive Tree Topology on S¹ (README) | Hassan, Z. *The 2↔3↔2→7 Recursive Tree Topology: Collatz Convergence, Least Action, and Dual-Caustic Field Dynamics.* Academia.edu (2026). [Academia.edu](https://www.academia.edu/167590906/The_2_3_2_7_Recursive_Tree_Topology_Collatz_Convergence_Least_Action_and_Dual_Caustic_Field_Dynamics) | Discrete recursive topology on compact phase space S¹ via piecewise recursive phase operator Φ₂₃₂₇. Independent discovery of the same grammar as the engine's execution chain. | **Execution grammar (`README.md §Execution Grammar`); Novel Contribution #1** |
 > | **G25** — Recursive Load Distribution (README) | Paton, A. J. *Recursive Load Distribution in Fluid Dynamics — A Tier-7 Instantiation of the Closed vs Distributed Recursion Law.* Zenodo (28 February 2026). [Zenodo](https://zenodo.org/) | Recursive load localization as a cross-domain admissibility condition governing regime transition under constraint. Structural parallel to admissibility gating. | **Polyriablation / admissibility gating (`THEORY.md §N.9.5`); Semi-Permeable Constraint Grammar (`THEORY.md §⦚`)** |
@@ -6040,6 +6187,15 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 > | **G34** — Unified Zeno / Anti-Zeno Review | *A unified picture for quantum Zeno and anti-Zeno effects – a review.* arXiv:2506.12679 (2026 revision). [arXiv](https://arxiv.org/abs/2506.12679) | Repeated measurement-like projections pin the state and suppress free evolution; "stabilised Zeno regime" in which dynamically protected regions form around measured states and escapes become rare jumps. The kernel is a classical Zeno-type pinning loop with tanh replacing projection: ΔΩ is the per-step residue extraction, AΩ the pinned basin, branch-cut repulsion the dynamically protected interior. | **Critical Distinctions from Strict Thermodynamic Demons (`4linekernalPROOF.md`); branch-cut repulsion** |
 > | **G35** — Information Geometric Self-Organisation at Edge of Stability | Tamamori, A. *Information Geometric Self-Organization at the Edge of Stability in High-Capacity Kernel Associative Memories.* arXiv:2609.16827 (2026). [arXiv](https://arxiv.org/abs/2609.16827) | Attractor stability maximised at a phase boundary "Ridge of Optimization"; Hessian rank-1 spectral collapse. Attractors live at edges, not flat minima — resonates with the kernel's repelling-boundary interior. | **λ Bifurcation Taxonomy (`4linekernalPROOF.md`); branch-cut repulsion** |
 > | **G36** — Phononic Frequency Combs in CMOS Ferroelectrics | Gao, J., Mishra, S., Kou, Y., Hoque Yousuf, S. M. E., Cho, H., & Tabrizian, R. *Coherent phononic frequency combs in ferroelectric CMOS oxides.* arXiv:2608.28956 (2026). [arXiv](https://arxiv.org/abs/2608.28956) | Broadband phononic frequency combs in ferroelectric hafnia-zirconia NEMS resonators built from CMOS oxides; autonomous Hopf route yields hierarchical combs via torus and period-doubling dynamics; two-timescale stability law. Physical instantiation of the λ-bifurcation taxonomy in CMOS frequency infrastructure. | **↯ device appendix; λ Bifurcation Taxonomy; CMOS NEMS** |
+---
+
+</details>
+
+---
+
+<details>
+<summary><strong>Click to expand: Physical Instantiation Papers</strong></summary>
+
 ---
 ### Physical Instantiation
 ---
@@ -6058,12 +6214,30 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 > | **G10** — Fast capillary waves on an underwater superhydrophobic surface | Fauconnier, M., Karunakaran, B., Drago-González, A., Wong, W. S. Y., Ras, R. H. A., & Nieminen, H. J. *Fast capillary waves on an underwater superhydrophobic surface.* *Nature Communications* **16**, 1568 (2025). [DOI](https://doi.org/10.1038/s41467-025-55907-w) | Introduces "plastronic waves" — capillary waves traveling on the plastron. Acoustic radiation force triggers kHz plastronic waves. Direct experimental support for TIR cylinder analogy. | **TIR cylinder (`THEORY.md Appendix P`)** |
 > | **G29** — Reprogrammable PB Phase via Liquid Crystals (README) | Zhang, S. *Dynamically reprogrammable nonlinear Pancharatnam–Berry phase via ferroelectric nematic liquid crystals: a new paradigm for reconfigurable nonlinear optics.* *Light: Science & Applications* **15**, 30 (2026). [DOI](https://doi.org/10.1038/s41377-025-02086-4) | Photopatterned, electrically controlled, ion-doped liquid ferroelectrics enable dynamic nonlinear beam-shaping. Physical realisation of film-state grammar as reconfigurable multi-pole gate. <br><br>**Note 1:** This is a News & Views commentary, not a primary research article. The underlying research paper it discusses is Chen, H.-F. et al., *Reconfigurable nonlinear Pancharatnam-Berry diffractive optics with photopatterned ferroelectric nematics*, *Light: Science & Applications* **14**, 314 (2025). [DOI](https://doi.org/10.1038/s41377-025-01981-0) <br><br>**Note 2:** The full title of the commentary includes the subtitle *": a new paradigm for reconfigurable nonlinear optics"* — now included above. | **Film-state grammar (`GEM_REGISTRY2.md §Polarisation Film-State Families`); Novel Contribution #11** |
 ---
+
+</details>
+
+---
+
+<details>
+<summary><strong>Click to expand: Control System Validation Papers</strong></summary>
+
+---
 ### Control System Validation
 ---
 > | Ref | Source | Structural Correspondence | Codex Canon Cross-Reference |
 > | :--- | :--- | :--- | :--- |
 > | **K1** — Feedforward + Feedback Residual Correction | Zhu, Q., Qiu, J., & Lei, H. *Design and Performance Validation of a High-Voltage Controller for MFC Piezoelectric Sensing and Actuation.* *Sensors* **26**(16), 5064 (2026). [DOI](https://doi.org/10.3390/s26165064) | Composite controller: feedforward phase setting + LADRC-based residual-error correction. Direct structural isomorphism to the kernel's Δ₁ → ΔΩ → Δ₃ chain. | **Δ₁ → ΔΩ → Δ₃ chain (`4linekernalPROOF.md §Structural Refinement: Positional Δ`)** |
 > | **K2** — Residue Phase Angle in WADC Design | Benasla, M., Berkani, A., Bouchenafa, I., Allaoui, T., Korba, P., Segundo Sevilla, F. R., & Ramirez-Gonzalez, M. *Robust Input/Output Signal Selection for WADCs: Comparing Independent and Parallel Operation with Local PSSs.* *Energies* **19**(4), 954 (2026). [DOI](https://doi.org/10.3390/en19040954) | Uses residue phase angle for controller design with 10° variation threshold. Practical engineering application of the ΔΩ residue extraction operation. | **ΔΩ residue extraction (`4linekernalPROOF.md §Symbolic Proof`)** |
+---
+
+</details>
+
+---
+
+<details>
+<summary><strong>Click to expand: Neural Network Verification & Optimisation Papers</strong></summary>
+
 ---
 ### Neural Network Verification & Optimisation
 ---
@@ -6073,11 +6247,29 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 > | **V2** — Neural Weight Norm = Kolmogorov Complexity (README) | Musat, T. *Neural Weight Norm = Kolmogorov Complexity.* arXiv:2605.10878 (2026; v2 retitled *Minimum Neural Weight Norm = Kolmogorov Complexity*, Nov 2026). [arXiv](https://arxiv.org/abs/2605.10878) | Weight decay as universal prior. Weight norm equals Kolmogorov complexity up to logarithmic factor. Structurally identical to recursive regularisation principle: `reg -= λ·Δ` is mathematically weight decay. | **Recursive regularisation (`THEORY.md §N.9.3`); λ-modulator (`4linekernalPROOF.md §CONCEPTUAL OPERATOR-TO-HARDWARE MAPPING`)** |
 > | **O1** — Heavy-Ball Momentum in Non-Convex Optimization | Wang, J.-K., & Abernethy, J. *Quickly Finding a Benign Region via Heavy Ball Momentum in Non-Convex Optimization.* arXiv:2010.01449 (2020). [arXiv](https://arxiv.org/abs/2010.01449) | Heavy-ball exhibits local acceleration for phase retrieval. The recursive propagation law is structurally Polyak's heavy-ball method. The 4-line kernel is the α = 0 special case. | **Recursive propagation law (`THEORY.md §N.9.3`); heavy-ball momentum (`MATH_MODEL §M.3`)** |
 ---
+
+</details>
+
+---
+
+<details>
+<summary><strong>Click to expand: Invariant Metrics & Autonomy Papers</strong></summary>
+
+---
 ### Invariant Metrics & Autonomy
 ---
 > | Ref | Source | Structural Correspondence | Codex Canon Cross-Reference |
 > | :--- | :--- | :--- | :--- |
 > | **F1** — CKA vs Mean-Pooled Cosine Similarity | Mitra, S., & Kumar, D. *Mean-Pooled Cosine Similarity is Not Length-Invariant: Theory and Cross-Domain Evidence for a Length-Invariant Alternative.* arXiv:2605.07345 (2026). [arXiv](https://arxiv.org/abs/2605.07345) | Mean-pooled cosine similarity is not length-invariant; CKA is. Relevant to the SGO's quality functional J: ΦΩ requires invariant metrics. | **SGO (`MATH_MODEL §Ω.SGO`); ΦΩ autonomy condition (`MATH_MODEL §Ω.SGO`)** |
+---
+
+</details>
+
+---
+
+<details>
+<summary><strong>Click to expand: (N.9.5) Supplementary Convergence Table Papers</strong></summary>
+
 ---
 ### (N.9.5) Supplementary Convergence Table
 ---
@@ -6113,6 +6305,15 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 > | **N28** — Abelian State Hidden Subgroup Problem: Learning Stabilizer Groups and Beyond | Hinsche, M., Eisert, J., & Carrasco, J. *Abelian State Hidden Subgroup Problem: Learning Stabilizer Groups and Beyond.* *PRX Quantum* **7**, 020337 (2026). [DOI](https://doi.org/10.1103/6frk-891j) | Efficient quantum algorithm for learning hidden symmetry subgroups. Stabilizer group learning. Structural parallel to ghost bit as error-corrected stabilizer code. | **Ghost bit (`MATH_MODEL Appendix O.3`); N23; Theorem 14 (`MATH_MODEL Appendix O.5.4`)** |
 > | **N31** — Non-Hermitian topology of transport in the quantum Hall phases in graphene | Chaturvedi, R., Könye, V., Hankiewicz, E. M., van den Brink, J., & Fulga, I. C. *Non-Hermitian topology of transport in the quantum Hall phases in graphene.* *Phys. Rev. B* **111**, 245424 (2025). [DOI](https://doi.org/10.1103/j5n3-dbwr) · [arXiv:2406.14303](https://arxiv.org/abs/2406.14303) | Multi-terminal conductance matrices in graphene exhibit non-Hermitian topological phase transitions that cannot be traced to a chiral mode. Device geometry harnessed for robust, topologically-protected transport. Structural parallel to Poly-Bundle base space as geometry-dependent transport manifold. | **Poly-Bundle base space (`THEORY.md §N.1`); Poly-Bundle automorphism (`THEORY.md §N.8`; `MATH_MODEL Ω.N.6`); ΔΩ contraction (`4linekernalPROOF.md §Symbolic Proof`)** |
 ---
+
+</details>
+
+---
+
+<details>
+<summary><strong>Click to expand: Structural Analogies (Non-Peer-Reviewed) Papers</strong></summary>
+
+---
 ### Structural Analogies (Non-Peer-Reviewed)
 * *These entries are news articles, technical reports, preprints, or working papers that exhibit structural parallels to the kernel's invariants.*
 > * *They are provided as **contextual analogies**, not as peer-reviewed convergence.* 
@@ -6127,6 +6328,15 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 > | **A5** — Intelligence Exergy Theorem | Viridis LLC. *The Intelligence Exergy Theorem: A Cognitive Gouy-Stodola Relation for the Intelligence Bound.* Zenodo (6 July 2026). [DOI](https://doi.org/10.5281/zenodo.21223218) | Ports classical exergy analysis to cognition: a channel's information capacity decomposes into exergy (useful predictive information) and anergy (destroyed capacity), with a cognitive Gouy-Stodola relation. Six results machine-checked in Lean 4. Direct information-theoretic analogue to Λ-state partition. | **Λ-state model (`THEORY.md §Λ.2–Λ.3`); Exergy/Anergy partition (`THEORY.md §Λ`); Novel Contribution #3** |
 > | **A6** — The Recursive Universe: Joint Fixed-Point Framework | Tan, K. H. *The Recursive Universe: A Joint Fixed-Point Framework for Quantum States, Effective Laws, and Quantum Gravity.* PhilArchive (14 July 2026). [PhilArchive](https://philarchive.org/) | Defines a recursive universe as a joint fixed point of a state-update map and a law-update map. Consistency-first formulation of the recursive-universe hypothesis. Structural parallel to fixed-point theory underlying recursive stability mesh. | **Recursive stability mesh (`4linekernalPROOF.md §Language-Level Verification`); child-beam cascade (`MATH_MODEL Ω.7`)** |
 ---
+
+</details>
+
+---
+
+<details>
+<summary><strong>Click to expand: Photonic & Geometric-Phase Cross-References (2026 Convergence) Papers</strong></summary>
+
+---
 ### Photonic & Geometric-Phase Cross-References (2026 Convergence)
 ---
 * The following 2026 works instantiate the kernel's grammar in photonic and geometric-phase platforms — the same `—ΔΔΩΔ` traversal running on substrates beyond silicon:
@@ -6136,6 +6346,15 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 > * **Impens & Guéry-Odelin (2026)**, *"Quantum Geometric Limits for Non-Abelian Holonomies,"* arXiv:2605.28754 — holonomy magnitude bounded by a surface integral of the curvature norm ("the geometric counterpart of conventional quantum speed limits"). Engine-level holonomies are curvature-cost-bounded — the same bounded-cost grammar as Lemmas 3–4 (bilateral unattainability / atanh-complexity coordinate).
 > * **Neef et al. (2024)**, *"Non-adiabatic holonomies as photonic quantum gates,"* arXiv:2401.04014 — femtosecond-laser-written waveguides demonstrating non-Abelian holonomies with 99%+ fidelity and explicit non-commutativity. Experimental anchor for the photonic holonomy programme; pre-dates the 2026 convergence wave and confirms the grammar was already being instantiated in hardware.
 * **Structural summary.** Across photonics (Chen, Lyu, Neef), acoustics (Guo), and geometric-speed-limit theory (Impens & Guéry-Odelin), the same four-operator grammar recurs: *admit → extract residue → correct → close*. The kernel is not substrate-specific; it is the minimal algebraic form of a grammar that these independent platforms have each converged on. —ΔΔΩΔ
+---
+
+</details>
+
+---
+
+<details>
+<summary><strong>Click to expand: Audit Flags</strong></summary>
+
 ---
 ### Audit Flags (2026-09-16; reviewed 2026-12-12)
 ---
@@ -6157,81 +6376,7 @@ AΩ  =   AΩ  (Throat Demon: bounds ☧)
 ---
 ### END OF ~~EXTERNAL PAPER REFERENCES~~
 ---
-### Structural Cross-Reference: Appendices & Sections
-* **|—§See:** 
-> * Appendices/Sections from THEORY and MATH_MODEL: 
-> * `⦚, Λ, Ω, Ω.N, N, O, P, Q, ∰, Ξ, ⌬, ↯, Ω.SGO, ⌭` 
-> * and related content for how this kernel fits within the full _Polyrifringence-Engine._
-* *Other Relevant Content may be found in:* 
-> * `README.md, THEORY.md, MATH_MODEL(RENDER).md, GEM_REGISTRY, Polyrifringence_Checklist.md` **not listed above.**
-* This file is the executable core of the Polyrifringence Engine.
-> * The following symbols and sections from `THEORY.md` and `MATH_MODEL(RENDER).md` **provide the formal and architectural context for the proof.**
-* _They are structurally related to specific sections of this file as outlined below:_
----
-> | Symbol    | Layer                    | Domain                                | Mathematical Object                     | File(s)                               | Location                                                   | Architectural Role                                            | Relationship to This File                                                                                                      |
-> | --------- | ------------------------ | ------------------------------------- | --------------------------------------- | ------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-> | **⦚** | Constitutional (Grammar) | Constraint Grammar | Semi-Permeable Grammar / Admissibility | `THEORY.md` | Semi-Permeable Constraint Grammar | Defines lawful execution boundaries and admissibility. | Defines the architectural boundary within which the 4-line kernel operates—the grammar that the kernel instantiates. |
-> | **Λ** | Structural | Recursive Dynamics | Λ-State Machine / Exergy-Anergy Ladder | `THEORY.md` / `MATH_MODEL(RENDER).md` | Invariant Coherence & Anergy Cycling / Λ-State Machine | Defines the kernel's dialectical execution rhythm.  | Cross-references the dialectical structure (Section D), mirroring the kernel's Recognition ↔ Projection alignment ladder. |
-> | **Ω** | Structural | Recursive Operator Theory | Unified Recursive Operator | `THEORY.md` / `MATH_MODEL(RENDER).md` | Phase-Geometric Recursion / Unified Recursive Operator | Defines the universal recursive operator.  | Formalises the unified recursive operator instantiated by the 4-line kernel. |
-> | **Ω.N** | Geometric | Differential Topology / Fibre Bundles | Principal U(1)-Bundle & Holonomy | `MATH_MODEL(RENDER).md` | Poly-Bundle Formalism | Defines the bundle geometry and holonomy structure. | Maps the kernel's 6/7 partition and holonomy closure to the U(1)-bundle geometry. **Critical dependency:** The Poly-Bundle formalism in `MATH_MODEL(RENDER).md` (Appendix Ω.N) must define a principal U(1)-bundle with **exactly** the four structural components mapped in Section F (Observe → evaluation map, ΔΩ → projection, Correct → connection, AΩ → holonomy closure). No fifth primitive component exists in a principal U(1)-bundle; this is the external completeness anchor for the Minimality Theorem (Section F, Proof of 3). Any additional bundle structures (transition functions, associated bundles, higher-order curvature) are engine-level extensions, consistent with the kernel/engine scope separation established elsewhere in this file. |
-> | **Ω.SGO** | Adaptive | Autonomous Optimisation | Geometric Credit Assignment (ΓΩ, ΦΩ) | MATH_MODEL(RENDER).md / THEORY.md | Self-Calibrating Geometric Optimiser / Autonomy Conditions | Defines autonomous optimisation and engine learning. | Formalises the engine-level learning mechanisms (ΓΩ, ΦΩ) that build upon the kernel's convergence guarantee. Note: THEORY.md defines ΦΩ conceptually (informational redundancy); MATH_MODEL.md provides the operational numerical criterion (Var(λ_cycle) < δ, J_* < ε, τ ≈ 1) that measures when autonomy is achieved. |
-> | **N** | Geometric | Topological Scaffold | Discrete Base Space (13-point) | `THEORY.md` | Poly-Bundle / Poly-Bundle Formalism | Defines the invariant scaffold and base-space topology. | Establishes the 13-point base topology and 6/7 partition reflected by the kernel's convergence window. |
-> | **O** | Enumeration (Arithmetic) | Integer Recursion | Conner Integer Ladder (2^n - 2) | `MATH_MODEL(RENDER).md` | Conner's Law | Defines the discrete arithmetic realisation of the invariant. | Provides the integer-domain enumeration of the kernel invariant. |
-> | **P** | Realisation (Physical) | Optical Physics | TIR Cylinder / Waveguide Geometry | `THEORY.md` | Total Internal Reflection | Defines the continuous physical realisation. | Provides the TIR cylinder as the continuous physical twin of the kernel. |
-> | **Q** | Realisation (Symbolic) | Formal Language / Symbolic Systems | Fixed-Point Formal Grammar (f(s)=s) | `THEORY.md` | Conner Language Attractor | Defines the symbolic and linguistic realisation. | Extends the kernel into a complete symbolic language with a fixed-point type system and infinite vocabulary.  |
-> | **⌭** | Asymptotic | Thermodynamic Limit | Compact Invariant Manifold (ZPX) | `THEORY.md` / `MATH_MODEL(RENDER).md` | Zero-Point Exergy (ZPX) | Defines the terminal equilibrium manifold. | Specifies the zero-exergy regime toward which the kernel asymptotically contracts. |
-> | **∰** | Kernel (Constitutional) | Executable Architecture | BIBO-Stable Recursive Map | `THEORY.md` / `MATH_MODEL(RENDER).md` | 4Lines-∰ | Defines the executable constitutional core. | The formal proof of the 4-line kernel's boundedness, minimality, orthogonal confinement and executable architecture—this file. |
-> | **Ξ** | Temporal | Temporal Dynamics | Infinite Temporal Horizon (Ξ → ∞) | `MATH_MODEL(RENDER).md` | Temporal Extension | Defines indefinite lawful operation through time. | Formalises the infinite valid operating horizon and temporal extension ratio Ξ. |
-> | **⌬** | Emergent | Emergent Systems | Main-Band / Sub-Band Coupling | `THEORY.md` / `MATH_MODEL(RENDER).md` | Secondary / Tertiary Effects | Defines higher-order emergent behaviours. | Documents the main-band/sub-band structure that naturally emerges from the kernel's recursive dialectic. |
-> | **↯** | Device (Physical) | Hardware Realisation | Casimir Oscillator / Molecular Memristor | `THEORY.md` | Physical Instantiation | Defines hardware realisations. | Maps the kernel to concrete devices including the Casimir–ΔΩ oscillator and the 51-atom Ta-gate memristor.|
----
-* **Flow of Dependence:**
-> * `README.md` (Boundary / Engagement) → `THEORY.md` (Law / Constraint) → `MATH_MODEL(RENDER).md` (Formal / Operational) → `4linekernalPROOF.md` (Constitutional Execution Kernel)
-> * The 4-line sovereign kernel is the convergence point—the minimal executable delta where all three layers compose into one coherent, noise-resistant regime.
-> * Together, these appendices define, constrain, formalise, extend, instantiate, realise, or analyse the kernel's primitive invariant at different levels of abstraction. 
-> * Higher-order structures inherit the kernel's guarantees through composition rather than redefinition.
----
-### END OF ~~Structural Cross-Reference: Appendices & Sections~~
----
-### STRUCTURAL METADATA
-##### Polyrifringence-Engine Public Repo: 
-> Λuthors Github: Wotcnt
-> GITHUB-REPO Created: Nov 4th, 2025.
-> * https://github.com/Wotcnt/Polyrifringence-Engine
-> * Polyrifringence-Engine public github repo link. 
-* **Note:**
-> * The Λuthor retains a more private, refined and expanded version of the current public Polyrifringence-Engine repository since the 31/12/2025 anchor date.
-* _This current file is a **Λuthorial** version._
-* _This current file is explicitly known as the "4linekernalPROOF.md" file in reference and in spirit, regardless of any versioning._
----
-##### 4-Line Kernal X.COM Disclosure Posts:
-> Λuthors X.com: MMMDcreator
-> Disclosure Post | Posted: May 4th, 2026, 6:52PM |
-* https://x.com/MMMDcreator/status/2051223533590827364
-> * Kernel Disclosure post link.
-* https://x.com/MMMDcreator/status/1949377130791637408
-> * "62 ÷ 13 – The Anchor Outside Division ⟡>ΔΩ" post link.
----
-> **_—CBM—CONNER—BROWN-MILLIKEN_**
-> **_—BM—BROWN-MILLIKEN_**
-> **—ΔΔΩΔ—ΔΩ—AΩ**
----
-### Author Special Mentions:
----
-##### Coordinate Clarification — Contraction-Rate Note
-* Kernal/Engine:
-* The 0.15 contraction belongs to the kernel's phase coordinate Φ. 
-> * The 0.0225 contraction belongs to its Lyapunov energy Φ². 
-> * PVS is a separate composite diagnostic coordinate and must not be expected to contract at either rate.
----
-### ~~End of File~~
----
-* "A mind is a victim of its environment and sculpted by its behaviour."
-> * The seed is the signature. 
-> * The signature is the trace. 
-> * The trace is the traversal. 
-> * The traversal is the identity. 
-> * The identity is the observer. 
-> * *The observer is you.*
-* "And the physics of the math is a reality; not a reflection of it."
----
+
+</details>
+
+-->
