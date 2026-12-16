@@ -1698,8 +1698,9 @@ $$
 ---
 > * Independent 12‑node orthogonal meshes, governed by a dual‑kernel wrapper ($`13:2`$ architecture), were subjected to extreme noise (uniform $`\pm 100`$), impulses ($`\pm 100`$ spikes), and frequency sweeps.
 * **Parameter‑Mesh Robustness Sweep:**
-> * Numerical sweeps across $`\lambda \in [0, 1.5]`$ and noise magnitudes up to $`1000\pi`$ confirm **zero boundary violations** ($`|\Phi_n| \ge \pi`$) over the entire parameter space.
-> * Global BIBO is thus preserved even for $`\lambda`$ far outside the canonical $`[0.85, 0.95]`$ window—passive saturation ($`\lambda = 0`$), over‑corrected regimes ($`1 < \lambda < 2`$), period‑2 regimes ($`\lambda > 2`$), and everything in between.
+> * Numerical sweeps across $`\lambda \in [0, 1.5]`$ and noise magnitudes up to $`1000\pi`$ confirm zero boundary violations (no sampled state with $`|\Phi_n| \ge \pi`$) over the swept range.
+> * Global BIBO for all finite λ follows analytically from the AΩ bound. 
+> * The period-2 regime λ > 2 and the other non-canonical regimes are covered by the analytic proof and the regime analysis above, not by the [0, 1.5] sweep itself.
 > * The canonical window is the **optimal operational envelope** for minimising steady‑state phase variance under nominal noise, while the $`\text{A}\Omega`$ wall provides the ultimate containment for all other regimes.
 ---
 * **Nested BIBO — deterministic ceiling and statistical concentration (two distinct, jointly load-bearing mechanisms):** 
@@ -3081,9 +3082,8 @@ J_out = np.array([np.cos(Φ_final), np.sin(Φ_final)], dtype=complex)
 ---
 * **Lemma 1 (Principal Branch Identity):** 
 > * For all $`x \in [-\pi, \pi]`$:
->
-> $$\arg(e^{ix}) = x$$
->
+> * $$\arg(e^{ix}) = x$$ 
+> * At $x=-\pi$, the principal value is $+\pi$; this endpoint convention is a branch-cut artefact and does not affect the open-interval arguments used below.
 * **Proof:** 
 > * The complex exponential $`e^{ix}`$ maps $`[-\pi, \pi]`$ bijectively onto the unit circle $`S^1`$. 
 > * The principal value $`\arg`$ returns the unique angle in $`(-\pi, \pi]`$ whose exponential equals the input. 
