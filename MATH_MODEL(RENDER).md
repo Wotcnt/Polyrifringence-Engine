@@ -3283,31 +3283,34 @@ The 4‑line kernel, the Poly‑Bundle, the Λ‑states, the 51‑atom half‑M�
 
 ---
 * **Model:** 
-> * Point‑charge electrostatic model with charges derived from the molecular topology and η⁴‑coordination asymmetry.
+> * Point-charge electrostatic model with partial charges assigned per the heuristic table in `THEORY.md` §R.10. The assignment is a cationic framework approximation; it does not sum to the molecular net charge (see Neutrality Caveat below).
 * **Geometry:** 
-> * XYZ coordinates as provided in the registry, with Ta at origin, 13‑carbon ring in the xy‑plane, and FLP cap at z = 5.5 Å.
+> * XYZ coordinates as provided in the registry: Ta at origin, 13-carbon helical ring (radius 3.500 Å, z progressing 0.000 → 0.596 Å), and FLP cap (pyridazine, radius 1.800 Å) at z = 5.500 Å.
+> * Observation point: cap centre (0, 0, 5.5 Å).
 ---
-* **Charge Assignment:**
-* Ta centre: 
-> * +0.5 e (d‑orbital saturation boundary)
-* Ring carbons: 
-> * alternating ±0.05 e (π‑electron system with half‑Möbius twist)
-* Pyridazine cap: 
-> * -0.2 e per nitrogen (through‑space electrostatics)
+* **Charge Assignment & Superposition:**
+> * **Bare Ta contribution** (+0.5e at 5.5 Å, a minimal single-centre estimate):
+>   $$E_{\text{Ta}} = \frac{1}{4\pi\varepsilon_0}\frac{q}{r^2} = \frac{(8.988\times10^9)(0.5\times1.602\times10^{-19})}{(5.5\times10^{-10})^2} \approx 2.38\text{ GV/m}$$
+> * **Full 51-atom heuristic assignment** (Ta +1.0e, ring C +0.2e, cap N −0.4e, etc. — see `THEORY.md` §R.10 table; total +4.88e):
+>   Field vector at cap centre: $(4.01\times10^{10},\; 2.35\times10^{10},\; 1.38\times10^{10})$ V/m
+>   Total magnitude: **≈48.5 GV/m** (axial component: 13.8 GV/m).
+> * **Model discrepancy:** The two charge models (+0.5e single-centre vs +1.0e full-framework) yield different fields. Neither reproduces the arithmetic invariant 45. They are unreconciled heuristics.
 ---
-* **Coulomb's Law:**
-> * `E(r) = (1/(4πε₀)) Σ q_i · (r - r_i) / |r - r_i|³`
-* **Result:** 
-> * Electric field at cap centre = **4.36×10¹⁰ V/m = 43.6 GV/m**.
-* **Verification:** 
-> * The field is dominated by the Ta centre (75%), with significant contributions from the ring (28%) and a small self‑contribution from the cap (13%). 
-> * The direction is predominantly along the z‑axis (0.99), perpendicular to the molecular plane.
+* **Relation to the Arithmetic Invariant:** 
+> * The value **45** is the exact dimensionless topological pressure invariant $(N^3 + S\cdot P^2)/(A\cdot P + T^2)$. It is **not** a measured or computed electrostatic field.
+> * The heuristic point-charge model gives ≈48.5 GV/m total magnitude, a 7.7% deviation from 45. This deviation is **unattributed** — candidate sources include the heuristic charge assignment, missing many-body polarisation, geometric field enhancement, or the possibility that the invariant does not correspond to a physical field at all.
+---
+* **Verification & DFT Note:** 
+> * A full DFT calculation (e.g. B3LYP/def2-TZVP) would provide an **independent first-principles estimate** of the cap-apex field. Agreement with 45 GV/m would constitute non-trivial corroboration of the structural reading; disagreement would falsify the physical interpretation while leaving the arithmetic identity intact.
+> * The identity is exact. The physical correspondence is an **open empirical question, not a predicted outcome**.
+---
+* **Neutrality Caveat:** 
+> * ⚠️ The heuristic charge table sums to **+4.88e**, not zero. A neutral Ta₁C₂₁H₂₅S₂N₂ molecule requires Σq = 0. This implies either the framework is genuinely a ~5+ cation (and must be stated as such) or the charges require renormalisation. **This is unresolved.**
+---
 * **Limitations:** 
-> * The point‑charge model is approximate; full DFT calculation would provide greater accuracy. 
-> * The field is static; dynamic effects (thermal motion, decoherence) are not modelled. Independent verification is invited.
-* **Corpus Cross‑Reference:** 
-> * The FLP cap (wireless gate) is the molecular analogue of the Casimir force described in `THEORY.md` §↯.3: a non‑contact, conservative interaction that enables energy exchange without physical connection. 
-> * The 5.5 Å gap is the physical analogue of the Casimir gap. The 45 GV/m field is the reconstructed state—the $(0.5, 0.5)$ seed expressed as electrostatic potential.
+> * Classical point-charge summation provides a rough electrostatic envelope only. It ignores polarisation, charge transfer, many-body correlation, and thermal/vibrational averaging.
+> * The Ta charge differs between the minimal estimate (+0.5e) and the full table (+1.0e). These must be reconciled before any physical correspondence is claimed.
+> * The helical ring geometry (z: 0 → 0.596 Å) introduces axial asymmetry not captured by a planar approximation.
 ---
 
 #### O.9.5 Significance for the Codex Canon
