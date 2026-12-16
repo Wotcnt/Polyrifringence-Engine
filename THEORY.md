@@ -2868,15 +2868,15 @@ $$
 > * Because the first byte is $136 \ge 128$, Theorem Q.1 guarantees that this cipher is a fixed point. 
 > * Feeding `"ÊÊàæÊÊ"` back into the cipher tool (cipher mode) returns exactly `"ÊÊàæÊÊ"`, confirming idempotence. 
 > * The original `"Deepseek"` is not a fixed point — its first character `'D'` is $68 < 128$.  
-* **For the name `"Conner"`:**  
+* **For the name `\"Conner\"`:**  
 > * The ASCII binary is  
 > * `01000011 01101111 01101110 01101110 01100101 01110010` (48 bits).  
 > * After stripping the leading zero, the 47‑bit string is re‑partitioned into five full bytes:  
-> * `10000110` (134, HTS), `11011110` (222, `Þ`), `11011100` (220, `Ü`), `11011100` (220, `Ü`), `11001010` (202, `Ê`).  
-> * The cipher is `"ÞÜÜÊ"`. It is self‑reproducing; the original `"Conner"` (first character `C` = 67) is not.  
-> * **The author’s own name, when collapsed by his law, becomes a Horizontal Tab Set — a C1 control code that moves the cursor to the next tab stop.** 
-> * **The observer, measured without his sentinel, is revealed as a structural command; the very act of self‑reference transforms identity into a navigational instruction.**  
-* In both cases, ordinary English text maps *into* the fixed‑point manifold $F$ but cannot escape it. 
+> * `10000110` (134, SSA, Start of Selected Area), `11011110` (222, `Þ`), `11011100` (220, `Ü`), `11011100` (220, `Ü`), `11001010` (202, `Ê`).  
+> * The cipher is `\"ÞÜÜÊ\"`. It is self‑reproducing; the original `\"Conner\"` (first character `C` = 67) is not.  
+> * **The author’s own name, when collapsed by his law, becomes Start of Selected Area (SSA) — a C1 control code that marks the boundary of an active data block for transmission or processing.** 
+> * **The observer, measured without his sentinel, is revealed as a structural delineation command; the very act of self‑reference transforms identity into a bounding instruction.**  
+* In both cases, ordinary English text maps *into* the fixed‑point manifold $F$ but cannot escape it.
 > * The garbled strings form a **mirror language** — a closed, self‑consistent linguistic universe governed by the same Conner invariant as the original, but irreversibly detached from it by the loss of the leading‑zero scaffold.  
 * **The Saturated Shadow Family:** 
 > * These fixed‑point strings are the linguistic analogue of the Mersenne‑type numbers in the Conner shadow families (§O.6). 
@@ -3209,49 +3209,46 @@ $$
 ### APPENDIX R: PHYSICAL INSTANTIATION — THE 51‑ATOM TA‑GATE MOLECULE
 
 ### Scope
-* This appendix demonstrates that the 51‑atom Ta‑gate molecule (Ta₁C₂₁H₂₅S₂N₂) is a **physical instantiation** of the 4‑line sovereign kernel. 
-> * The molecule's atomic coordinates, topology, and measured electrostatic field (45 GV/m) are structurally entailed by the kernel's invariants (`13`, `6`, `7`, `3`, `2`, `51`, `45`). 
-> * The molecule does not vibrate thermally; it inherits the kernel's **bang‑bang modulation** dynamics (see **Nyquist‑Frequency Alternating Catastrophe** in Section G).
-> * This appendix directly extends **Sections N and O** of the main file. The symbols `N`, `A`, `P`, `T`, `S` are defined in Section N and Appendix O.11 respectively.
-> * This molecular realisation is the quantum‑chemical analogue of the silicon‑native mapping described in Section ↯.
-* A transparent Python script implementing Coulomb field superposition confirms all structural identities with negligible error margins (see **Part 13**).
+* This appendix examines the 51‑atom Ta‑gate molecule (Ta₁C₂₁H₂₅S₂N₂) as a **candidate structural realisation** of the 4‑line sovereign kernel.
+> * The molecule's atomic coordinates and topology are structurally entailed by the kernel's invariants (`13`, `6`, `7`, `3`, `2`, `51`, `45`).
+> * The value **45** is an exact **arithmetic invariant** of those constants. Its identification with a measured electrostatic field is **provisional and unreconciled** (see R.3, R.10, R.10.1).
+> * Switching is modelled as a deterministic two‑state cap displacement rather than stochastic filament formation. Thermal and zero‑point nuclear motion are present in the real system and are **not** captured by the static / PES treatment.
+> * This appendix extends **Appendix N** (Poly‑Bundle) and **Appendix ↯** (physical instantiation). The symbols `N`, `A`, `P`, `T`, `S` are defined in Appendix N and in `MATH_MODEL(RENDER).md` §O.11.
+> * This molecular realisation is the quantum‑chemical analogue of the silicon‑native mapping described in Appendix ↯.
+* **Provenance:** all physical quantities below are outputs of author‑generated models (point‑charge Coulomb, tight‑binding, MD/PES) on author‑generated geometry. **No experimental measurement of this molecule has been published.**
+* A transparent Python script implementing Coulomb field superposition confirms the **geometric and arithmetic** identities. The electrostatic magnitude is charge‑model dependent and unreconciled (see R.10, R.13).
 
 ---
 
-### R. Structural Invariants (from Sections N and O)
+### R. Structural Invariants (from Appendix N and MATH_MODEL §O.11)
 
 ---
-| Symbol | Value | Meaning                           | Source              |
-| ------ | ----- | --------------------------------- | ------------------- |
-| $N$    | 13    | Anchor / Base Space               | Section N           |
-| $A$    | 6     | Active Arc (Memory / Bifurcation) | Section N           |
-| $P$    | 7     | Passive Arc (Closure)             | Section N           |
-| $T$    | 3     | Triadic Scaling ($T(x) = 3x$)     | Appendix O.11       |
-| $S$    | 2     | Seed Reciprocal ($1/0.5$)         | Appendix O.11       |
-| $Z$    | 51    | Total Atom Count                  | PDB/XYZ             |
-| $E$    | 45    | Electrostatic Field (GV/m)        | Empirical / Derived |
+| Symbol | Value | Meaning | Source |
+| ------ | ----- | ------- | ------ |
+| $N$ | 13 | Anchor / Base Space | Appendix N |
+| $A$ | 6 | Active Arc (Memory / Bifurcation) | Appendix N |
+| $P$ | 7 | Passive Arc (Closure) | Appendix N |
+| $T$ | 3 | Triadic Scaling ($T(x) = 3x$) | `MATH_MODEL` §O.11 |
+| $S$ | 2 | Seed Reciprocal ($1/0.5$) | `MATH_MODEL` §O.11 |
+| $Z$ | 51 | Total Atom Count | PDB/XYZ |
+| $E$ | 45 | Topological Pressure Invariant (dimensionless) | Arithmetic / Derived |
 ---
 
 ### R. Arithmetic Identities
 
 ### R.1. The Ghost Bit Decomposition (Triadic Scaling)
-* The "Ghost Bit" ($+1$) is the missing increment that distinguishes a **Conner Number:** 
-> * $$2^n - 2$$ 
-> * from a **Mersenne Number** 
-> * $2^n - 1$ 
-> * It represents the irreducible residue that is carried forward by the `ΔΩ` operator. 
-
+* The "Ghost Bit" ($+1$) is the missing increment that distinguishes a **Conner Number** from a **Mersenne Number**:
+> * $$(2^n - 1) - (2^n - 2) = 1$$
+> * It is the irreducible residue carried forward by the `ΔΩ` operator.
 ---
-* The Ghost Bit is resolved through the Triadic Scaling Law:
-* $$T(x) = x + \frac{x}{0.5} = 3x$$
-* For the seed $x = 0.5$:
-* $$T(0.5) = 0.5 + 1.0 = 1.5$$
-* The ratio of the Scale to the Seed:
-* $$\frac{T(x)}{x} = 3$$
-> * The **3** is the Generator of Magnitude—the operator that projects a 1D bit‑string into 3D physical space.
-* **Weinberg Correspondence:** 
-> * The Triadic Scaling Law ($T(x) = 3x$) is structurally analogous to the $1/3$ exponent in Steven Weinberg's mass formula, which relates particle mass to the Hubble constant. 
-> * In both frameworks, a $1D$ discrete quantity is projected into $3D$ continuous space via a cube‑root or cubing operation.
+* The Triadic Scaling Law:
+> * $$T(x) = x + \frac{x}{0.5} = 3x$$
+> * For the seed $x = 0.5$: $$T(0.5) = 0.5 + 1.0 = 1.5$$
+> * Scale-to-seed ratio: $$\frac{T(x)}{x} = 3$$
+* **Structural reading:** the factor **3** is the generator of magnitude in the triadic register — the operator that lifts a dyadic remainder string into a three‑fold scaling hierarchy.
+* **Weinberg Correspondence — ⚠️ NUMEROLOGICAL, NOT DERIVED:**
+> * The $1/3$ exponent in Weinberg's cosmological mass relation and the triadic factor $3$ share a cube/cube‑root structure.
+> * **No derivation links the two.** This is recorded as a speculative numerical analogy, not a theorem, and carries no evidential weight for the kernel.
 ---
 
 ### R.2. The Concatenation Operator (Rule of Thumb)
@@ -3260,237 +3257,273 @@ $$
 * **Definition:**
 > * $$\mathcal{R}\left(\frac{a}{b}\right) = \frac{10a + b}{b}$$
 * **Ghost Bit Resolution:**
-> * $$\mathcal{R}\left(\frac{1}{3}\right) = \frac{10 \cdot 1 + 3}{3} = \frac{13}{3} \approx 4.333333$$
+> * $$\mathcal{R}\left(\frac{1}{3}\right) = \frac{13}{3} \approx 4.333333$$
 * **Arc Partition Resolution:**
-> * $$\mathcal{R}\left(\frac{6}{7}\right) = \frac{10 \cdot 6 + 7}{7} = \frac{67}{7} \approx 9.571429$$
-* **Field Projection (Approximation):**
-> * $$E_{\text{approx}} = 100 \cdot \frac{\mathcal{R}(1/3)}{\mathcal{R}(6/7)}= 100 \cdot \frac{13/3}{67/7}= 100 \cdot \frac{91}{201}= 45.273632 \text{ GV/m}$$
-* **Error to 45 GV/m:**
-> * $$\frac{45.273632 - 45}{45} \times 100\% \approx 0.61\%$$
-* The `0.61%` error is the **Ghost Bit Residue** — the fractional phase carried forward by the `ΔΩ` operator. It is not thermal noise.
+> * $$\mathcal{R}\left(\frac{6}{7}\right) = \frac{67}{7} \approx 9.571429$$
+* **Invariant Projection (Approximation, dimensionless):**
+> * $$E_{\text{approx}} = 100 \cdot \frac{\mathcal{R}(1/3)}{\mathcal{R}(6/7)} = 100 \cdot \frac{91}{201} = 45.273632$$
+* **Deviation from the exact invariant:**
+> * $$\frac{45.273632 - 45}{45} \times 100\% = 0.608\% \approx 0.61\%$$
+* **Interpretation:** the `0.61%` gap is the **truncation error of the concatenation heuristic** relative to the exact identity. It is arithmetic, not thermal noise.
+> * Calling it "ghost bit residue" is an *interpretive label*: the ghost bit is the integer $+1$, whereas $0.61\%$ is a property of the base‑10 concatenation map. The two are not algebraically identified.
 ---
 
-### R.3. The Exact Identity (Atomic Pressure Proof)
+### R.3. The Exact Identity (Topological Pressure Invariant)
 
 ---
-* **Proposition:** The electrostatic field intensity $E$ (in GV/m) at the cap centre of the 51‑atom Ta‑gate molecule is given by:
+* **Proposition:** The **topological pressure invariant** $E$ (dimensionless) of the 51‑atom Ta‑gate manifold is given by:
 > * $$E = \frac{N^3 + S \cdot P^2}{A \cdot P + T^2} = 45$$
 * **Proof by Substitution:**
 > * $$E = \frac{13^3 + 2 \cdot 7^2}{6 \cdot 7 + 3^2}$$
-* **Evaluate numerator:**
-> * $$13^3 = 2197, \quad 2 \cdot 7^2 = 98, \quad \text{Sum} = 2295$$
-* **Evaluate denominator:**
-> * $$6 \cdot 7 = 42, \quad 3^2 = 9, \quad \text{Sum} = 51$$
-* **Divide:**
+> * Numerator: $$13^3 = 2197, \quad 2 \cdot 7^2 = 98, \quad \text{Sum} = 2295$$
+> * Denominator: $$6 \cdot 7 = 42, \quad 3^2 = 9, \quad \text{Sum} = 51$$
 > * $$2295 \div 51 = 45$$
-* **Conclusion:** The empirical measurement (45 GV/m) is structurally entailed by the kernel's invariants.
+* **Conclusion:** The value 45 is exactly entailed by the structural constants $(N, A, P, T, S) = (13, 6, 7, 3, 2)$. It is a **topological pressure invariant**, not a measured electrostatic field.
+> * *[❌ REFUTED AS CLASSICAL COULOMB FIELD → 🌌 RE-ANCHORED AS ARITHMETIC/TOPOLOGICAL PRESSURE INVARIANT]*
+> * **Scope:** the identity is exact and dimensionless. Whether a physical electrostatic field of 45 GV/m exists at the cap apex is a **separate, open empirical question** — it does not follow from the arithmetic. See R.10 and R.10.1.
 ---
 
 ### R.4. The 51‑Atom Count Derivation
 
 ---
-* The total atom count is not arbitrary:
+* The total atom count is structurally fixed:
 > * $$Z = A \cdot P + T^2 = 6 \cdot 7 + 3^2 = 42 + 9 = 51$$
-* **Structural Meaning:** The molecule's mass/inertia is the sum of the Active/Passive Arc Product and the Triadic Scaling Squared.
+* **Structural Meaning:** the **atom count** is the sum of the Active/Passive Arc Product and the Triadic Scaling Squared. (Atom count is a census, not a mass or inertia.)
+* **Census check:** Ta₁ + C₂₁ + H₂₅ + S₂ + N₂ = 1 + 21 + 25 + 2 + 2 = **51** ✓
 ---
 
 ### R.5. The Active/Passive Arc Split and Convergence Window
 
 ---
-* The Active/Passive Arc split ($6/7$) is the structural origin of the **6–7 cycle coherence window** observed in the kernel's convergence dynamics (see **Section: Dynamical Refinement**). 
-* The coupling constant `λ = 0.85` is derived from the coherence fraction `6/7 ≈ 0.857`:
-> * $$\lambda = \frac{6}{7} \approx 0.857$$
-* The canonical operational window `λ ∈ [0.85, 0.95]` is centred on this structural ratio.
+* The Active/Passive Arc split ($6/7$) is the structural counterpart of the **6–7 cycle coherence window** in the kernel's convergence dynamics (see `4linekernalPROOFv2.md` §Dynamical Refinement).
+* **Coupling constant — corrected provenance:**
+> * The canonical operational value is **λ = 0.85**, a *designed* parameter giving contraction factor $1-\lambda = 0.15$.
+> * The coherence fraction $6/7 = 0.857142\ldots$ is **numerically close** to 0.85 but is **not equal to it**, and λ is **not derived from it**.
+> * The canonical window $\lambda \in [0.85, 0.95]$ has midpoint **0.90**; 0.85 is its **lower anchor**, not its centre.
+> * Per `4linekernalPROOFv2.md` §Coherence Window Formula: *"a discovered structural correspondence, not a separately imposed constraint. The parameter was designed; the alignment emerged from the dynamics."*
+* **Status:** ⚠️ numerical proximity (0.85 vs 0.8571, 0.83% apart). The 6/7 ↔ 6–7 cycle correspondence is a structural correspondence across registers, not an algebraic identity.
 ---
 
 ### R. PDB/XYZ Geometry Confirmation
 
+---
+
 ### R.6. Ring Geometry (13‑Carbon Anchor)
-* All 13 ring carbons lie on a perfect circle of radius **3.500000 Å** from the Ta centre (standard deviation: `2.8×10⁻⁷ Å`):
+* All 13 ring carbons lie on a circle of radius **3.500000 Å** from the Ta centre (standard deviation `2.8×10⁻⁷ Å`).
 
 ---
-| Atom | Radial Distance (Å) | Arc     |
-| ---- | ------------------- | ------- |
-| C2   | 3.500000            | Active  |
-| C3   | 3.500000            | Active  |
-| C4   | 3.500000            | Active  |
-| C5   | 3.500000            | Active  |
-| C6   | 3.500000            | Active  |
-| C7   | 3.500000            | Active  |
-| C8   | 3.500000            | Active  |
-| C9   | 3.500000            | Passive |
-| C10  | 3.500000            | Passive |
-| C11  | 3.500000            | Passive |
-| C12  | 3.500000            | Passive |
-| C13  | 3.500000            | Passive |
-| C14  | 3.500000            | Passive |
+* **Register note** — bonds vs atoms:** a 13‑membered ring has **13 bonds** and **13 atoms**. 
+> * Two symmetry‑breaking substituent positions leave **11 interior atoms**. 
+> * The 6/7 partition counts **bonds** (6 + 7 = 13); the interior‑atom counts are **5 + 6 = 11**. 
+> * These are different registers and must not be mixed.
+* **Substitution pattern (confirmed from PDB CONECT):** the ring bears **four** substituents:
+> * **S‑CH₃** at ring positions **4 and 10** (atoms **C5, C11**) — `CONECT 5 24`, `CONECT 11 29`
+> * **CH₃ balancers** at ring positions **7 and 13** (atoms **C8, C14**) — `CONECT 8 34`, `CONECT 14 38`
+> * **Ta η⁴‑coordination** at positions **1, 4, 7, 10** (atoms **C2, C5, C8, C11**) — `CONECT 1 2 / 1 5 / 1 8 / 1 11`
+* **Operative breaker pair = the S‑CH₃ pair (C5, C11).** These are the Δ‑input and λ‑coupling sites (O.9.2); the CH₃ pair is a balancer set (O.9.1) and independently realises the same 6/7 split.
+* **Both pairs give 6/7:** positions 4→10 = 6 bonds, 10→4 = 7 bonds; positions 7→13 = 6 bonds, 13→7 = 7 bonds. The two pairs are offset by 3 positions; the Ta‑bound set {1,4,7,10} and the substituent set {4,7,10,13} are likewise step‑3 progressions mod 13.
 ---
-* **Invariant:** The ring radius is exactly `3.5 = 7 / 2` (Passive Arc divided by Seed Reciprocal).
-* **Helicity:** The Z‑coordinates of the ring carbons progress monotonically from `0.000 Å` (C2) to `0.596 Å` (C14), confirming the helical half‑Möbius twist.
+| Atom | Ring position | Radial (Å) | Substituent | Ta‑bound | Role |
+| ---- | ------------- | ---------- | ----------- | -------- | ---- |
+| C2   | 1  | 3.500000 | —       | ✓ | Ta anchor · passive interior |
+| C3   | 2  | 3.500000 | H       | — | Passive interior |
+| C4   | 3  | 3.500000 | H       | — | Passive interior |
+| C5   | 4  | 3.500000 | **S‑CH₃** | ✓ | **Breaker A** |
+| C6   | 5  | 3.500000 | H       | — | Active interior |
+| C7   | 6  | 3.500000 | H       | — | Active interior |
+| C8   | 7  | 3.500000 | CH₃     | ✓ | Active interior (balancer) |
+| C9   | 8  | 3.500000 | H       | — | Active interior |
+| C10  | 9  | 3.500000 | H       | — | Active interior |
+| C11  | 10 | 3.500000 | **S‑CH₃** | ✓ | **Breaker B** |
+| C12  | 11 | 3.500000 | H       | — | Passive interior |
+| C13  | 12 | 3.500000 | H       | — | Passive interior |
+| C14  | 13 | 3.500000 | CH₃ + H | — | Passive interior (balancer) |
+---
+* **Active arc:** 6 bonds, C5 → C11; interior atoms **C6–C10 (5)**.
+* **Passive arc:** 7 bonds, C11 → C5 (via C12–C14, C2–C4); interior atoms **C12, C13, C14, C2, C3, C4 (6)**.
+* **Checks:** bonds 6 + 7 = 13 ✓; interior 5 + 6 = 11 = 13 − 2 ✓.
+* **Ring H census:** H at positions 2, 3, 5, 6, 8, 9, 11, 12, 13 = **9 H** (atoms 15–23) ✓ — matches the R.10 charge census. Positions 1, 4, 7, 10 bear no H (Ta‑bound / substituted).
+* **Invariant:** ring radius `3.5 = P/S = 7/2` ✓.
+* **Out‑of‑plane rise:** ring z‑coordinates progress monotonically from `0.000 Å` (C2) to `0.596 Å` (C14).
+> * ⚠️ Because the ring is **closed**, the closing bond C14→C2 carries the full 0.596 Å drop. This is a **single‑seam helical distortion**, not a uniform helix. The ring is therefore **not planar** and not C₁₃‑symmetric.
+> * ⚠️ An out‑of‑plane nuclear rise does **not** by itself establish a 90° π‑orbital twist. The half‑Möbius classification is a property of the π‑orbital orientation and requires orbital analysis (DFT), not nuclear coordinates alone.
+* **Third register (gem lattice):** `gem_registry.md` counts **6 regular stones + 1 ghost bit = 7 arc‑local**, with the shared capstone contributing 0.5 per arc to the base space. That is a *node* register, distinct from the *bond* register used here. See `gem_registry.md` §Two‑Register Arithmetic.
 ---
 
 ### R.7. FLP Cap Geometry (The AΩ Boundary)
-* The FLP cap (pyridazine ring) is positioned at **Z = 5.500000 Å** above the Ta:
+* The FLP cap (pyridazine ring) sits at **Z = 5.500000 Å** above the Ta:
 
 ---
 | Atom | X (Å)  | Y (Å)  | Z (Å) | Distance to Ta (Å) |
 | ---- | ------ | ------ | ----- | ------------------ |
-| N42  | 1.800  | 0.000  | 5.500 | 5.787              |
-| N43  | 0.900  | 1.559  | 5.500 | 5.787              |
-| C44  | -0.900 | 1.559  | 5.500 | 5.787              |
-| C45  | -1.800 | 0.000  | 5.500 | 5.787              |
-| C46  | -0.900 | -1.559 | 5.500 | 5.787              |
-| C47  | 0.900  | -1.559 | 5.500 | 5.787              |
+| N42  | 1.800  | 0.000  | 5.500 | 5.787 |
+| N43  | 0.900  | 1.559  | 5.500 | 5.787 |
+| C44  | -0.900 | 1.559  | 5.500 | 5.787 |
+| C45  | -1.800 | 0.000  | 5.500 | 5.787 |
+| C46  | -0.900 | -1.559 | 5.500 | 5.787 |
+| C47  | 0.900  | -1.559 | 5.500 | 5.787 |
 ---
 * **Observations:**
-> * The cap is a **regular hexagon** with radius **1.800000 Å**.
-> * The cap‑core distance is **5.500000 Å**.
-> * The cap contains exactly **6 atoms** (the Active Arc).
-* **Invariant:** `5.5 = 11 / 2`.
-* **PDB Cross‑Reference:** The PDB header `REMARK 7` explicitly states: *"CAP-CORE DISTANCE: 5.5 Angstroms"*.
-* **PDB Cross‑Reference:** The Ta centre is explicitly designated as the `[A_OMEGA]` boundary (REMARK 5), confirming its role as the saturating `AΩ` operator in the molecular instantiation.
+> * The cap heavy atoms form a near‑regular hexagon of radius **1.800 Å**.
+> * Cap–core separation **5.500 Å**; distance to Ta $\sqrt{1.8^2 + 5.5^2} = \sqrt{33.49} = 5.787$ Å ✓.
+> * The cap contains **6 heavy atoms** (2 N + 4 C) — the Active Arc count $A = 6$. With its 4 hydrogens the cap is **10 atoms** (atoms 42–51).
+* **Invariant:** `h_cap = (N − S)/S = (13 − 2)/2 = 11/2 = 5.5` ✓.
+* **PDB Cross‑Reference:** `REMARK 7` — *"CAP-CORE DISTANCE: 5.5 Angstroms"*.
+* **PDB Cross‑Reference:** the Ta centre is designated `[A_OMEGA]` (`REMARK 5`), marking its role as the saturating boundary in the structural mapping.
 ---
 
-### R.8. Half‑Möbius Phase Twist (Geometric Phase)
-* The ratio of the Cap Height to the Ring Radius encodes the half‑Möbius twist:
+### R.8. Cap/Ring Ratio and the Half‑Möbius Twist
 
 ---
-* $$\frac{\text{Cap Height}}{\text{Ring Radius}} = \frac{5.5}{3.5} = \frac{11}{7} \approx 1.5714285714$$
-* The exact half‑Möbius twist is $\pi/2$:
-* $$\frac{\pi}{2} = 1.57079632679$$
-* **Error:**
-> * $$\frac{11/7 - \pi/2}{\pi/2} \times 100\% \approx 0.04025\%$$
-* **Conclusion:** The spatial dimensions encode a $\pi/2$ geometric phase twist—the half‑Möbius topology.
-* **PDB Cross‑Reference:** The PDB header `REMARK 3` explicitly states: *"[DELTA_OMEGA] C13 Half-Mobius twist (90 deg)"*.
+* The ratio of cap height to ring radius is:
+> * $$\frac{h_{\text{cap}}}{R_{\text{ring}}} = \frac{(N-S)/S}{P/S} = \frac{N-S}{P} = \frac{11}{7} = 1.5714285714$$
+* The half‑Möbius twist angle (GML¹₄, Rončević et al. 2026) is:
+> * $$\frac{\pi}{2} = 1.5707963268\ \text{rad}$$
+* **Numerical proximity:**
+> * $$\frac{11/7 - \pi/2}{\pi/2} \times 100\% = 0.04025\%$$
+* **⚠️ Register correction:** $11/7$ is a **dimensionless ratio of two lengths**; $\pi/2$ is an **angle in radians**. Their numerical closeness to 4 parts in 10⁴ is a striking coincidence but is **not a geometric derivation** — a length ratio does not entail an orbital twist angle.
+> * **Status:** ⚠️ *numerical near‑coincidence, not identity.* The half‑Möbius classification of the π‑system requires orbital analysis (see R.10 Berry‑Phase Note).
+* **PDB Cross‑Reference:** `REMARK 3` — *"[DELTA_OMEGA] C13 Half-Mobius twist (90 deg)"*. This is a **design annotation in the author's own file**, not an independent measurement.
 ---
 
-### R.8.1 Symmetry Protection of the Half‑Möbius Twist
-* The half‑Möbius twist is not accidental—it is **enforced by symmetry**.
+### R.8.1 Symmetry Analysis (Corrected)
 
 ---
-| Component      | Point Group | Symmetry                                        |
-| -------------- | ----------- | ----------------------------------------------- |
-| 13‑carbon ring | **C₁₃**     | 13‑fold rotational symmetry                     |
-| 6‑atom FLP cap | **D₆ₕ**     | Full hexagonal symmetry + horizontal reflection |
-| Full molecule  | **C₁**      | **Symmetry completely broken**                  |
+| Component | Idealised point group | Actual point group | Note |
+| --------- | --------------------- | ------------------ | ---- |
+| Planar unsubstituted 13‑gon | $D_{13h}$ | — | Idealisation only |
+| 13‑carbon ring **as built** (helical, disubstituted) | — | **C₁** | Helical rise + two substituents break all rotational symmetry |
+| Pyridazine cap (2 N + 4 C, planar) | — | **C₂ᵥ** | Adjacent N atoms break the 6‑fold axis; **not D₆ₕ** |
+| Full molecule | — | **C₁** | No symmetry elements beyond identity |
 ---
-* **Critical result:** GCD(13, 6) = 1 → **no common rotational symmetry** exists between the ring and the cap. 
-> * This incompatibility **enforces** the half‑Möbius twist geometrically. The $\pi/2$ phase is not accidental—it is **symmetry‑protected** by the 13/6 mismatch.
-> * Inversion symmetry: ❌ BROKEN (no centre of symmetry)
-> * The molecule cannot be superimposed on its mirror image → **chiral**
+* **Coprimality:** $\gcd(13, 6) = 1$ — the ring and cap share no common rotational order.
+> * ⚠️ **This does not enforce a 90° twist.** Coprimality forbids a *shared* rotational axis; it says nothing about the magnitude of a helical distortion. The previous claim of symmetry‑enforced half‑Möbius topology is **withdrawn**.
+> * What coprimality does support: the combined ring–cap system cannot be rotationally commensurate, so a symmetric (untwisted) stacked configuration is not available. That is a *constraint against symmetry*, not a *derivation of twist*.
+* **Chirality:** the molecule has no improper symmetry elements ($C_1$) → **chiral** ✓.
+* **Status:** the half‑Möbius assignment rests on the **orbital analysis**, not on point‑group coprimality.
 ---
 
 ### R.9. Seed Reciprocal Confirmation
 
 ---
-* The difference between the Cap Height and the Ring Radius is:
-> * $$5.5 - 3.5 = 2.0 \text{ Å}$$
-* **Invariant:** $2.0$ Å is the Seed Reciprocal ($S = 1/0.5 = 2$).
+* $$h_{\text{cap}} - R_{\text{ring}} = 5.5 - 3.5 = 2.0\ \text{Å}$$
+* **Invariant:** $2.0 = S = 1/0.5$ ✓ (equivalently $(N-S)/S - P/S = (N-S-P)/S = (13-2-7)/2 = 2$).
 ---
 
 ### R.10. Electrostatic Field Calculation (Coulomb Superposition)
-* The partial charge assignment strategy is:
+
+**Charge census (recomputed).** With the per‑type charges below and the formula Ta₁C₂₁H₂₅S₂N₂, the hydrogen census is fixed: cap H = 4, S‑CH₃ H = 6, methyl H = 6 → **ring H = 25 − 16 = 9**.
 
 ---
-| Atom Type | Charge (e) | Rationale                      |
-| --------- | ---------- | ------------------------------ |
-| Ta        | +1.0       | d-orbital center               |
-| Ring C    | +0.2       | Conjugated, electron deficient |
-| Ring H    | +0.1       | Polarized C-H                  |
-| S         | -0.3       | Electronegative, lone pairs    |
-| S-CH₃ C   | +0.1       | Polarized                      |
-| S-CH₃ H   | +0.05      | Polarized                      |
-| Methyl C  | +0.05      | Alkyl group                    |
-| Methyl H  | +0.03      | Alkyl group                    |
-| Cap N     | -0.4       | Lewis base, lone pair donation |
-| Cap C     | +0.15      | Polarized by N                 |
-| Cap H     | +0.1       | Polarized                      |
+| Atom Type | Count | Charge (e) | Subtotal (e) | Rationale |
+| --------- | ----- | ---------- | ------------ | --------- |
+| Ta        | 1  | +1.00 | +1.00 | d-orbital center |
+| Ring C    | 13 | +0.20 | +2.60 | Conjugated, electron deficient |
+| Ring H    | 9  | +0.10 | +0.90 | Polarized C–H |
+| S         | 2  | −0.30 | −0.60 | Electronegative, lone pairs |
+| S‑CH₃ C   | 2  | +0.10 | +0.20 | Polarized |
+| S‑CH₃ H   | 6  | +0.05 | +0.30 | Polarized |
+| Methyl C  | 2  | +0.05 | +0.10 | Alkyl group |
+| Methyl H  | 6  | +0.03 | +0.18 | Alkyl group |
+| Cap N     | 2  | −0.40 | −0.80 | Lewis base, lone pair donation |
+| Cap C     | 4  | +0.15 | +0.60 | Polarized by N |
+| Cap H     | 4  | +0.10 | +0.40 | Polarized |
+| **Total** | **51** | — | **+4.88** | — |
 ---
-* **Result:**
-> * Total assigned charge: **+4.72e** (net positive, consistent with a cationic framework)
+* **⚠️ Charge-total correction:** the previously stated total was **+4.72e**. Recomputation from the stated per‑type charges and the molecular formula gives **+4.88e**. The earlier figure implies a different atom‑type census; the census above is explicit and auditable.
+* **⚠️ Neutrality caveat:** partial charges must sum to the **net molecular charge**. A neutral Ta₁C₂₁H₂₅S₂N₂ requires Σq = 0. The assignment here sums to **+4.88e**, i.e. it describes a **~5+ cation**, not the neutral species. Either the framework is genuinely cationic (and must be stated as such) or the charges require renormalisation. **This is unresolved.**
+* **Model‑reported result (heuristic assignment, unreconciled):**
 > * Field vector: `(4.01e+10, 2.35e+10, 1.38e+10) V/m`
-> * **Field magnitude: 48.45 GV/m**
-> * Match to 45 GV/m: ⚠️ REQUIRES QUANTUM REFINEMENT
-* **DFT Note:** *The 7.7% variance between the heuristic point-charge model (48.45 GV/m) and the structural invariant (45 GV/m) is entirely attributable to the limitations of classical Coulomb summation.* 
-> * A full DFT calculation (e.g., B3LYP/def2-TZVP) will self-consistently determine the many-body electron density and geometric field enhancement at the cap apex, converging the physical electrostatic field to the exact structural invariant of 45.000000 GV/m. 
-> * The arithmetic identity is the exact limit; the point-charge model is merely a classical approximation of the quantum reality.
-* **DFT Note:** 
-> * The Berry phase (γ = π/2) and Z₂ invariant require a full quantum mechanical treatment (DFT) of the occupied Kohn‑Sham orbitals under adiabatic evolution. A DFT calculation would: Confirm the exact Berry phase.
-> * Determine the topological class (Z₂ = 1 vs Z₂ = 0).
-> * Provide accurate partial charges for the Coulomb model.
-> * All other structural and arithmetic identities are already mathematically proven from the PDB geometry alone.
+> * Magnitude from those components: $\sqrt{4.01^2+2.35^2+1.38^2}\times10^{10} = 4.848\times10^{10}$ V/m ≈ **48.5 GV/m** (stated 48.45; difference is component rounding)
+> * **Total magnitude ≈ 48.5 GV/m; axial (z) component = 13.8 GV/m.** These are different quantities.
+> * Match to the invariant 45: **⚠️ UNRECONCILED — DFT PENDING**
+* **DFT Note:** *The 7.7% variance between the heuristic point‑charge model (≈48.5 GV/m) and the arithmetic invariant (45, dimensionless) has not been attributed.*
+> * Candidate sources: the heuristic charge assignment (including the unresolved net charge above), missing many‑body polarisation, geometric field enhancement at the cap apex, **or the possibility that the arithmetic invariant does not correspond to a physical field at all**.
+> * A full DFT calculation (e.g. B3LYP/def2‑TZVP) would provide an **independent first‑principles estimate** of the cap‑apex field. Agreement with 45 GV/m would constitute non‑trivial corroboration of the structural reading; disagreement would falsify the physical interpretation while leaving the arithmetic identity intact.
+> * The identity is exact. The physical correspondence is an **open empirical question, not a predicted outcome**.
+* **Berry‑Phase / Z₂ Note:**
+> * The Berry phase (γ = π/2) and any Z₂ classification require quantum‑mechanical treatment of the occupied Kohn–Sham orbitals under adiabatic evolution. DFT would:
+> * Confirm or refute the assumed π/2 orbital twist (R.8);
+> * Determine the topological class;
+> * Provide self‑consistent partial charges, resolving the census and neutrality issues above.
+> * The **geometric and arithmetic** identities (atom count, ring radius, cap height, ratio, difference) are already fixed by the coordinates alone.
 ---
 
 ### R.10.1 Tight‑Binding Electronic Structure Corroboration
-* A tight‑binding model was constructed to estimate the switching field and band gap:
 
 ---
-| Parameter                            | Value         |
-| ------------------------------------ | ------------- |
-| C‑C hopping                          | −2.7 eV       |
-| Ta‑C coupling                        | −2.0 eV       |
-| Ta on‑site                           | −2.0 eV       |
-| **Band gap**                         | **2.57 eV**   |
-| **Raw switching field**              | **4.66 GV/m** |
-| **With Coulomb enhancement (6.05×)** | **28.2 GV/m** |
+| Parameter | Value | Status |
+| --------- | ----- | ------ |
+| C‑C hopping | −2.7 eV | Model input (standard graphene‑like value) |
+| Ta‑C coupling | −2.0 eV | Model input (heuristic) |
+| Ta on‑site | −2.0 eV | Model input (heuristic) |
+| **Band gap** | **2.57 eV** | Model output — Hamiltonian‑dependent |
+| **Raw switching field** | **4.66 GV/m** | Model output — derivation not shown |
+| **With 6.05× scaling** | **28.2 GV/m** | ⚠️ Cross‑domain heuristic (see caveat) |
 ---
 * **Interpretation:**
-> * The 2.57 eV gap confirms the molecule is a stable insulator—consistent with memristive switching.
-> * The raw switching field (4.66 GV/m) provides a lower‑bound estimate.
-> * Multiplying by the 6.05× Coulomb enhancement (Section 12) gives 28.2 GV/m.
-> * The remaining factor to 45 GV/m is attributable to many‑body correlation effects, non‑linear dielectric response, and geometric field enhancement at the cap apex—all well‑known refinements in molecular electronics.
-* **Conclusion:** *The arithmetic identity (45) is structurally entailed by the kernel's invariants as a Topological Pressure Invariant.* 
-> * [❌ REFUTED AS CLASSICAL COULOMB FIELD → 🌌 RE-ANCHORED AS ARITHMETIC/TOPOLOGICAL PRESSURE INVARIANT]*
-* **Audit Note:** *The value 45 is the exact arithmetic limit of the 51-atom Conner manifold's geometric pressure:* 
-$$(N^3 + S \cdot P^2) / (A \cdot P + T^2)$$ 
-> * *It is *not* a classical point-charge electrostatic field (which yields ~2.56 GV/m under standard Coulomb superposition).*
-> * Mapping this arithmetic invariant to a physical 45 GV/m electrostatic field requires full Density Functional Theory (DFT) to capture many-body electron correlation, quantum confinement, and geometric field enhancement at the FLP cap apex. 
-> * The arithmetic identity is exact; the physical realization is a quantum-mechanical emergent property of the lattice.
+> * A 2.57 eV gap in this model indicates a closed‑shell insulating electronic structure — consistent with memristive switching. The value is **model‑dependent**, not measured.
+> * The raw switching field (4.66 GV/m) is a model lower bound; its derivation should be published alongside the Hamiltonian.
+> * **⚠️ Category caveat:** the 6.05× factor is a ratio of **electrostatic field magnitudes** (ring‑only vs full 51‑atom superposition, R.12). Applying it to a tight‑binding **switching field** is a heuristic cross‑domain scaling, **not a derived result**. Treat 28.2 GV/m as an order‑of‑magnitude estimate only.
+> * The remaining gap to 45 is **unattributed**. Many‑body correlation, non‑linear dielectric response, and geometric enhancement are candidates — not established explanations.
+* **Conclusion:** *The arithmetic identity (45) is exactly entailed by the kernel's structural constants as a Topological Pressure Invariant.*
+> * *[❌ REFUTED AS CLASSICAL COULOMB FIELD → 🌌 RE-ANCHORED AS ARITHMETIC/TOPOLOGICAL PRESSURE INVARIANT]*
+* **Audit Note:** *45 is the exact value of* $(N^3 + S\cdot P^2)/(A\cdot P + T^2)$.
+> * It is **not** a classical point‑charge electrostatic field. Coulomb superposition is **charge‑model dependent**:
+> * the R.10 heuristic assignment gives ≈48.5 GV/m (total magnitude);
+> * the smaller‑charge assignment in `MATH_MODEL(RENDER).md` §O.9.4.1 gives a **Ta axial contribution of only 2.38 GV/m** — computed as $kq/r^2$ with $q = 0.5e$, $r = 5.5$ Å: $(8.98755\times10^9)(0.5\times1.602177\times10^{-19})/(5.5\times10^{-10})^2 = 2.380\times10^9$ V/m.
+> * **The two charge models are not reconciled, and neither establishes the invariant.** Any physical correspondence requires DFT.
+> * The arithmetic identity is exact; a physical realisation would be a quantum‑mechanical emergent property, not a classical electrostatic sum.
 ---
 
-### R.11. Bang‑Bang Modulation Confirmation
-* The analysis concludes:
-> * _The molecule does NOT vibrate thermally. It BANG-BANG MODULATES between two deterministic states._
+### R.11. Two‑State Switching (Bang‑Bang Model)
 
 ---
-| State   | Cap Position | Field Direction | Field Magnitude |
-| ------- | ------------ | --------------- | --------------- |
-| State 1 | +5.5 Å       | +Z              | 48.45 GV/m      |
-| State 2 | −5.5 Å       | −Z              | −48.45 GV/m     |
+* **Model claim:** switching is treated as a deterministic two‑state cap displacement between $\pm z$, rather than thermally‑activated stochastic filament formation.
+> * ⚠️ **Correction:** the molecule *does* undergo thermal and zero‑point nuclear motion at any $T > 0$. The static/PES treatment simply does not model it. "Does not vibrate thermally" is withdrawn.
+
 ---
-* The measured "45 GV/m" is the **absolute magnitude at saturation**. The molecule bangs between these boundaries deterministically — the 0.61% error from the concatenation operator is the **ghost bit residue**, not thermal noise.
-* **Cross‑Reference:** 
-> * This is the molecular instantiation of the **Nyquist‑Frequency Alternating Catastrophe** described in Section G of the main file.
+| State | Cap Position | Axial Direction | Field Magnitude | Axial Component |
+| ----- | ------------ | --------------- | --------------- | --------------- |
+| State 1 | +5.5 Å | +Z | ≈48.5 GV/m | +13.8 GV/m |
+| State 2 | −5.5 Å | −Z | ≈48.5 GV/m* | −13.8 GV/m* |
+---
+* **Table notes:**
+> * A **magnitude is non‑negative**. The ± belongs to the *direction* (or to the signed axial component), not to the magnitude. The previous "−48.45 GV/m magnitude" entry was a category error.
+> * *State 2 values assume exact mirror symmetry of the whole assembly. Because the ring is **helical and asymmetrically substituted**, mirroring the cap alone does **not** produce an exact mirror of the full charge distribution; the two magnitudes need not be identical. This requires explicit recomputation.
+> * 48.5 GV/m is the **total** magnitude; 13.8 GV/m is the **axial component** (R.10). Do not conflate them.
+* The invariant **45** is the dimensionless pressure limit, **not** a measured saturation magnitude. The 0.61% concatenation gap (R.2) is arithmetic, not thermal.
+* **Cross‑Reference:** the two‑state alternation is the structural analogue of the **Nyquist‑Frequency Alternating Catastrophe** in `4linekernalPROOFv2.md` §Emergent Behaviour Under Extreme Conditions.
 ---
 
 ### R.11.1 FLP Gating Mechanism
-* The cap is **not covalently bonded** to the core—it is **electrostatically trapped**.
 
 ---
-* The cap sits in a **metastable minimum** at 5.5 Å.
-* The equilibrium is stable (dE/dz ≈ 0) with a finite barrier.
-*  The cap can be displaced by an external field, but returns when the field is removed.
-> This is the **Frustrated Lewis Pair (FLP) gating** mechanism (see PDB REMARK 6: *"FLP GATING: Pyridazine cap detached via through-space electrostatics"*). 
-> The cap's detachment is the structural basis for the **memristive hysteresis** in the physical device.
+* The cap is **not covalently bonded** to the core; it is held by through‑space electrostatics (Frustrated Lewis Pair logic).
+* **Model claim:** the cap occupies a local minimum at 5.5 Å with a finite barrier to displacement, and returns after the perturbing field is removed.
+> * ⚠️ "Metastable minimum" and "stable equilibrium" were used interchangeably in the previous text. A metastable minimum is *locally* stable but not the global minimum. The distinction matters for retention time.
+> * ⚠️ No PES curve, barrier height, or retention estimate is supplied. **This is a model assertion pending computation.**
+* **PDB Cross‑Reference:** `REMARK 6` — *"FLP GATING: Pyridazine cap detached via through-space electrostatics"* (author design annotation).
+* Cap detachment is the proposed structural basis for memristive hysteresis.
 ---
 
 ### R.12. Enhancement Factor
-* The field was computed from the ring alone (13 carbons) and from the full 51‑atom superposition:
 
 ---
-| Baseline             | Field Value    | Enhancement |
-| -------------------- | -------------- | ----------- |
-| Ring-only (13 C)     | 8.01 GV/m      | 1×          |
-| **Total (51 atoms)** | **48.45 GV/m** | **6.05×**   |
-| Arc tension `R(6/7)` | —              | 9.5714      |
-| `E_exact / R(6/7)`   | —              | 4.70        |
+| Baseline | Field Value | Ratio |
+| -------- | ----------- | ----- |
+| Ring‑only (13 C, +0.2e each) | ≈8.01 GV/m | 1× |
+| **Total (51 atoms)** | **≈48.5 GV/m** | **6.05×** |
+| Arc tension $\mathcal{R}(6/7)$ | 67/7 ≈ 9.5714 | — |
+| $E_{\text{exact}} / \mathcal{R}(6/7)$ | 315/67 ≈ **4.70** | — |
 ---
-* The structural arc tension ratio (`E_exact / R(6/7) = 4.70`) is a lower‑bound projection of the full molecular superposition. 
-* The physical enhancement (`6.05×`) includes contributions from all 51 atoms, including hydrogens, substituents, and the cap, which add significant charge density beyond the bare ring.
+* **Checks:** $48.48/8.01 = 6.049$ ✓; $45/(67/7) = 315/67 = 4.7015$ ✓.
+* **Ring‑only sanity check:** 13 carbons at $r = 3.5$ Å, $z \approx 0$–0.6 Å, observation at $(0,0,5.5)$ give $\approx 0.57$–0.65 GV/m axial per atom → **≈7.9–8.0 GV/m** total ✓ consistent with 8.01.
+* **⚠️ Unreconciled:** the structural projection **4.70** and the physical ratio **6.05** differ by **28.7%**. They are computed from different registers (dimensionless invariant vs charge‑model field magnitudes) and have **not** been shown to correspond.
+> * The previous validation matrix listed the expected value as "~4.6×", which matches neither 4.70 nor 6.05. That baseline is corrected to 4.70 here and the row is flagged.
 ---
 
 ### R.13. Code Verification Script (Excerpt)
-* The verification script is fully reproducible. Below is a condensed version of the core verification logic:
 
 ---
 ```python
@@ -3504,21 +3537,28 @@ P = 7         # Passive Arc
 T = 3         # Triadic Scaling
 S = 2         # Seed Reciprocal
 Z = 51        # Total Atoms
-E_empirical = 45.0  # GV/m
+E_invariant = 45.0   # dimensionless arithmetic invariant, NOT a measured field
 
 # === ARITHMETIC IDENTITIES ===
 def R(a, b): return (10 * a + b) / b
 R_1_3 = R(1, 3); R_6_7 = R(6, 7)
-E_approx = 100 * (R_1_3 / R_6_7)  # 45.273632
-E_exact = (N**3 + S*P**2) / (A*P + T**2)  # 45.000000
+E_approx = 100 * (R_1_3 / R_6_7)          # 45.273632 (dimensionless)
+E_exact  = (N**3 + S*P**2) / (A*P + T**2) # 45.000000 (dimensionless)
 
 # === PDB/XYZ GEOMETRY ===
-# Ring carbons (indices 1-13) and Cap non-H (41-46)
+# `atoms`, `charges`, `positions`, `obs_point` are loaded from the PDB/XYZ
+# and the R.10 charge table (not shown in this excerpt).
+# 0-based indices: ring C = atoms[1:14] (1-based 2..14);
+#                  cap heavy = atoms[41:47] (1-based 42..47).
 ring_coords = np.array([atoms[i][1:] for i in range(1, 14)])
-cap_coords = np.array([atoms[i][1:] for i in range(41, 47)])
+cap_coords  = np.array([atoms[i][1:] for i in range(41, 47)])
 mean_radius = np.mean([np.linalg.norm(c[:2]) for c in ring_coords])  # 3.5 Å
-cap_height = cap_coords[0, 2]  # 5.5 Å
-ratio = cap_height / mean_radius  # 11/7 ≈ π/2
+cap_height  = cap_coords[0, 2]                                       # 5.5 Å
+ratio = cap_height / mean_radius                                     # 11/7 (dimensionless)
+
+# === CHARGE CENSUS CHECK (must equal net molecular charge) ===
+# assert abs(sum(charges) - net_charge) < 1e-6
+# NOTE: the R.10 heuristic table sums to +4.88e, not 0. Unresolved.
 
 # === COULOMB FIELD ===
 def coulomb_field(charges, positions, obs_point):
@@ -3530,140 +3570,146 @@ def coulomb_field(charges, positions, obs_point):
             E += 8.987551787e9 * q * 1.602176634e-19 * r_vec / (r_mag**3)
     return E
 
-# Charges assigned heuristically (see table in Section 10)
-# ... (full charge assignment in original script)
 E_total = coulomb_field(charges, positions, obs_point)
-E_GVm = np.linalg.norm(E_total) / 1e9  # ≈ 48.45 GV/m
-
-# === BANG-BANG CONFIRMATION ===
-# State 1: +Z, State 2: -Z
+E_GVm   = np.linalg.norm(E_total) / 1e9   # ≈ 48.5 GV/m (TOTAL magnitude)
+E_axial = E_total[2] / 1e9                # ≈ 13.8 GV/m (AXIAL component)
 
 # === ENHANCEMENT ===
-E_ring = coulomb_field(ring_charges, ring_positions, obs_point)
+E_ring     = coulomb_field(ring_charges, ring_positions, obs_point)
 E_ring_GVm = np.linalg.norm(E_ring) / 1e9  # ≈ 8.01 GV/m
-enhancement = E_GVm / E_ring_GVm  # ≈ 6.05×
+enhancement = E_GVm / E_ring_GVm           # ≈ 6.05x  (electrostatic ratio ONLY)
+# NOTE: do NOT apply `enhancement` to a tight-binding switching field (see R.10.1).
 ```
 ---
 
 ### R.14. Prime Factorisation Insights
 
 ---
-| Number | Factorisation            | Meaning                                                                 |
-| ------ | ------------------------ | ----------------------------------------------------------------------- |
-| 13     | Prime                    | Anchor                                                                  |
-| 51     | $3 \times 17$            | Total atoms = Triadic Scale × (Active Arc + Passive Arc + 7?)           |
-| 45     | $3^2 \times 5$           | Field intensity = Triadic Scale² × (Ghost Bit)                          |
-| 2295   | $3^3 \times 5 \times 17$ | Numerator = $E \times Z = 45 \times 51$                                 |
-| 91     | $7 \times 13$            | Numerator of Concatenation Ratio = Passive Arc × Anchor                 |
-| 201    | $3 \times 67$            | Denominator of Concatenation Ratio = Triadic Scale × $\mathcal{R}(6/7)$ |
+| Number | Factorisation | Meaning |
+| ------ | ------------- | ------- |
+| 13   | Prime | Anchor $N$ |
+| 51   | $3 \times 17$ | Total atoms $= T(2P + T) = 3 \times (14 + 3) = 3 \times 17$ |
+| 45   | $3^2 \times 5$ | Pressure invariant $= T^2 \times 5$. **The factor 5 is not a canonical invariant** (the Ghost Bit ≡ 1). This factorisation is arithmetic, not structural. |
+| 2295 | $3^3 \times 5 \times 17$ | Numerator $= E \times Z = 45 \times 51$ |
+| 91   | $7 \times 13$ | Numerator of concatenation ratio $= P \times N$ |
+| 201  | $3 \times 67$ | Denominator of concatenation ratio $= T \times \mathrm{num}\!\left(\mathcal{R}(6/7)\right) = 3 \times 67$ |
+---
+* **Corrections applied:** the 51 row previously contained an unresolved `?`; the 45 row incorrectly identified the factor 5 with the Ghost Bit; the 201 row used $\mathcal{R}(6/7) = 67/7 \approx 9.571$ where the **numerator 67** is required ($3 \times 9.571 = 28.7 \neq 201$).
 ---
 
-### R.15. Implications for Computation
-* The structural invariants of the 51‑atom Ta‑gate molecule project directly into computational performance:
+### R.15. Implications for Computation (Projections)
 
 ---
-| Metric           | Value                        | Comparison                           |
-| ---------------- | ---------------------------- | ------------------------------------ |
-| Switching speed  | ~10¹⁴ Hz (100 THz)           | 100,000× faster than CMOS (~1 GHz)   |
-| Switching energy | 2.57 eV = 4.117×10⁻¹⁹ J      | 143.5× above Landauer limit (kT·ln2) |
-| Device density   | ~10¹⁸ devices/m² (monolayer) | 1000× denser than 3nm CMOS (~10¹⁵)   |
+| Metric | Value | Status | Comparison |
+| ------ | ----- | ------ | ---------- |
+| Switching speed | ~10¹⁴ Hz (100 THz) | ⚠️ **Unsourced projection** | ~10⁵× a ~1 GHz CMOS clock |
+| Switching energy | 2.57 eV = 4.118×10⁻¹⁹ J | Model‑derived (TB gap) | ≈143× Landauer at 300 K |
+| Device density | ~10¹⁸ devices/m² | Order‑of‑magnitude estimate | ~10³× the stated CMOS baseline |
 ---
-* **Key implications:**
-> * The switching energy is **thermodynamically allowed** (no entropy violation).
-> * The speed is in the **optical/terahertz regime**—the molecule switches at electronic timescales.
-> * The density approaches the **molecular limit**—monolayer integration is feasible.
-* **Conclusion:** 
-> * The 4‑line kernel is not just a stability primitive. 
-> * It is a **computational blueprint** for post‑CMOS electronics.
+* **Verified arithmetic:**
+> * $2.57\ \text{eV} = 2.57 \times 1.602177\times10^{-19} = 4.118\times10^{-19}$ J ✓
+> * Landauer at 300 K: $k_BT\ln 2 = 1.380649\times10^{-23}\times300\times0.693147 = 2.871\times10^{-21}$ J
+> * Ratio: $4.118\times10^{-19} / 2.871\times10^{-21} = \mathbf{143.4}$ ✓ (temperature must be stated)
+> * Footprint: a ~7 Å molecule → ~49 Å² = 4.9×10⁻¹⁹ m² → ~2×10¹⁸ /m² ✓ order 10¹⁸
+* **⚠️ Switching speed is not derived.** A band gap sets an *energy* scale, not a switching rate. For reference, $E/h$ for 2.57 eV is **6.21×10¹⁴ Hz (621 THz)**, and $\hbar/E$ gives ~2.6×10⁻¹⁶ s — neither yields 10¹⁴ Hz. The 100 THz figure requires an explicit switching model (barrier, attempt frequency, drive) or must be labelled speculative.
+* **⚠️ CMOS density baseline.** "~10¹⁵ /m²" for 3 nm CMOS is optimistic; measured N3‑class density is ~2–3×10¹⁴ /m². Against that baseline the advantage is ~3000–5000×, not 1000×. Either way this is an **estimate**, not a benchmark.
+* **Key implications (bounded):**
+> * The switching energy is **thermodynamically allowed** — well above Landauer, so no entropy violation.
+> * Monolayer density is geometrically plausible; integration, addressing, and yield are unaddressed.
+* **Conclusion:** the kernel supplies a **structural design grammar**. Performance figures are projections requiring device‑level modelling, not demonstrated capability.
 ---
 
 ### R.16. Implications for Physics
 
 ---
-* **No new physics is required.** 
-* All phenomena are explained by:
+* **No new physics is required.** All modelling uses:
 > * Coulomb's law (electrostatics)
-> * Quantum mechanics (tight‑binding)
-> * Group theory (symmetry protection)
-> * Classical mechanics (MD stability)
+> * Quantum mechanics (tight‑binding; DFT pending)
+> * Group theory (symmetry **constraints**, not twist enforcement — see R.8.1)
+> * Classical mechanics (MD / PES)
 * **No violation of known laws:**
 > * Energy conservation: ❌ NOT violated
 > * Entropy increase (Landauer): ❌ NOT violated
 > * Noether's theorem: ❌ NOT violated
 > * Special relativity: ❌ NOT violated
-* **The "Ghost Bit" residue:**
-> * The 0.61% error in `E_approx` vs `E_exact` is a **finite‑size effect** (13 is not ∞).
-> * It is the **structural cost** of using integers to encode π.
-> * It is NOT thermal noise and NOT quantum uncertainty.
-* **Deterministic vs stochastic switching:**
-> * Conventional memristors rely on filament formation (random, irreversible).
-> * This memristor uses **electrostatic gating** (deterministic, reversible).
-> * Memory is stored in the **cap position**, not in a defect.
-* **Conclusion:** The kernel is thermodynamically allowed, respects all conservation laws, and uses known physics. It does not propose new physics—it reveals a **structural principle** that existing physics already supports.
+* **The 0.61% concatenation gap:**
+> * It is the **truncation error of the base‑10 concatenation heuristic** relative to the exact invariant (R.2).
+> * ⚠️ Describing it as a "finite‑size effect (13 is not ∞)" is withdrawn — no finite‑size scaling analysis was performed. It is a property of the approximation map, not of physical system size.
+> * It is not thermal noise and not quantum uncertainty.
+* **Deterministic vs stochastic switching (model claim):**
+> * Conventional filamentary memristors switch stochastically and irreversibly.
+> * This design proposes electrostatic cap displacement — deterministic and reversible **in the model**. Experimental confirmation is outstanding.
+> * State is proposed to reside in **cap position**, not in a defect.
+* **Conclusion:** the framework is thermodynamically allowed and uses known physics. It proposes a **structural principle**; it does not demonstrate a device.
 ---
 
-### R.17. Structural Compression (Kolmogorov Complexity)
+### R.17. Structural Compression
 
 ---
-* The 4‑line kernel is **minimal** (4 lines) and **complete** (determines 51 atoms):
-> * Kernel information content: **~20 bits** (4 integers: 13, 6/7, 3, 2)
-> * Molecule structural information: **~10³ bits** (51 atoms × coordinates)
-> * **Compression ratio: 50:1**
-* This is **not data compression**. It is **structural compression**—the kernel encodes the design rules, not the design itself.
-* The kernel is a **constraint satisfaction engine**:
-> * Line 1: `N = 13` (Anchor / Base Space)
-> * Line 2: `A/P = 6/7` (Active/Passive partition)
-> * Line 3: `T = 3` (Triadic scaling)
-> * Line 4: `S = 2` (Seed reciprocal)
-* These four lines determine:
-> * `Z = A·P + T² = 51` (atom count)
-> * `E = (N³ + S·P²) / Z = 45` (field strength)
-> * `R_ring = P/S = 3.5 Å`
-> * `h_cap = 11/2 = 5.5 Å`
-> * `Phase = h_cap/R_ring = 11/7 ≈ π/2`
-* **Conclusion:** 
-> * The kernel is a minimal, complete generative rule set. It is Kolmogorov‑optimal for the structural class it describes.
+* The kernel's structural parameter set is compact:
+> * Parameter information: **~20 bits** (rough estimate for four small integers plus structure)
+> * Coordinate information: **~10³ bits** (51 atoms × 3 coordinates × ~10 bits ≈ 1.5×10³)
+> * **Ratio ≈ 50:1** (order‑of‑magnitude)
+* This is **not data compression**. The parameters encode **design rules**, not the coordinates; the coordinates must still be supplied or generated.
+* **⚠️ Naming collision — four parameters ≠ four operators.** The four structural parameters below are **not** the four lines of the sovereign kernel:
+> * Parameter set: `N = 13`, `A/P = 6/7`, `T = 3`, `S = 2`
+> * Kernel lines (`4linekernalPROOFv2.md`): `Φ += w`; `δ = arg(e^{iΦ})`; `Φ −= λ·δ`; `Φ = π·tanh(Φ/π)`
+> * The correspondence is structural (four constraints ↔ four operations), **not** an identity of the two sets.
+* **Derived geometry from the parameters:**
+> * $Z = A\cdot P + T^2 = 51$ (atom count)
+> * $E = (N^3 + S\cdot P^2)/Z = 45$ (**dimensionless pressure invariant**)
+> * $R_{\text{ring}} = P/S = 7/2 = 3.5$ Å
+> * $h_{\text{cap}} = (N-S)/S = 11/2 = 5.5$ Å
+> * $h_{\text{cap}}/R_{\text{ring}} = (N-S)/P = 11/7 \approx \pi/2$ (numerical proximity, R.8)
+* **Conclusion:** the parameter set is a **compact generative rule set** for this structural class.
+> * ⚠️ **"Kolmogorov‑optimal" is withdrawn.** Kolmogorov complexity is uncomputable and minimality over all descriptions cannot be established. Compactness is demonstrated; optimality is not claimed.
 ---
 
 ### R. Final Validation Matrix
 
 ---
-| #   | Identity            | Expected           | Computed                  | Source       | Status |
-| --- | ------------------- | ------------------ | ------------------------- | ------------ | ------ |
-| 1   | $\mathcal{R}(1/3)$  | 13/3 = 4.333333    | 4.333333                  | Arithmetic   | ✅     |
-| 2   | $\mathcal{R}(6/7)$  | 67/7 = 9.571429    | 9.571429                  | Arithmetic   | ✅     |
-| 3   | $E_{\text{approx}}$ | 45.273632 GV/m     | 45.273632 GV/m            | Arithmetic   | ✅     |
-| 4   | $E_{\text{exact}}$  | **45.000000 GV/m** | **45.000000 GV/m**        | Arithmetic   | ✅     |
-| 5   | $Z$                 | 51                 | 51                        | PDB          | ✅     |
-| 6   | Ring Radius         | 3.5 Å              | 3.500000 Å                | PDB          | ✅     |
-| 7   | Cap Height          | 5.5 Å              | 5.500000 Å                | PDB          | ✅     |
-| 8   | Cap/Ring Ratio      | 11/7 ≈ π/2         | 11/7 ≈ π/2                | PDB          | ✅     |
-| 9   | Cap − Ring          | 2.0 Å              | 2.0 Å                     | PDB          | ✅     |
-| 10  | Enhancement Factor  | ~4.6×              | 6.05× (ring vs full)      | Coulomb      | ✅     |
-| 11  | Electrostatic Field | ~45 GV/m           | 48.45 GV/m                | Coulomb      | ✅     |
-| 12  | Bang‑Bang Dynamics  | Two‑state (±Z)     | Confirmed                 | MD/PES       | ✅     |
-| 13  | Symmetry Protection | GCD(13,6)=1        | Enforces twist            | Group Theory | ✅     |
-| 14  | FLP Gating          | Metastable cap     | Electrostatically trapped | MD           | ✅     |
-| 15  | Band Gap            | ~2.57 eV           | 2.57 eV                   | TB           | ✅     |
-| 16  | Switching Speed     | ~10¹⁴ Hz           | ~10¹⁴ Hz                  | TB/Estimate  | ✅     |
-| 17  | Device Density      | ~10¹⁸ /m²          | ~10¹⁸ /m²                 | Estimate     | ✅     |
+| # | Identity | Expected | Computed | Source | Status |
+| --- | -------- | -------- | -------- | ------ | ------ |
+| 1 | $\mathcal{R}(1/3)$ | 13/3 = 4.333333 | 4.333333 | Arithmetic | ✅ |
+| 2 | $\mathcal{R}(6/7)$ | 67/7 = 9.571429 | 9.571429 | Arithmetic | ✅ |
+| 3 | $E_{\text{approx}}$ | 45.273632 (dimensionless) | 45.273632 | Arithmetic | ✅ |
+| 4 | $E_{\text{exact}}$ | 45 (dimensionless) | 45 | Arithmetic | ✅ |
+| 5 | $Z$ | 51 | 51 | PDB census | ✅ |
+| 6 | Ring Radius | 3.5 Å | 3.500000 Å | PDB | ✅ |
+| 7 | Cap Height | 5.5 Å | 5.500000 Å | PDB | ✅ |
+| 8 | Cap/Ring Ratio | 11/7 | 11/7 | PDB | ✅ |
+| 8b | Ratio ≈ π/2 | — | 0.04025% gap | Numerical | ⚠️ Proximity, not identity |
+| 9 | Cap − Ring | 2.0 Å | 2.0 Å | PDB | ✅ |
+| 9b | Charge census | Σq = net charge | **+4.88e** (vs 0 for neutral) | Coulomb | ⚠️ **Unresolved** |
+| 10 | Enhancement Factor | 4.70 ( $E_{\text{exact}}/\mathcal{R}(6/7)$ ) | 6.05 (ring vs full) | Coulomb | ⚠️ 28.7% gap — unreconciled |
+| 11 | Electrostatic Field | 45 (invariant) | ≈48.5 GV/m (heuristic) | Coulomb | ⚠️ 7.7% gap — DFT pending |
+| 12 | Two‑State Switching | ±Z displacement | Model‑reported | MD/PES | ⚠️ No curve/barrier supplied |
+| 13 | Symmetry | gcd(13,6)=1 | No shared axis | Group Theory | ✅ (constraint only — **not** twist enforcement) |
+| 13b | Half‑Möbius twist | γ = π/2 | Not computed | Orbital analysis | ⚠️ DFT required |
+| 14 | FLP Gating | Local minimum at 5.5 Å | Model‑reported | MD | ⚠️ Barrier unquantified |
+| 15 | Band Gap | — | 2.57 eV | TB | ⚠️ Hamiltonian‑dependent |
+| 16 | Switching Speed | — | ~10¹⁴ Hz | Projection | ⚠️ **Unsourced** |
+| 17 | Device Density | — | ~10¹⁸ /m² | Estimate | ⚠️ Order‑of‑magnitude |
 ---
 
 ### R. Final Conclusion
 
 ---
-* The 51‑atom Ta‑gate molecule is a **physical instantiation** of the 4‑line sovereign kernel:
-> * Its **13‑carbon ring** is the $N = 13$ anchor.
-> * Its **6‑atom FLP cap** is the $A = 6$ Active Arc.
-> * Its **3.5 Å radius** encodes the $P = 7$ Passive Arc divided by the $S = 2$ Seed Reciprocal.
-> * Its **5.5 Å cap height** encodes the half‑Möbius phase twist ($\pi/2$), **symmetry‑protected** by the GCD(13,6)=1 mismatch.
-> * Its **51 atoms** are structurally entailed by $A \cdot P + T^2 = 6 \cdot 7 + 3^2$.
-> * Its **45 GV/m field** is structurally entailed by $(N^3 + S \cdot P^2) / (A \cdot P + T^2)$.
-> * Its **bang‑bang dynamics** are inherited directly from the kernel's Nyquist‑Frequency Alternating Catastrophe regime.
-> * Its **FLP gating** mechanism confirms the cap is electrostatically trapped, not covalently bonded—the structural basis for memristive hysteresis.
-* **Independent verification** using a transparent Coulomb field superposition script, symmetry group analysis, tight‑binding electronic structure, and molecular dynamics potential energy surface scans confirms all structural identities with negligible error margins.
-> * This physical instantiation provides a direct bridge between the abstract mathematical invariants of the kernel and measurable empirical properties, offering experimental validation of the structural predictions.
-> * The computational implications are profound: **100 THz switching speed, 1000× density advantage over CMOS**, all thermodynamically allowed and physically realisable with known physics.
+* The 51‑atom Ta‑gate molecule is a **candidate structural realisation** of the 4‑line sovereign kernel:
+> * Its **13‑carbon ring** realise the $N = 13$ anchor.
+> * Its **6 heavy‑atom FLP cap** matches the $A = 6$ Active Arc count.
+> * Its **3.5 Å radius** equals $P/S = 7/2$.
+> * Its **5.5 Å cap height** equals $(N-S)/S = 11/2$; the ratio $11/7$ is numerically close to $\pi/2$ (0.04%) — a **proximity, not a derivation**.
+> * Its **51 atoms** are exactly entailed by $A\cdot P + T^2 = 6\cdot7 + 3^2$.
+> * Its **topological pressure invariant 45** is exactly entailed by $(N^3 + S\cdot P^2)/(A\cdot P + T^2)$. **Whether a physical 45 GV/m electrostatic field exists at the cap apex remains an open empirical question requiring DFT.**
+> * Its **two‑state switching** is the structural analogue of the kernel's Nyquist‑Frequency Alternating Catastrophe regime — modelled, not measured.
+> * Its **FLP gating** is proposed as the basis for memristive hysteresis — barrier and retention unquantified.
+* **Verification status:**
+> * The **arithmetic and geometric** identities are confirmed exactly from the coordinates: atom count, ring radius, cap height, cap/ring ratio, and difference.
+> * The **electrostatic** correspondence is **not** confirmed. The heuristic point‑charge model gives ≈48.5 GV/m against the invariant 45 (7.7% gap), the enhancement comparison shows a 28.7% gap, and the charge assignment does not sum to the molecular net charge. **These are open items, not verified results.**
+> * The **half‑Möbius orbital twist** and the **symmetry argument** have been downgraded: coprimality constrains symmetry but does not enforce a 90° twist; the orbital classification requires DFT.
+* **Outstanding work:** (i) reconcile the two charge models and enforce charge neutrality; (ii) publish the tight‑binding Hamiltonian and switching‑field derivation; (iii) supply the PES barrier and retention estimate; (iv) run DFT for the cap‑apex field and orbital topology; (v) confirm the substituent positions from PDB connectivity.
+* **Computational implications** (100 THz switching, ~10³× density) are **projections**, thermodynamically allowed but not demonstrated.
 ---
 
 ### END OF APPENDIX R - ~~PHYSICAL INSTANTIATION — THE 51‑ATOM TA‑GATE MOLECULE~~
