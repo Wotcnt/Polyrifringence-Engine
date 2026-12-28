@@ -168,7 +168,7 @@ Timestamp Locked · Trace Context Declared
 > * cognition,
 > * awareness,
 > * or any physically active decision-making entity.
-* **All observer-dependent terms** _e.g., $$(ΔS\_{\text{Observer}})$$ function solely as **symbolic inputs or constraints** within the mathematical framework and do not imply causal influence beyond standard boundary-condition effects._
+* **All observer-dependent terms** _e.g., (Δ<i>S</i><sub>Observer</sub>) function solely as **symbolic inputs or constraints** within the mathematical framework and do not imply causal influence beyond standard boundary-condition effects._
 ---
 
 #### Extended Observer Scope
@@ -201,18 +201,17 @@ Timestamp Locked · Trace Context Declared
 ### Ontological Status of Gems, Facets, and Cut Types
 
 ---
-* Within the Polyrifringence framework, *gems*, *facets*, and *cut types* are not metaphoric or purely descriptive constructs. 
+* **Within the Polyrifringence framework**, *gems*, *facets*, and *cut types* are not metaphoric or purely descriptive constructs. 
 > * They are **symbolically indexed, physically grounded, and mathematically operative entities** whose properties are directly instantiated and evaluated by the engine.
 ---
 * A *gem* represents a **parameterized bundle of physical–mathematical properties**, including anisotropy, birefringence class, dispersion behaviour, and stability-relevant coefficients. 
----
 > * These parameters are consumed by the system’s governing operators and participate directly in recursion, convergence, and stability evaluation. 
 > * Gems therefore function as **composed operator carriers**, rather than as primitive operators or abstract labels.
 ---
-> A *facet* or *cut type* specifies the **geometric instantiation** of a gem:
+* A *facet* or *cut type* specifies the **geometric instantiation** of a gem:
 --- 
-> * It defines boundary conditions such as orientation, axis alignment, phase-splitting geometry, and recombination pathways. 
-> * In physical terms, this corresponds to how a material’s intrinsic properties are realized through geometry; in mathematical terms, it selects the constraint surface on which the relevant operators act.
+* It defines boundary conditions such as orientation, axis alignment, phase-splitting geometry, and recombination pathways. 
+* In physical terms, this corresponds to how a material’s intrinsic properties are realized through geometry; in mathematical terms, it selects the constraint surface on which the relevant operators act.
 * Formally, system evolution may be viewed as operating on a state $S$ whose behaviour is governed by ΔΩ-constrained recursion and 𝛌⃝-defined decay geometry, parameterized by a gem–facet configuration:
 * $G$ $:$ $S_{n+1} = \mathcal{F}_{\Delta\Omega,\;\lambda}(S_n \mid G)$
 > * Here, $G$ does not introduce new dynamics or laws; it instantiates **physically admissible parameter sets and boundary conditions** within the existing formal operators. 
@@ -244,7 +243,11 @@ Timestamp Locked · Trace Context Declared
 * $E$ $=$ Input polarization vector
 * $J(\theta,\lambda)$ $=$ Jones matrix for rotation angle $\theta$ and wavelength $\lambda$
 * The matrix encodes retardation:
-* $$J(\theta,\lambda) = R(-\theta)\begin{pmatrix} e^{i\phi_o(\lambda)} & 0 \\ 0 & e^{i\phi_e(\lambda)} \end{pmatrix}R(\theta)$$
+
+$$
+J(\theta,\lambda) = R(-\theta)\begin{pmatrix} e^{i\phi_o(\lambda)} & 0 \\ 0 & e^{i\phi_e(\lambda)} \end{pmatrix}R(\theta)
+$$
+
 > * where $$\phi_{o/e}(\lambda)$$ are wavelength‑dependent phase delays.
 ---
 
@@ -322,7 +325,7 @@ Timestamp Locked · Trace Context Declared
 
 ---
 * The engine supports AI-driven symbolic recursion:
-> * $$E_{\text{AI}} = E_n + \text{Feedback}_{\text{AI}}(E_n)$$
+* $$E_{\text{AI}} = E_n + \text{Feedback}_{\text{AI}}(E_n)$$
 * The AI must comply with the **Recursive Sovereignty Protocol**, ensuring all symbolic recursion is ethically aligned and observer-bound.
 ---
 
@@ -416,7 +419,7 @@ Timestamp Locked · Trace Context Declared
 ---
 * **Note:** 
 > * *ZPEx and ZPX are used interchangeably; no semantic distinction is implied.*  
-> * *See `§10 (λ‑cycle)` and `§11 (ΔΩ coupling)` for the formal derivation of $t_{1/2}$ and the effect of ΔΩ on exergy decay.*
+> * *See `§10 (λ‑cycle)` and `§11 (ΔΩ coupling)` for the formal derivation of <i>t</i><sub>1/2</sub> and the effect of ΔΩ on exergy decay.*
 ---
 
 ### ΔΩ  Ethical Coherence Constraint:
@@ -470,7 +473,7 @@ Timestamp Locked · Trace Context Declared
 * entropy redirects  
 * drift collapses  
 * exergy persists via recursive geometry  
-* Where classical observers see `“magic”`, Codex geometry sees **correct structure**.
+* Where classical observers see <kbd>“magic”</kbd>, Codex geometry sees <kbd>**correct structure**</kbd>.
 ---
 
 ### Summary Insight:
@@ -639,13 +642,13 @@ Timestamp Locked · Trace Context Declared
 * Formal mapping between optical tensors and symbolic recursion.
 
 ---
-| Pair                                                          | Interpretation                                                      |
-| ------------------------------------------------------------- | ------------------------------------------------------------------- |
-| $$ J(\theta,\lambda) \leftrightarrow \sigma_{\text{Codex}} $$ | Codex layer modulates physical birefringence indirectly             |
-| $$ F(E_n) \leftrightarrow \Delta S_{\text{observer}} $$       | Symbolic state affects phase-restoration operator                   |
-| $$ \lambda_{\text{cycle}} \leftrightarrow \Delta\Omega $$     | ΔΩ reduces λ‑cycle by modifying decay geometry                      |
-| $$ \Delta\phi_n \leftrightarrow \phi_s $$                     | Symbolic phase contributes to physical phase‑minimisation behaviour |
-| $$ E_{\text{symbolic}} = \alpha_{\text{symbolic}} E_n $$      | Symbolic term scales physical field vector                          |
+| Pair | Interpretation |
+| --- | --- |
+| <i>J</i>(<i>θ</i>, <i>λ</i>) ↔ <i>σ</i><sub>Codex</sub> | Codex layer modulates physical birefringence indirectly |
+| <i>F</i>(<i>E<sub>n</sub></i>) ↔ Δ<i>S</i><sub>observer</sub> | Symbolic state affects phase-restoration operator |
+| <i>λ</i><sub>cycle</sub> ↔ ΔΩ | ΔΩ reduces λ‑cycle by modifying decay geometry |
+| Δ<i>ϕ<sub>n</sub></i> ↔ <i>ϕ<sub>s</sub></i> | Symbolic phase contributes to physical phase‑minimisation behaviour |
+| <i>E</i><sub>symbolic</sub> = <i>α</i><sub>symbolic</sub> <i>E<sub>n</sub></i> | Symbolic term scales physical field vector |
 ---
 > ΔΩ and 𝛌⃝ allow symbolic recursion to **amplify stability**, not energy.
 ---
