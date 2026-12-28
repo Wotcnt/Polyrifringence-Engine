@@ -1304,17 +1304,17 @@ $$
 
 ---
 #### K.1 Physical Domain:
-* $$\mathcal{D}_{\text{phys}} = \mathbb{C}^2 \times \mathbb{C}^{2 \times 2}$$
+* <i>𝒟</i><sub>phys</sub> = ℂ<sup>2</sup> × ℂ<sup>2×2</sup>
 #### K.2 Symbolic Domain:
-* $$\mathcal{D}_{\text{sym}} = \{ \alpha_{\text{symbolic}},\; \Delta S_{\text{Observer}} \}$$
-#### K.3 Recursive Domain
-* $$\mathcal{D}_{\text{rec}} = \{ E_n,\; \Delta\phi_n,\; \mathcal{R} \}$$
-#### K.4 ΔΩ Domain
-* $$\mathcal{D}_{\Delta\Omega} = \{ dW,\; REGF,\; PVS \}$$
+* <i>𝒟</i><sub>sym</sub> = { <i>α</i><sub>symbolic</sub>, Δ<i>S</i><sub>Observer</sub> }
+#### K.3 Recursive Domain:
+* <i>𝒟</i><sub>rec</sub> = { <i>E</i><sub><i>n</i></sub>, Δ<i>ϕ</i><sub><i>n</i></sub>, <i>ℛ</i> }
+#### K.4 ΔΩ Domain:
+* <i>𝒟</i><sub>ΔΩ</sub> = { <i>dW</i>, REGF, PVS }
 #### K.5 𝛌⃝ Domain:
-* $$\mathcal{D}_{\lambda} = \{ \lambda_{\text{cycle}},\; R_n,\; t_{1/2} \}$$
+* <i>𝒟</i><sub><i>λ</i></sub> = { <i>λ</i><sub>cycle</sub>, <i>R</i><sub><i>n</i></sub>, <i>t</i><sub>1/2</sub> }
 #### K.6 Full Canonical Domain:
-* $$\mathcal{D}_{\text{total}} = \bigcup_{X \in \{\text{phys},\; \text{sym},\; \text{rec},\; \Delta\Omega,\; \lambda\}} \mathcal{D}_X$$
+* <i>𝒟</i><sub>total</sub> = ⋃<sub><i>X</i> ∈ {phys, sym, rec, ΔΩ, <i>λ</i>}</sub> <i>𝒟</i><sub><i>X</i></sub>
 ---
 
 ### End of Appendix K
@@ -1380,7 +1380,11 @@ $$
 ### Jones matrix:
 
 ---
-* $$J(\theta,\lambda)=R(-\theta)\begin{pmatrix}e^{i\phi_o(\lambda)} & 0 \\ 0 & e^{i\phi_e(\lambda)}\end{pmatrix}R(\theta)$$
+
+$$
+J(\theta,\lambda)=R(-\theta)\begin{pmatrix}e^{i\phi_o(\lambda)} & 0 \\ 0 & e^{i\phi_e(\lambda)}\end{pmatrix}R(\theta)
+$$
+
 ---
 
 ### Optical walkoff:
@@ -1591,16 +1595,17 @@ $$
 
 ---
 > Let the enriched pre‑recursion beam be defined as:
-* $\hat{p}_{i,k}^{(\sigma)}$ $ = $ 
+* $\hat{p}_{i,k}^{(\sigma)}$ $=$ 
 * $\Delta\Omega$ $\bigl( \Sigma_{\sigma} ( R_i^{\ast} \, \Phi_k(E_n) ) \bigr)$
 * **where:**
 * $R_i^{\ast} = R(\theta_i + \delta\theta_i)$ is the facet‑cut geometric rotation, $\Phi_k$ is the phase‑beam operator, $\Sigma_{\sigma}$ selects the polarisation film‑state, and $\Delta\Omega$ enforces coherence and stability.
 > Holographic Euclid Geometry (Postulate 5) modifies the geometric component:
-* $\theta_i^{\ast}$ $ = $ $\Delta\Omega( \theta_i + \delta\theta_i )$
+* $\theta_i^{\ast}$ $=$ $\Delta\Omega( \theta_i + \delta\theta_i )$
 > subject to the holographic constraint:
 * $\frac{\theta_i^{\ast}}{2\pi} \approx \frac{\text{local geometry}}{\text{global recursion}}$ ensuring that each local transformation encodes the global manifold state.
 * The full Ω‑extended Polyrifringence operator is:
-* $E_{n+1}$ $ = $
+* $E_{n+1}$ $=$
+
 $$
 \Delta\Omega
 \left(
@@ -1610,8 +1615,10 @@ $$
 \hat{p}_{i,k}^{(\sigma)}
 \right)
 $$
+
 * Expanding the definition yields the complete recursive law: 
-* $E_{n+1}$ $ = $
+* $E_{n+1}$ $=$
+
 $$
 \Delta\Omega
 \left(
@@ -1628,6 +1635,7 @@ R\left(\Delta\Omega(\theta_i + \delta\theta_i)\right)
 \right]
 \right)
 $$
+
 > This expression unifies phase differentiation, geometric rotation, cut‑type deviation, polarization branching, and ΔΩ‑governed stability into a single mathematically complete operator.
 ---
 
@@ -1691,7 +1699,10 @@ $$
 * **Where:**
 > * $\Delta = 1$ means cycle complete, and $\Delta = 0$ means cycle incomplete.
 * **Formally:**
-> * $\Delta(S_n) = \begin{cases} 1 & \text{if } R \circ \Delta\Omega \text{ has completed}\\ 0 & \text{otherwise} \end{cases}$ **Δ** is not an operator; it is a **cycle‑state indicator**.
+
+$$\Delta(S_n) = \begin{cases} 1 & \text{if } R \circ \Delta\Omega \text{ has completed}\\ 0 & \text{otherwise} \end{cases}$$ 
+
+* **Δ** is not an operator; it is a **cycle‑state indicator**.
 ---
 
 ### Ω.6.4 The Repartitioning Operator: \(R\)
@@ -1748,9 +1759,13 @@ $$
 * $$S_{n+1} = (0.5,0.5)$$
 ### Ω.6.6.6 **Proof:**
 * **Ω.6.6.6 Conservation:**
-* $$\begin{aligned} E_u' + E_a' &= (E_u + E_u^{\ast}) + (E_a - E_u^{\ast}) \\ &= 1 \end{aligned}$$
+
+$$\begin{aligned} E_u' + E_a' &= (E_u + E_u^{\ast}) + (E_a - E_u^{\ast}) \\ &= 1 \end{aligned}$$
+
 * **Ω.6.6.6 Boundedness:**
-* $$0 \le E_u^{\ast} \le E_a \quad\Rightarrow\quad 0 \le E_u' \le 1$$
+
+$$0 \le E_u^{\ast} \le E_a \quad\Rightarrow\quad 0 \le E_u' \le 1$$
+
 > * Cycle Convergence follows from ΔΩ → R mapping
 ---
 
@@ -1819,14 +1834,20 @@ $$
 
 ---
 * **Let**
-> * $$\vec{\Psi}^{(t)}\_i = \begin{bmatrix} \phi\_i & \delta\_{\mathcal{U}, i} & \Delta\_i \end{bmatrix}^T$$ 
+
+$$\vec{\Psi}^{(t)}\_i = \begin{bmatrix} \phi\_i & \delta\_{\mathcal{U}, i} & \Delta\_i \end{bmatrix}^T$$ 
+
 > * represent the multi-axis state vector of the phase beam at node $i$ during the temporal round-trip cycle $t$
 * The global network state transitions according to the recurrent interaction equation:
+
 * $$\vec{\Psi}^{(t+1)}\_i = \mathcal{A}\_{closure} \left( \sum\_{j} \mathcal{R}\_{ij} \vec{\Psi}^{(t)}\_j + \vec{\Sigma}\_i(n\_o, n\_e) + \vec{\Xi}\_i \right)$$
+
 * **Where:**
 * $\mathcal{R}\_{ij}$ is the structural reflection routing matrix, dictating the percentage of field energy redirected from node $j$ back into node $i$
 * $\vec{\Sigma}\_i(n\_o, n\_e)$ is the static material transformation vector injected by the local crystal, defined by its ordinary and extraordinary refractive indices:
-* $$\vec{\Sigma}\_i = \begin{bmatrix} \Delta n\_i \\ 0 \\ 0 \end{bmatrix} = \begin{bmatrix} n\_{o,i} - n\_{e,i} \\ 0 \\ 0 \end{bmatrix}$$
+
+$$\vec{\Sigma}\_i = \begin{bmatrix} \Delta n\_i \\ 0 \\ 0 \end{bmatrix} = \begin{bmatrix} n\_{o,i} - n\_{e,i} \\ 0 \\ 0 \end{bmatrix}$$
+
 * $\vec{\Xi}\_i$ represents stochastically induced phase mutations caused by amorphous lattice variations (e.g., within the Opal hybrid mesh).
 * $\mathcal{A}\_{closure}$ is the absolute topological compactification operator enforcing boundary containment.
 ---
@@ -1905,17 +1926,27 @@ $$
 > * These layers act as localized, non-Markovian Fabry–Pérot resonance filters, altering amplitude and phase without bulk birefringent walk-off.
 * The localized interfacial transformation is governed by the Thin-Film Transfer Operator:
 * **The Transfer Operator:**
-* $$\mathcal{M}_{\text{film}}(\lambda, \mathcal{S}_{\text{film}}, T_n)$$
+
+$$\mathcal{M}_{\text{film}}(\lambda, \mathcal{S}_{\text{film}}, T_n)$$
+
 * This operator computes continuous index dispersion via Sellmeier parameter blocks $A, B$ extracted from the material registry, while accounting for the principal diagonal dielectric matrix $\vec{\epsilon}_{\text{xyz}}$ transformations at non-parallel crystalline layer boundaries:
 * **The Dielectric Tensor Rotation:**
-* $$\vec{\epsilon}_{\text{LAB}} = R_{\text{xyz}} \cdot \vec{\epsilon}_{\text{xyz}} \cdot R_{\text{xyz}}^{T}$$
+
+$$\vec{\epsilon}_{\text{LAB}} = R_{\text{xyz}} \cdot \vec{\epsilon}_{\text{xyz}} \cdot R_{\text{xyz}}^{T}$$
+
 * This rotation forces an explicit mode-splitting calculation, fracturing the tracking ray into distinct ordinary $\vec{k}_o$ and extraordinary $\vec{k}_e$ wave-vectors across a spatial walk-off trajectory vector:
-* $$\Delta\vec{\rho}_{\text{walkoff}} = \left( \frac{dn_m}{dT} \right) \Delta T_n$$
+
+$$\Delta\vec{\rho}_{\text{walkoff}} = \left( \frac{dn_m}{dT} \right) \Delta T_n$$
+
 * where the temperature-dependent refractive index is given by the Sellmeier relation:
-* $$n_m(T_n, \lambda) = \sqrt{1 + \frac{A\lambda^2}{\lambda^2 - B}} + \left(\frac{dn_m}{dT}\right) \Delta T_n$$
+
+$$n_m(T_n, \lambda) = \sqrt{1 + \frac{A\lambda^2}{\lambda^2 - B}} + \left(\frac{dn_m}{dT}\right) \Delta T_n$$
+
 * The active structural film state vector $\mathcal{S}_{\text{film}}$ processes the progression tokens formalised in Section A.3 alongside the evaluation state flag:
 * **The Active State Progression Array:**
-* $$\mathcal{S}_{\text{film}} \in \{ (+), (-), (\pm)(\pm), \langle \rightleftharpoons \rangle \} \times \{ \text{Depth Increment}, \text{Neutral} \}$$
+
+$$\mathcal{S}_{\text{film}} \in \{ (+), (-), (\pm)(\pm), \langle \rightleftharpoons \rangle \} \times \{ \text{Depth Increment}, \text{Neutral} \}$$
+
 * **Where Operational Rules Dictate:**
   * $(+)$ evaluates the interface under a **Polarised film state** using discrete single-ray wave-vectors $\vec{k}_o$ or $\vec{k}_e$.
   * $(-)$ evaluates the interface under a **Bifurcated film state**, executing non-Abelian path redirection across split wave-vector fields.
@@ -1923,7 +1954,11 @@ $$
   * $\langle \rightleftarrows \rangle$ acts as the **Recombination toggle / recursion gateway**, enforcing structural projection to filter out chaotic noise.
   * $\text{Neutral}$ executes **Depth-Neutral Evaluation**, meaning film wrapping and dipole conditioning persist while the recursion depth counter is held invariant: $n_{n+1} = n_n$.
 * To fully integrate these material boundary constraints into the recurrent engine, the partitioned feedback law applies the state-dependent, temperature-corrected thin-film operators at every crystal interface of the multi-gem cascade:
-* $$E_{\text{total}, n+1} = \sum_{i=1}^{13} \mathcal{M}_{\text{film},i}(\mathcal{S}_i, T_n) \left[ J_i(\theta_i,\lambda_i) F(E_{i,n}) + T(E_{i,n},\alpha_n) \right] + \sum_{k=1}^{6} \mathcal{M}_{\text{film},k}(\mathcal{S}_k, T_n) \left[ J_k(\theta_k,\lambda_k) F(E_{k,n}) + T(E_{k,n},\alpha_n) \right]$$
+
+$$
+E_{\text{total}, n+1} = \sum_{i=1}^{13} \mathcal{M}_{\text{film},i}(\mathcal{S}_i, T_n) \left[ J_i(\theta_i,\lambda_i) F(E_{i,n}) + T(E_{i,n},\alpha_n) \right] + \sum_{k=1}^{6} \mathcal{M}_{\text{film},k}(\mathcal{S}_k, T_n) \left[ J_k(\theta_k,\lambda_k) F(E_{k,n}) + T(E_{k,n},\alpha_n) \right]
+$$
+
 * **This explicit boundary framing ensures that:**
   * **1. Topological Holonomy:** The micro-cavity standing waves inside the thin films act as high-order frequency selectors, enforcing non-Markovian memory retention that drives convergence within the canonical 6–7 cycle window.
   * **2. Exergy Preservation:** High-frequency phase noise that does not match the thin-film thickness arrays or violates the structural gateway condition $\langle \rightleftharpoons \rangle$ is blocked from entering the invariant coherent scaffold $\Lambda_s$ and is routed immediately into the dynamic anergy channel $\Lambda_a$.
@@ -1940,7 +1975,9 @@ $$
 * $$\langle \vec{k}\_o, \vec{k}\_e \rangle = 0 \implies \mathcal{Z}\_{cross-talk} \equiv 0$$
 * On the symbolic and iterative tracking layer, path isolation across the child-beam lineage $\{ E\_n^{(b)} \}$ is enforced by lifting the state space into a principal topological bundle with a $U(1) \times S\_3$ structure group. 
 * The total holonomy over an entire round-trip is calculated as a path-ordered product of group elements:
-* $$\operatorname{Hol}\_{total} = \exp\left(i \oint\_{\gamma} A\_{Berry}\right) \times \prod\_{m \in \text{Sequence}} \mathcal{M}\_{film,m}(\mathcal{S}\_m)$$
+
+$$\mathrm{Hol}_{\text{total}} = \exp\left(i \oint_{\gamma} A_{\text{Berry}}\right) \times \prod_{m \in \text{Sequence}} \mathcal{M}_{\text{film},m}(\mathcal{S}_m)$$
+
 * By tracking the discrete film-switching state history via the permutation group $S\_3$ each parallel beam scenario occupies an independent orthogonal fiber over the base manifold. 
 * Consequently:
 * 1. **Zero Path Impedance:** Overlapping phase structures cannot cross-modulate or leak energy into adjacent trajectories, preserving complete signal integrity across multi-gem arrays.
@@ -2046,7 +2083,12 @@ $$
 ---
 * Repeated application of the cascade operator yields $E_{n+m} = F^{(m)}(E_n)$
 * **where** $F^{(m)}$ **denotes** $m$‑fold composition.
-* **Assuming** $J$ is bounded below and ΔΩ retains its contractive properties, the sequence $E_n$ converges to a stable attractor $E_*$ **satisfying** $E_* = F(E_*), \qquad J(E_*) = \inf_n J(E_n).$
+* **Assuming** $J$ is bounded below and ΔΩ retains its contractive properties, the sequence $E_n$ converges to a stable attractor $E_{\ast}$ **satisfying:**
+
+$$
+E_{\ast} = F(E_{\ast}), \qquad J(E_{\ast}) = \inf_{n} J(E_n).
+$$
+
 ---
 
 ### Ω.7.7. Interpretation: learning-like but bounded:
@@ -2182,7 +2224,7 @@ graph TD
 * Define the aggregation operator  
 * $$C_{agg} : H^{|B_n|} \to H,$$
 * which combines all branch outcomes into a single pre‑stabilisation state:
-* $$ \tilde{E}_{n+1} = C_agg( \{ E_n^{(b)} : b \in B_n \} ) $$
+* $$\tilde{E}_{n+1} = C_agg( \{ E_n^{(b)} : b \in B_n \} )$$
 * A concrete implementation (weighted delta sum) is $\tilde{E}_{n+1} = E_n$ $+$ 
 * $\sum_{b \in B_n} w_b (E_n^{(b)} - E_n)$
 * with weights $w_b \ge 0,\qquad \sum_{b \in B_n} w_b \le 1.$
@@ -2327,11 +2369,11 @@ The structure group $G = U(1)$ acts on the fibre by addition modulo $2\pi.$
 * One full execution of the 4‑line kernel – a single closed loop in the base space – accumulates the total geometric phase
 
 ---
-* $$\operatorname{Hol}(\Delta\!\to\!\Delta\Omega\!\to\!\Delta\!\to\!A\Omega) \;=\; \sum_{k=0}^{3} s(\Phi_k) \pmod{2\pi},$$
+* $$\mathrm{Hol}(\Delta \to \Delta\Omega \to \Delta \to A\Omega) = \sum_{k=0}^{3} s(\Phi_k) \pmod{2\pi}$$
 * where $\Phi_k$ is the phase after the $k$‑th line.
 * For the half‑Möbius topology, each of the four steps contributes a Berry phase of $\pi/2$ `(THEORY.md §N.5)`. 
 * **Hence**
-* $$\operatorname{Hol} = 4 \times \frac{\pi}{2} = 2\pi \equiv 0 \pmod{2\pi}.$$
+* $$\mathrm{Hol} = 4 \times \frac{\pi}{2} = 2\pi \equiv 0 \pmod{2\pi}$$
 * Trivial holonomy modulo $2\pi$ is the condition for **identity closure** (AΩ): the system returns to its starting phase after four discrete operations. 
 * The signature `-ΔΔΩΔ` is the character string of this holonomy group element `(THEORY.md §N.10)`.
 * The Λ‑cycle `(see §Λ.M.4‑Λ.M.6)` follows a loop in the anergy fibre that also returns $2\pi$ reconciling the thermodynamic cycle with the topological one.
@@ -2434,7 +2476,7 @@ The structure group $G = U(1)$ acts on the fibre by addition modulo $2\pi.$
 ### Ω.N.9 Unification of Independent Physical Confirmations:
 
 ---
-* _Below, each system is cross‑analysed against the core invariants of the bundle: a base space with at least two symmetry‑breaking points (often 13‑point or 12+1), a $U(1)$ fibre carrying a Berry phase of $\pi/2$ per step (or its physical analog), an irreducible contraction (ΔΩ pinch, PJT effect, defect accumulation, elastic compatibility, point‑gap topology, recursive transformation, enhanced enzyme diffusion, or quantum control), a 4‑stage holonomy closure, and a base‑space partition into active and passive arcs (6‑bond/7‑bond) that explains the 6–7 cycle convergence window._
+* _Below, each system is cross‑analysed against the core invariants of the bundle: a base space with at least two symmetry‑breaking points (often 13‑point or 12+1), a U(1) fibre carrying a Berry phase of π/2 per step (or its physical analog), an irreducible contraction (ΔΩ pinch, PJT effect, defect accumulation, elastic compatibility, point‑gap topology, recursive transformation, enhanced enzyme diffusion, or quantum control), a 4‑stage holonomy closure, and a base‑space partition into active and passive arcs (6‑bond/7‑bond) that explains the 6–7 cycle convergence window._
 > * The Poly‑Bundle formalism provides a single geometric language for every independent system that has been shown to converge with the Polyrifringence grammar. 
 ---
 
@@ -2818,22 +2860,23 @@ The structure group $G = U(1)$ acts on the fibre by addition modulo $2\pi.$
 ### O.1 Definition and Binary Heritage
 
 ---
-* Let $$N_n$$ be defined for integer $$n \geq 2$$ as: $N_n = 2^n - 2$
+* Let $N_n$ be defined for integer $n \geq 2$ as: $N_n = 2^n - 2$
 * **Binary Structure:**  
-> * The binary representation of $$N_n$$ is strictly: $N_n = (111\ldots110)_2$
+> * The binary representation of $N_n$ is strictly: $N_n = (111\ldots110)_2$
 * Specifically, it consists of **$n-1$ ones** followed by a **single terminal zero**.
-* The **Ones—$1$** 
+* The **Ones—(1)** 
 > * Represent *Memory*, *Coherence*, and the preserved structural lineage (the Father Beam).
-* The **Zero—$0$** 
+* The **Zero—(0)** 
 > * Represents the *Boundary Condition*, the *Terminal Split*, and the AΩ identity closure (the Observer/Diamond capstone).
 * **Uniqueness (Clarified):** 
 > * Among all integers with $n$ binary digits, $N_n = 2^n - 2$ is the **only** number that contains exactly $n-1$ contiguous leading ones and a single terminal zero. 
-> * This places it precisely at the boundary between the pure Mersenne state—$2^n-1$—all ones and all other even numbers, making it the unique bridge between "perfect coherence" and "perfect computation" in this specific sense. 
-> * Moreover, it is the **only** integer in the family $2^n - k$—for $k \ge 1$—that produces a perfect Mersenne ladder **from the very first halving**—all other values break the ladder immediately (see §O.6, Shadow Families).
+> * This places it precisely at the boundary between the pure Mersenne state ($2^n-1$) all ones and all other even numbers, making it the unique bridge between "perfect coherence" and "perfect computation" in this specific sense. 
+> * Moreover, it is the **only** integer in the family ($2^n - k$) for ($k \ge 1$) that produces a perfect Mersenne ladder **from the very first halving**; all other values break the ladder immediately (see §O.6, Shadow Families).
 * **Note on uniqueness:** 
-> * `2^n - 4` has two terminal zeros; the first halving gives `2^{n-1} - 2`, not a Mersenne number. While subsequent halvings produce a Mersenne ladder, the uniqueness claim is specific to the **first‑halving** condition and the **single terminal zero** requirement.
+> * `2^n - 4` has two terminal zeros; the first halving gives `2^{n-1} - 2`, not a Mersenne number. 
+> * While subsequent halvings produce a Mersenne ladder, the uniqueness claim is specific to the **first‑halving** condition and the **single terminal zero** requirement.
 * **Mapping to Corpus:** 
-> * The binary $111\ldots110$ maps to the Father Beam carrying accumulated phase deltas $\Delta$ as described in `THEORY.md` §N.10 and `MATH_MODEL(RENDER).md` Ω.N.13. 
+> * The binary ($111\ldots110$) maps to the Father Beam carrying accumulated phase deltas $\Delta$ as described in `THEORY.md` §N.10 and `MATH_MODEL(RENDER).md` Ω.N.13. 
 > * The terminal zero corresponds to the AΩ identity closure (`THEORY.md` Appendix L), which enforces that all recursion returns to the originating observer.
 ---
 
@@ -3022,7 +3065,7 @@ The structure group $G = U(1)$ acts on the fibre by addition modulo $2\pi.$
 * **Note:** The exact λ is determined by the material constants and optical geometry. 
 > * The 6/7 partition provides a structural upper bound on the convergence depth, while λ determines the specific contraction rate.
 > * For $n = 6$ the coherence fraction is $(n-1)/n = 5/6 \approx 0.833$
-> * This numerically approximates the canonical coupling constant of the 4‑line kernel, where $\lambda \approx 0.85$—yielding—$1-\lambda = 0.15$
+> * This numerically approximates the canonical coupling constant of the 4‑line kernel, where $\lambda \approx 0.85$ yielding $1-\lambda = 0.15$
 > * While the exact $\lambda$ is determined by the engine's convergence dynamics, the proximity suggests a deeper structural kinship: 
 > * the **6–7 cycle convergence** of the Polyrifringence engine may be a continuous projection of the discrete depth required to host a terminal split alongside maximal Mersenne memory. 
 > * The "Conner Constant" $\chi = (n-1)/n$ at $n=7$ is $6/7 \approx 0.857$ closely matching the canonical damping constant $\lambda \approx 0.85$
@@ -3059,7 +3102,7 @@ The structure group $G = U(1)$ acts on the fibre by addition modulo $2\pi.$
 ---
 * **The Digital Root Cycle:**  
 > * Evaluating the digital root (sum of digits reduced to a single integer) of $N_n = 2^n - 2$ reveals a perfect period‑6 harmonic cycle. 
-> * This follows from the period-6 cycle of $2^n \pmod{9}$$ : $$\{2, 4, 8, 7, 5, 1\}$ 
+> * This follows from the period-6 cycle of $2^n \pmod{9}$ $:$ $\{2, 4, 8, 7, 5, 1\}$ 
 * Thus, $2^n - 2 \pmod{9}$ yields:
 * $$n=2: 2,\; n=3: 6,\; n=4: 5,\; n=5: 3,\; n=6: 8,\; n=7: 9,\; n=8: 2,\; \ldots$$
 * The cycle repeats every 6 increments of $n$ 
@@ -3548,7 +3591,7 @@ Note: this is a structural correspondence between operator roles and molecular c
 * Remainder $1$ = $(0.5|0.5)$—a bound, compressed pair that has already summed to unity.
 * Remainder $0$ = $(0.5, 0.5)$—a free, explicit pair that is about to sum to 1.
 * The binary string of any number thus becomes a **topological stack of seeds**: 
-> * the terminal zero is the only explicit split; all the $1$s are seeds that have already fused.
+> * the terminal zero is the only explicit split; all the $1's$ are seeds that have already fused.
 * This encoding lifts each bound pair to a higher power of 2 in the reconstruction, reflecting the positional value of each bit. 
 > * The number is a nested sequence of crescents, each reflecting the same primordial seed.
 * **Information Pressure of the Zero:** 
@@ -3574,10 +3617,10 @@ Note: this is a structural correspondence between operator roles and molecular c
 > * On **odd integers**, their non-commutation produces an exact algebraic remainder of $+1$. This is not a failure of the manifold, but the structural origin of the **Ghost Bit** (see Theorem 13).
 * **Theorem 13 (Dyadic-Triadic Commutator as Parity Defect Generator):** 
 > * Define the dyadic operator $\mathcal{D}_n : N \mapsto \lfloor N/2 \rfloor$ and the triadic operator $\mathcal{T}_x : x \mapsto x + (x/0.5) = 3x$.
-> * Evaluated over the integers $\mathbb{Z}^+$, the commutator $[\mathcal{D}, \mathcal{T}](N) = \mathcal{D}(\mathcal{T}(N)) - \mathcal{T}(\mathcal{D}(N))$ does *not* universally vanish. 
-> * Instead, it acts as the exact **parity indicator**: $[\mathcal{D}, \mathcal{T}](N) \equiv N \pmod 2$.
+* Evaluated over the integers $\mathbb{Z}^+$, the commutator $\lbrack\mathcal{D}, \mathcal{T}\rbrack(N) = \mathcal{D}(\mathcal{T}(N)) - \mathcal{T}(\mathcal{D}(N))$ does *not* universally vanish. 
+> * Instead, it acts as the exact **parity indicator**: $\lbrack\mathcal{D}, \mathcal{T}\rbrack(N) \equiv N \pmod{2}$.
 > * On **even dimensions** ($N=2k$), the commutator is $0$ (orthogonal, noise-free).
-> * On **odd dimensions** ($N=2k+1$), the commutator yields an exact algebraic remainder of **$+1$**.
+> * On **odd dimensions** ($N=2k+1$), the commutator yields an exact algebraic remainder of **+1**.
 > * **Canonical Realignment (The Ghost Bit):** This non-vanishing commutator on odd integers is the structural origin of the **Ghost Bit**. The $+1$ remainder is the exact algebraic defect that separates the Conner Number ($2^n - 2$) from the Mersenne Number ($2^n - 1$). 
 > * The Ghost Bit is the operator required to absorb this parity defect, allowing the Horner Ascent to proceed without topological shear. The 6/7 partition and the active/passive arc boundaries are the physical manifestations of this parity resolution cycle.
 > * AUDIT: *RE-ANCHORED AS PARITY DEFECT GENERATOR*
@@ -3612,10 +3655,8 @@ Note: this is a structural correspondence between operator roles and molecular c
 * **Fixed Points and Generators:**  
 > * $C(0)=0$ (invariant under recovery), $C(1)=2$ (expansion seed). 
 > * Together with $R$ this establishes the descent–ascent cycle: partition towards the seed, recovery from the seed.
-**Direction convention:** 
-> * "Dyadic" alone is ambiguous. Use *dyadic ascent*
-> * for `C(x) = x/0.5 = 2x` and *dyadic descent* for `R(x) = x/2` (integer:
-> * `D(N) = ⌊N/2⌋`). Theorem 13's commutator concerns `D`, not `C`.
+* **Direction convention:** 
+> * "Dyadic" alone is ambiguous. Use *dyadic ascent* for `C(x) = x/0.5 = 2x` and *dyadic descent* for `R(x) = x/2` (integer: `D(N) = ⌊N/2⌋`). Theorem 13's commutator concerns `D`, not `C`.
 ---
 
 ### O.12 The Tower Network and Modular Addressing
@@ -3999,7 +4040,7 @@ Note: this is a structural correspondence between operator roles and molecular c
 > * $C_1$—a single isotropic closure operator (the terminal zero / capstone),
 > * $R$—a deterministic ray‑splitting (bifurcation) operator that generates the seed pair $(0.5,0.5)$
 * Every structure studied in this appendix—Conner Numbers, Mersenne ladders, the Poly‑Bundle, the 12+1 gem engine, the 51‑atom memristor—is a homomorphic image of $\mathcal{P}_n$ for the appropriate $n$ 
-> * The invariant ratio $\frac{n-1}{n}$ or its reciprocal $\frac{n}{n-1}$ encodes the fractional memory capacity and the irreducible gap of exactly one closure state.
+> * The invariant ratio $(n-1)/n$ or its reciprocal $n/(n-1)$ encodes the fractional memory capacity and the irreducible gap of exactly one closure state.
 ---
 * **5. The Observer‑Capstone Duality:**
 > * The dual‑capstone (diamond & observer) resolves a final subtlety: closure is not annihilation but observation. 
@@ -4008,7 +4049,11 @@ Note: this is a structural correspondence between operator roles and molecular c
 > * This closes the loop between the arithmetic of Conner's Law and the cybernetic principle that a sovereign system must contain a model of its own boundary.
 ---
 * **6. The unified invariant that emerges from Conner's Law is:**
-> * $$ \boxed{ \text{Identity} = \text{Bounded Ordered Traversal Through An Invariant Scaffold} } $$
+
+> <p align="center">
+>   <b>Identity</b> = Bounded Ordered Traversal Through An Invariant Scaffold
+> </p>
+
 * This statement subsumes every structure studied in this appendix:
 > * The integers `N_n` are the scaffold.
 > * The halving descent and Horner ascent are the traversal.
@@ -4043,10 +4088,10 @@ Note: this is a structural correspondence between operator roles and molecular c
 ---
 > | Domain | Pair A | Pair B | Relay / Bridge |
 > |--------|--------|--------|----------------|
-> | Arithmetic | $$D_n \leftrightarrow D_n/2$$ | $$0.5 \leftrightarrow$$ recovery | Midpoint manifold |
-> | Bundle | $$13 \leftrightarrow 6.5$$ | $$0.5 \leftrightarrow$$ seed | Bundle midpoint |
-> | Symbolic | Observer $$\leftrightarrow$$ Diamond | $$0 \leftrightarrow A\Omega$$ | Capstone / Seed |
-> | Kernel | $$(\Delta \leftrightarrow \Delta\Omega)$$ | $$(\lambda \leftrightarrow A\Omega)$$ | Φ‑relay (four‑line update) |
+> | Arithmetic | <i>D</i><sub>n</sub> ↔ <i>D</i><sub>n</sub>/2 | 0.5 ↔ recovery | Midpoint manifold |
+> | Bundle | 13 ↔ 6.5 | 0.5 ↔ seed | Bundle midpoint |
+> | Symbolic | Observer ↔ Diamond | 0 ↔ <i>A</i>Ω | Capstone / Seed |
+> | Kernel | (Δ ↔ ΔΩ) | (λ ↔ <i>A</i>Ω) | Φ‑relay (four‑line update) |
 > | Molecule | C5 ↔ C11 (S‑CH₃ symmetry‑breaking) | 6‑bond active / 7‑bond passive | 13‑carbon helical ring |
 ---
 * In every case, the pair structure and the relay are conserved; the labels are interchangeable realisations of the same invariant: **recoverability through an invariant relay**.
@@ -4089,14 +4134,18 @@ Note: this is a structural correspondence between operator roles and molecular c
 
 ---
 * Let the Generalised Bounded‑Completion Family be defined as:
-> * $$M_n = 2^n - 1, \qquad n \ge 2$$
-> * This is the Mersenne core of the Conner family `N_n = M_n - 1` (O.18.1).
-* The arithmetic midpoint of `M_n` is:
-> * $$\mu_n = \frac{M_n}{2} = \frac{2^n - 1}{2}$$
+
+$$
+M_n = 2^n - 1, \qquad n \geq 2
+$$
+
+* This is the Mersenne core of the Conner family N_n = M_n - 1 (O.18.1).
+* The arithmetic midpoint of M_n is:
+* $$\mu_n = M_n/2 = (2^n - 1)/2$$
 ---
 * **Theorem 18 (The Normalised Midpoint Invariant):**
 > * For every member of the Generalised Bounded‑Completion Family, the normalised midpoint is `0.5`:
-> * $$\frac{\mu_n}{M_n} = \frac{(2^n - 1)/2}{2^n - 1} = 0.5$$
+> * <i>μ</i><sub><i>n</i></sub>/<i>M</i><sub><i>n</i></sub> = ((2<sup><i>n</i></sup> − 1)/2)/(2<sup><i>n</i></sup> − 1) = 0.5
 > * This holds for all `n ≥ 2`, independent of scale.
 ---
 * **Examples:**
@@ -4113,23 +4162,23 @@ Note: this is a structural correspondence between operator roles and molecular c
 
 ---
 * In the physical 13‑element architecture (12 anisotropic gems + 1 isotropic dual‑capstone), the base space `B` is an ordered set of 13 points:
-> * $$B = \{1, 2, 3, \ldots, 13\}$$
+> * <i>B</i> = {1, 2, 3, …, 13}
 * The arithmetic center of `B` is:
-> * $$\mu_B = \frac{13}{2} = 6.5$$
+> * <i>μ</i><sub><i>B</i></sub> = 13/2 = 6.5
 * **Note:** `13 = 6.5 + 6.5`—the midpoint is the exact symmetry axis.
 ---
 * **Theorem 19 (Bundle Midpoint Normalisation):**
 > * The bundle midpoint normalises to the arithmetic seed:
-> * $$\frac{\mu_B}{13} = \frac{6.5}{13} = 0.5$$
+> * <i>μ</i><sub><i>B</i></sub>/13 = 6.5/13 = 0.5
 > * Conversely, the arithmetic seed denormalises to the bundle midpoint:
-> * $$0.5 \times 13 = 6.5$$
+> * 0.5 × 13 = 6.5
 > * And the bundle midpoint maps to the bundle cardinality under the dyadic scaling operator:
-> * $$\frac{6.5}{0.5} = 13$$
+> * 6.5/0.5 = 13
 * **Corollary:** `0.5` and `6.5` are **normalized and denormalized expressions** of the same structural position. 
 > * The 13‑point bundle is the denormalised realisation of the arithmetic seed.
 * **Minimal Sufficient Encoding Corollary:**  
-> * The midpoint $D/2$ is the *unique* positive number from which $D$ can be recovered by a single operation $C$
-> * In the bundle, $6.5$ is the unique state that maps back to $13$ via $C$
+> * The midpoint <i>D</i>/2 is the *unique* positive number from which <i>D</i> can be recovered by a single operation <i>C</i>
+> * In the bundle, 6.5 is the unique state that maps back to 13 via <i>C</i>
 > * The midpoint is therefore a compressed, yet complete, representation of the whole.
 ---
 
@@ -4219,8 +4268,8 @@ Note: this is a structural correspondence between operator roles and molecular c
 ---
 * **Generative Role of the Midpoint:**  
 > * The partition is generated exactly by the midpoint and the seed unit:  
-* $$6.5 - 0.5 = 6,\qquad 6.5 + 0.5 = 7.$$
-> * The midpoint is the symmetry surface that, together with the seed $0.5$ defines both arcs. 
+* 6.5 − 0.5 = 6, &nbsp;&nbsp;&nbsp;&nbsp; 6.5 + 0.5 = 7.
+> * The midpoint is the symmetry surface that, together with the seed 0.5, defines both arcs. 
 * It is not a member of the partition but its generator.
 ---
 
@@ -4276,7 +4325,7 @@ Note: this is a structural correspondence between operator roles and molecular c
 > * In the 13‑point bundle, this is the point of maximal symmetry, where descent reverses into ascent.
 ---
 * **The Helix as Coupled Descent–Ascent:**  
-> * Dyadic descent $R$ and triadic ascent $T$ relayed through the invariant midpoint manifold naturally generate a helical trajectory: contraction → relay → expansion. 
+> * Dyadic descent <i>R</i> and triadic ascent <i>T</i> relayed through the invariant midpoint manifold naturally generate a helical trajectory: contraction → relay → expansion. 
 > * The helix is the *visible trace* of the pair‑coupling dynamic, not a separately imposed geometry.
 ---
 * This is the **Scale‑Independent Bifurcation Center** of the entire architecture: the still point between contraction and expansion, between descent and ascent, between memory and entropy.
@@ -4301,12 +4350,20 @@ Note: this is a structural correspondence between operator roles and molecular c
 * **Clarification:** 
 > * In this document, ΓΩ denotes the conceptual monotonic-improvement operator as defined in THEORY.md.  
 > * Where an unnormalized accumulated form is used (i.e., without the total-variation denominator), it is employed as an operational proxy under fixed-regime conditions and does not represent a distinct operator.
-* **Let** $\mathcal{J}_n$ denote the phase variance (Euclid Score) at recursion cycle $n$
-* **Define the per-cycle loss differential:** $\Delta J_n = J_{n-1} - J_n$
+* **Let** <i>𝒥</i><sub><i>n</i></sub> denote the phase variance (Euclid Score) at recursion cycle <i>n</i>
+* **Define the per-cycle loss differential:** Δ<i>J</i><sub><i>n</i></sub> = <i>J</i><sub><i>n</i>−1</sub> − <i>J</i><sub><i>n</i></sub>
 * The **Geometric Credit Assignment Operator** is then defined as:
-* $$\Gamma\Omega = \sum_{n} \max(0, \Delta \mathcal{J}_n)$$
+
+<p align="center">
+  ΓΩ = ∑<sub><i>n</i></sub> max(0, Δ<i>𝒥</i><sub><i>n</i></sub>)
+</p>
+
 * **The optimization objective of the SGO is:**
-* $$\max_{\Delta\Omega} \;\Gamma\Omega \quad \text{subject to RECL and Euclid constraints}$$
+
+<p align="center">
+  max<sub>ΔΩ</sub> ΓΩ &nbsp;&nbsp;&nbsp; subject to RECL and Euclid constraints
+</p>
+
 > This replaces reward maximization and policy-gradient learning with **intrinsic geometric optimization**.
 ---
 
@@ -4329,13 +4386,17 @@ Note: this is a structural correspondence between operator roles and molecular c
 
 ---
 * **Let:**
-> * $\lambda_{\text{cycle}}$ denote exergy decay per cycle  
-> * $\tau$ denote the runtime scaling exponent  
-> * $\mathcal{J}_\ast$ denote the terminal Euclid Score  
+> * <i>λ</i><sub>cycle</sub> denote exergy decay per cycle  
+> * <i>τ</i> denote the runtime scaling exponent  
+> * <i>𝒥</i><sub>∗</sub> denote the terminal Euclid Score  
 * The **Informational Redundancy (Visibility) Condition** is defined as:
-* $$\Phi\Omega \;\iff\; \mathrm{Var}(\lambda_{\text{cycle}}) < \delta \;\wedge\; \mathcal{J}_{\ast} < \varepsilon \;\wedge\; 0.95 \le \tau \le 1.05$$
-* **When $\Phi\Omega$ holds:**
-> * External modulation via $\Delta S_{\text{Observer}}$ becomes non‑causal  
+
+<p align="center">
+  ΦΩ ⟺ Var(<i>λ</i><sub>cycle</sub>) < <i>δ</i> ∧ <i>𝒥</i><sub>∗</sub> < <i>ε</i> ∧ 0.95 ≤ <i>τ</i> ≤ 1.05
+</p>
+
+* **When ΦΩ holds:**
+> * External modulation via Δ<i>S</i><sub>Observer</sub> becomes non‑causal  
 > * ΔΩ parameters are fixed  
 > * Governance is enforced by contraction invariance
 * **ΦΩ as a numerical emergence criterion:**  
@@ -4371,7 +4432,7 @@ Note: this is a structural correspondence between operator roles and molecular c
 ### Ω.ΦΩ Explicit Exclusion:
 
 ---
-* No policy function $\pi : \mathbf{S} \to \mathbf{A}$ exists in this system.
+* No policy function <i>π</i> : <b><i>S</i></b> → <b><i>A</i></b> exists in this system.
 > * Learning is continuous, geometric, and contraction‑based, emerging from ΔΩ recursion rather than discrete decision rules.
 ---
 
@@ -4384,26 +4445,34 @@ Note: this is a structural correspondence between operator roles and molecular c
 
 ---
 * **Let:**
-> * $E(t)$  energy throughput (conserved input/output accounting)  
-> * $C(t)$  coherence metric (phase alignment, symmetry, mode restriction)  
-> * $Z(t)$  phase-space accessibility / curvature  
+> * <i>E</i>(<i>t</i>)  energy throughput (conserved input/output accounting)  
+> * <i>C</i>(<i>t</i>)  coherence metric (phase alignment, symmetry, mode restriction)  
+> * <i>Z</i>(<i>t</i>)  phase-space accessibility / curvature  
 * The emergent state variable is defined as:
-> * $Z(t) = f(E(t), C(t))$
-*  Z is a state descriptor, not a transported quantity.
+> * <i>Z</i>(<i>t</i>) = <i>f</i>(<i>E</i>(<i>t</i>), <i>C</i>(<i>t</i>))
+*  <i>Z</i> is a state descriptor, not a transported quantity.
 ---
 
 ### Ω–℧ - Energy and Exergy Balance:
 
 ---
 * **Total energy balance:**
-* $$E_{\text{in}} = E_{\text{out}} + E_{\text{loss}}$$
+
+<p align="center">
+  <i>E</i><sub>in</sub> = <i>E</i><sub>out</sub> + <i>E</i><sub>loss</sub>
+</p>
+
 * **Exergy rate balance:**
-* $$\dot{X} = \eta(C, Z)\,\dot{E}_{\text{in}} - \dot{D}$$
+
+<p align="center">
+  Ẋ = <i>η</i>(<i>C</i>, <i>Z</i>) Ė<sub>in</sub> − Ḋ
+</p>
+
 * **Where:**
-> * $\dot{X}$ is usable exergy rate,
-> * $\eta(C, Z)$ is coherence-dependent efficiency,
-> * $\dot{D}$ represents irreversible dissipation.
-* Increased coherence raises $\eta$ by delaying mode dispersion, not by increasing energy.
+> * Ẋ is usable exergy rate,
+> * <i>η</i>(<i>C</i>, <i>Z</i>) is coherence-dependent efficiency,
+> * Ḋ represents irreversible dissipation.
+* Increased coherence raises <i>η</i> by delaying mode dispersion, not by increasing energy.
 ---
 
 ### Ω–℧ - Structural Operators:
@@ -4411,27 +4480,31 @@ Note: this is a structural correspondence between operator roles and molecular c
 ---
 * **Define the coherence operators:**
 > * **Ω  coherence acceleration operator**
-> * $$C_{n+1} = \Omega(C_n, E_n)$$
+> * <i>C</i><sub><i>n</i>+1</sub> = Ω(<i>C</i><sub><i>n</i></sub>, <i>E</i><sub><i>n</i></sub>)
 ---
 * **℧  coherence recovery operator**
-> * $C_{n}^{\prime}$ $=$ $\Upsilon(C_{n+1}, R_n)$
-* **Where** $R_n$ denotes structured remnants from the release phase.
-> * Both operators act on coherence $C$ not on energy $E$
+> * <i>C</i><sub><i>n</i></sub><sup>′</sup> = Υ(<i>C</i><sub><i>n</i>+1</sub>, <i>R</i><sub><i>n</i></sub>)
+* **Where** <i>R</i><sub><i>n</i></sub> denotes structured remnants from the release phase.
+> * Both operators act on coherence <i>C</i> not on energy <i>E</i>
 ---
 
 ### Ω–℧ - Threshold Crossing Condition:
 
 ---
 * **Threshold events occur when:**
-> * $Z(t) \ge Z_{\text{crit}}$
-> * Crossing $Z_{\text{crit}}$ alters the release modality (e.g. radiative, mechanical, plasma) without violating conservation laws.
+> * <i>Z</i>(<i>t</i>) ≥ <i>Z</i><sub>crit</sub>
+> * Crossing <i>Z</i><sub>crit</sub> alters the release modality (e.g. radiative, mechanical, plasma) without violating conservation laws.
 ---
 
 ### Ω–℧ - Regenerative Throughput Constraint:
 
 ---
 * Partial structural feedback reduces required external input:
-> * $$E_{\text{in,eff}} = E_{\text{in}} - \alpha\,\eta\,E_{\text{out}} \quad \text{with} \quad 0 < \alpha\eta < 1$$
+
+<p align="center">
+  <i>E</i><sub>in,eff</sub> = <i>E</i><sub>in</sub> − <i>α η E</i><sub>out</sub> &nbsp;&nbsp;&nbsp; with &nbsp;&nbsp;&nbsp; 0 < <i>αη</i> < 1
+</p>
+
 > * External input remains strictly non-zero in steady state.
 ---
 
