@@ -4820,7 +4820,7 @@ Note: this is a structural correspondence between operator roles and molecular c
 > * GPU implementations increase numerical precision only.
 > * CPUxGPU hybrids preserve identical bounds.
 > * The operator formalizes bounded structural learning without agency.
----ometry such that:
+* Geometry such that:
 * 0 &lt; −<i>d</i>(exergy) / <i>dn</i>
 > * and the magnitude of decay decreases monotonically over successive cycles.
 ---
