@@ -5864,12 +5864,13 @@ $$
 * The following schematic represents the operational geometry of the system.  
 * Energy throughput and coherence conditioning are explicitly decoupled.
 ---
- ```text
+```text
+>>>Acyclic Transducer Variation (Orthogonal Waveguide Chamber)
           ⌈────────────────────────── Ω ───────────────────────────⌉
           │⌇                   ↕ (Coherence) ↕                    ⌇│
           │                                                       │
            Input│                Energy Throughput (X-axis)             │Output
-            Energy┼──────────────▶──────────── ↭⌘↭ ───────────▶─────────┼─▶Energy
+            Energy─┼─────────────▶──────────── ↭⌘↭ ───────────▶─────────┼─▶Energy
           │                                                       │
           |                                                       |
           │⌇                   ↕ (Coherence) ↕                    ⌇│
@@ -5926,8 +5927,10 @@ $$
 > * Impedance-matches release back into intake conditioning  
 > * Salvages timing, symmetry, and phase information prior to incoherent loss  
 * **Ω** and **℧** _do not recycle energy._  
-* They recycle **organisation** (_phase, symmetry, and timing information_).
-* _This pairing_ **extends the residence time of energy in high-exergy states while preserving thermodynamic legality.**
+> * They recycle **organisation** (_phase, symmetry, and timing information_).
+* **Feedforward Distinction:** 
+> * Both operate as **feedforward loops** governing the mechanical rhythm of the chamber along the causal arrow—pre-conditioning upstream (`Ω`) and impedance-matching downstream (`℧`) without routing energy backward.
+> * _This pairing_ **extends (temporally) the residence time of energy in high-exergy states, amplifies work-extractable coherence across transit, maintains robustness against noise, and defers irreversible dissipation—all while preserving strict thermodynamic legality under natural law, and remains confined within the π phase bound under the `Polyrifringence 4linekernal`.**
 ---
 
 ### Ω–℧. Threshold Events as Geometric Crossings:
