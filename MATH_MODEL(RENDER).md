@@ -994,7 +994,8 @@ $$
 ### Appendix D  
 
 ### Recursive Tensor Field Formalism
-*  This appendix defines the generalized tensor-field formalism underlying recursive behaviour in the Polyrifringence Engine. It converts functional descriptions into rigorous tensor notation.
+*  This appendix defines the generalized tensor-field formalism underlying recursive behaviour in the Polyrifringence Engine. 
+> * It converts functional descriptions into rigorous tensor notation.
 
 ---
 
