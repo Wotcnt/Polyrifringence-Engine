@@ -311,6 +311,149 @@ $$
 * With recursive feedback:
 * $$E_{\text{total}, n+1}= \sum_{i=1}^{N} \bigl[ J_i(\theta_i,\lambda_i)\,F(E_{i,n}) + T(E_{i,n},\alpha_n) \bigr]$$
 > * This models <kbd>sapphire → diamond → calcite → quartz</kbd> chains and their recursive couplings.
+>
+* **Fatherbeam Note:**
+> * The Fatherbeam (—) is the external finite energy source entering the stack at the primary entrance plane — the envelope of persistence within which these films and gems operate.
+> * The `—` symbol is canonically the initial state in the kernel signature `—ΔΔΩΔ` (`4linekernalPROOFv2.md §I — The Signature as Trace of the Dialectic`); the four kernel operations (`Δ`, `ΔΩ`, `Δ`, `AΩ`) follow it.
+> * As a finite external source, its usable fraction decays per the λ-cycle geometry (§𝛌⃝, Appendix C); the feedback operator F(E_n) restores phase alignment relative to the Fatherbeam's reference frame.
+> * Equivalently: the frame is the envelope; the manifold is the aligned state within it. —ΔΔΩΔ
+---
+
+#### 12+1 Foundation Stack (Canonical Foundation Set)
+
+---
+* Let the foundation index set be <i>ℱ</i> = {1, …, 12} and let Slot 13 be the **Observer / Diamond Dual Capstone**:
+> * ΔΩ — meta-symbolic Observer coherence operator
+> * <i>J</i><sub>13</sub><sup>(Diamond)</sup>(<i>θ</i><sub>13</sub>, <i>λ</i><sub>13</sub>) — meta-physical isotropic Diamond reference transfer
+* The physical Diamond component supplies the Jones/transfer term at Slot 13; the Observer component is **not** an additive Jones term and is represented by the ΔΩ coherence operator applied to the aggregate.
+* Observer and Diamond are coupled **one-way**: Observer inherits Diamond's properties by proxy. 
+> * Whatever applies to Diamond — cuts, facets, coatings, films — applies to Observer by proxy. 
+> * Observer is not itself film-wrapped; it inherits Diamond's film behavior through the shared Slot 13 physical reference.
+* Foundation beam state:
+
+<p align="center">
+  <i>E</i><sub>F,<i>n</i></sub> = ∑<sub><i>i</i>=1</sub><sup>12</sup> <i>J</i><sub><i>i</i></sub>(<i>θ</i><sub><i>i</i></sub>, <i>λ</i><sub><i>i</i></sub>) <i>E</i><sub><i>i</i>,<i>n</i></sub> + <i>J</i><sub>13</sub><sup>(Diamond)</sup>(<i>θ</i><sub>13</sub>, <i>λ</i><sub>13</sub>) <i>E</i><sub>13,<i>n</i></sub>
+</p>
+
+* Foundation recursive update (film-inclusive §Ω.6.10.5 aggregate, with explicit stack-level ΔΩ contraction per Ω.1/Ω.5):
+
+<p align="center">
+  <i>E</i><sub>F,<i>n</i>+1</sub> = ΔΩ( ∑<sub><i>i</i>=1</sub><sup>12</sup> <i>ℳ</i><sub>film,<i>i</i></sub>(<i>𝒮</i><sub><i>i</i></sub>, <i>T</i><sub><i>n</i></sub>)[ <i>J</i><sub><i>i</i></sub>(<i>θ</i><sub><i>i</i></sub>, <i>λ</i><sub><i>i</i></sub>) <i>F</i>(<i>E</i><sub><i>i</i>,<i>n</i></sub>) + <i>T</i>(<i>E</i><sub><i>i</i>,<i>n</i></sub>, <i>α</i><sub><i>n</i></sub>) ] + <i>ℳ</i><sub>film,13</sub>(<i>𝒮</i><sub>13</sub>, <i>T</i><sub><i>n</i></sub>)[ <i>J</i><sub>13</sub><sup>(Diamond)</sup>(<i>θ</i><sub>13</sub>, <i>λ</i><sub>13</sub>) <i>F</i>(<i>E</i><sub>13,<i>n</i></sub>) + <i>T</i>(<i>E</i><sub>13,<i>n</i></sub>, <i>α</i><sub><i>n</i></sub>) ] )
+</p>
+
+> * This is the 12+1 foundation-only submodel: 12 foundation gems + the Slot 13 Dual Capstone.
+> * It is a restriction of the canonical full-stack law in §Ω.6.10.4/§Ω.6.10.5; it does **not** introduce a separate governing principle.
+> * Every layer is wrapped by its interface thin-film transfer operator <i>ℳ</i><sub>film,<i>i</i></sub>, which is where the coupling to upstream birefringent mode splitting is mediated (see Film-Coupling Note below).
+---
+
+#### 12+1+6 Full Stack (Foundation + Physical Calibration Array)
+
+---
+* Let the six-stone physical calibration array be:
+
+<p align="center">
+  <i>𝒦</i> = {Calcite, Tourmaline, Fluorite, Obsidian, Opal, Ulexite}
+</p>
+
+* Diamond is the seventh calibration reference; it appears as **position #14 in the physical calibration set** and as **Slot 13 of the foundation set** (shared with Observer as the Dual Capstone). 
+> * These are two distinct numbering systems, and Diamond is counted in both — this is the double-counting resolved in `gem_registry.md §Observer / Diamond`. 
+> * Diamond is **not** part of the six-stone <i>𝒦</i> set.
+* Full-stack beam state:
+
+<p align="center">
+  <i>E</i><sub>F+K,<i>n</i></sub> = ∑<sub><i>i</i>=1</sub><sup>12</sup> <i>J</i><sub><i>i</i></sub>(<i>θ</i><sub><i>i</i></sub>, <i>λ</i><sub><i>i</i></sub>) <i>E</i><sub><i>i</i>,<i>n</i></sub> + <i>J</i><sub>13</sub><sup>(Diamond)</sup>(<i>θ</i><sub>13</sub>, <i>λ</i><sub>13</sub>) <i>E</i><sub>13,<i>n</i></sub> + ∑<sub><i>k</i>∈<i>𝒦</i></sub> <i>J</i><sub><i>k</i></sub>(<i>θ</i><sub><i>k</i></sub>, <i>λ</i><sub><i>k</i></sub>) <i>E</i><sub><i>k</i>,<i>n</i></sub>
+</p>
+
+* Full-stack recursive update (film-inclusive §Ω.6.10.5 aggregate, with explicit stack-level ΔΩ contraction per Ω.1/Ω.5):
+
+<p align="center">
+  <i>E</i><sub>F+K,<i>n</i>+1</sub> = ΔΩ( ∑<sub><i>i</i>=1</sub><sup>12</sup> <i>ℳ</i><sub>film,<i>i</i></sub>(<i>𝒮</i><sub><i>i</i></sub>, <i>T</i><sub><i>n</i></sub>)[ <i>J</i><sub><i>i</i></sub>(<i>θ</i><sub><i>i</i></sub>, <i>λ</i><sub><i>i</i></sub>) <i>F</i>(<i>E</i><sub><i>i</i>,<i>n</i></sub>) + <i>T</i>(<i>E</i><sub><i>i</i>,<i>n</i></sub>, <i>α</i><sub><i>n</i></sub>) ] + <i>ℳ</i><sub>film,13</sub>(<i>𝒮</i><sub>13</sub>, <i>T</i><sub><i>n</i></sub>)[ <i>J</i><sub>13</sub><sup>(Diamond)</sup>(<i>θ</i><sub>13</sub>, <i>λ</i><sub>13</sub>) <i>F</i>(<i>E</i><sub>13,<i>n</i></sub>) + <i>T</i>(<i>E</i><sub>13,<i>n</i></sub>, <i>α</i><sub><i>n</i></sub>) ] + ∑<sub><i>k</i>∈<i>𝒦</i></sub> <i>ℳ</i><sub>film,<i>k</i></sub>(<i>𝒮</i><sub><i>k</i></sub>, <i>T</i><sub><i>n</i></sub>)[ <i>J</i><sub><i>k</i></sub>(<i>θ</i><sub><i>k</i></sub>, <i>λ</i><sub><i>k</i></sub>) <i>F</i>(<i>E</i><sub><i>k</i>,<i>n</i></sub>) + <i>T</i>(<i>E</i><sub><i>k</i>,<i>n</i></sub>, <i>α</i><sub><i>n</i></sub>) ] )
+</p>
+
+> * This is the canonical 12+1+6 partitioned feedback law: 12 foundation gems + Slot 13 Dual Capstone + 6 physical calibration gems.
+> * Slot count: 12 + 1 + 6 = 19 slot positions. 
+> * The Slot 13 Dual Capstone carries two operational identities (Observer ΔΩ and Diamond ⬖), giving the canonical 20 operational slots / 19 unique physical profiles noted in `gem_registry.md §Observer / Diamond`. 
+> * The file states this numbering verbatim; it is referenced here, not re-derived.
+> * The calibration array captures, cross-couples, and loops recurrent phase deviations back into the primary entrance plane; ΔΩ is applied at the full-stack level and is **not** duplicated per sub-array.
+---
+
+#### 6 Physical Calibration Array Only (Diagnostic Sub-model)
+
+---
+* Calibration-only beam state:
+
+<p align="center">
+  <i>E</i><sub>K,<i>n</i></sub> = ∑<sub><i>k</i>∈<i>𝒦</i></sub> <i>J</i><sub><i>k</i></sub>(<i>θ</i><sub><i>k</i></sub>, <i>λ</i><sub><i>k</i></sub>) <i>E</i><sub><i>k</i>,<i>n</i></sub>
+</p>
+
+* Calibration-only recursive update (film-inclusive):
+
+<p align="center">
+  <i>E</i><sub>K,<i>n</i>+1</sub> = ∑<sub><i>k</i>∈<i>𝒦</i></sub> <i>ℳ</i><sub>film,<i>k</i></sub>(<i>𝒮</i><sub><i>k</i></sub>, <i>T</i><sub><i>n</i></sub>)[ <i>J</i><sub><i>k</i></sub>(<i>θ</i><sub><i>k</i></sub>, <i>λ</i><sub><i>k</i></sub>) <i>F</i>(<i>E</i><sub><i>k</i>,<i>n</i></sub>) + <i>T</i>(<i>E</i><sub><i>k</i>,<i>n</i></sub>, <i>α</i><sub><i>n</i></sub>) ]
+</p>
+
+* This is a diagnostic restriction to the six physical calibration gems:
+> * <kbd>Calcite → Tourmaline → Fluorite → Obsidian → Opal → Ulexite</kbd>
+> * Registry classification: 3 anisotropic (Calcite, Tourmaline, Ulexite) + 3 isotropic (Fluorite, Obsidian, Opal). 
+> * Diamond is isotropic but is the Slot 13 / PC #14 reference, not in this six-stone set.
+> * It excludes Diamond, because Diamond is the Slot 13 physical reference; it excludes Observer, because Observer is the ΔΩ capstone operator.
+> * When embedded in the canonical full stack, stability is supplied by the full-stack ΔΩ term; the standalone calibration-only expression is not claimed to be a complete canonical engine.
+---
+
+#### Film-Coupling Note (Isotropic Gems Receiving Upstream Split Modes)
+
+---
+* Every layer <i>i</i> — anisotropic or isotropic — is wrapped by its interface thin-film transfer operator <i>ℳ</i><sub>film,<i>i</i></sub>(<i>𝒮</i><sub><i>i</i></sub>, <i>T</i><sub><i>n</i></sub>) per §Ω.6.10.5. 
+* Isotropic gems still have cuts, facets, and coatings; the film operator applies to them exactly as it does to anisotropic gems. 
+> * This is the mechanism by which an isotropic gem interacts with modes split upstream.
+* When an anisotropic upstream layer splits <i>E</i> into ordinary/extraordinary components, those components arrive at the next (possibly isotropic) layer with accumulated relative phase Δ<i>φ</i> and, where the upstream walkoff is non-zero, a spatial displacement Δ<b><i>ρ</i></b><sub>walkoff</sub> between the ordinary and extraordinary components.
+* The isotropic bulk transfer is scalar:
+
+<p align="center">
+  <i>J</i><sub>iso</sub>(<i>λ</i>) = <i>e</i><sup><i>iφ</i>(<i>λ</i>)</sup> <i>I</i>
+</p>
+
+  where <i>φ</i>(<i>λ</i>) is the equal ordinary/extraordinary phase delay (if a uniform layer thickness <i>d</i> is assumed, <i>φ</i>(<i>λ</i>) = 2<i>πn</i>(<i>λ</i>)<i>d</i> / <i>λ</i>). The intrinsic birefringent walkoff term vanishes:
+
+<p align="center">
+  (<i>n</i><sub>e</sub> − <i>n</i><sub>o</sub>)<i>θ</i><sub>inc</sub> / <i>n</i><sub>o</sub> = 0
+</p>
+
+  while the full Codex walkoff expression Δ<i>θ</i><sub>eo</sub> = (<i>n</i><sub>e</sub> − <i>n</i><sub>o</sub>)<i>θ</i><sub>inc</sub> / <i>n</i><sub>o</sub> + Δ<i>S</i><sub>Observer</sub> may still carry the symbolic observer term, which is not a bulk birefringent term.
+* For isotropic gems, <i>θ</i> enters facet/coating/film geometry — not bulk birefringence. 
+> * The film operator, the Sellmeier dispersion, the facet orientation, and the coating stack all remain active; only the bulk o/e splitting vanishes.
+* The interface film operator <i>ℳ</i><sub>film,<i>i</i></sub> is where the isotropic gem receives and processes the upstream split:
+> * at film state (+): polarised film state using discrete single-ray wave-vector <b><i>k</i></b><sub>o</sub> or <b><i>k</i></b><sub>e</sub>,
+> * at film state (−): bifurcated film state, executing non-Abelian path redirection across split wave-vector fields,
+> * at film state (±)(±): full symmetry pair enumeration across the multi-layer thin-film matrix stack,
+> * at film state ⟨⇌⟩: recombination toggle / recursion gateway, enforcing structural projection to filter chaotic noise,
+> * at Neutral: depth-neutral evaluation; film wrapping and dipole conditioning persist while the recursion depth counter is held invariant.
+* Thin-film phase/amplitude conditioning, Fabry–Pérot resonance, and the dielectric tensor rotation <b><i>ϵ</i></b><sub>LAB</sub> = <i>R</i><sub>xyz</sub> <b><i>ϵ</i></b><sub>xyz</sub> <i>R</i><sub>xyz</sub><sup>T</sup> are carried by <i>ℳ</i><sub>film</sub> and the layer transfer. 
+* For an isotropic gem <b><i>ϵ</i></b><sub>xyz</sub> = <i>ϵI</i>, so the tensor rotation is trivial and no intrinsic birefringent splitting is generated there. 
+> * Any polarization-dependent behaviour at an isotropic interface is film/geometry-induced, not intrinsic bulk birefringence.
+* Consequently, the isotropic gems (Diamond, Fluorite, Obsidian, Opal) are fully participating elements of the coupled stack: they receive split modes from upstream anisotropic layers, phase-shift and disperse them via <i>J</i><sub>iso</sub>, and are conditioned by <i>ℳ</i><sub>film</sub> at their interfaces — exactly as anisotropic gems are. 
+> * They do not themselves generate birefringent o/e splitting; they propagate, disperse, and re-condition the split modes produced elsewhere.
+* Slot 13 special case: the physical Diamond component is film-wrapped via <i>ℳ</i><sub>film,13</sub>. 
+> * Observer is not itself film-wrapped; it inherits Diamond's film behavior, cuts, facets, and coatings **by proxy** through the shared Slot 13 physical reference. 
+* The one-way coupling is Observer ← Diamond, not Diamond ← Observer.
+---
+
+#### Registry Cross-Reference & Validation Notes
+
+---
+* Slot and role mapping follows the canonical gem-line table in Appendix B.5 and the partition law in §Ω.6.10.4.
+* Foundation set: 
+> * <kbd>Jasper, Sapphire, Chalcedony, Emerald, Sardonyx, Sardius, Chrysolite, Beryl, Topaz, Chrysoprase, Jacinth, Amethyst</kbd> + Slot 13 Dual Capstone <kbd>Observer (ΔΩ) / Diamond (⬖)</kbd>.
+* Foundation classification: all 12 foundation gems are anisotropic (uniaxial or biaxial) per Appendix B.5.
+* Calibration array <i>𝒦</i>: <kbd>Calcite, Tourmaline, Fluorite, Obsidian, Opal, Ulexite</kbd>.
+* Calibration classification: 3 anisotropic (Calcite, Tourmaline, Ulexite) + 3 isotropic (Fluorite, Obsidian, Opal).
+* Diamond double-counting: Diamond appears as **Slot 13** of the foundation set (shared with Observer as the Dual Capstone) and as **PC set position #14**. 
+> * These are two different numbering systems; Diamond is counted in both. 
+> * The `gem_registry.md §Observer / Diamond` resolves this double-counting and is the canonical reference for the 20 operational slots / 19 unique physical profiles count.
+* Unique physical profiles: 15 anisotropic + 4 isotropic = 19. Operational slots: 20; slot positions: 19 (Slot 13 carries Observer + Diamond)
+* Full optical constants (<i>n</i><sub>D</sub>, <i>n</i><sub>F′</sub>, <i>n</i><sub>C′</sub>, Abbe, dispersion, thermo-optic coefficients, thermal properties, luminescence, pleochroism, inclusions) are **not** restated here; they remain sourced from `gem_registry.md` to avoid duplication and numeric drift.
+* No new constants, operators, or physical laws are introduced by these submodels; they are direct restrictions/partitions of the existing <i>N</i>-layer law and the canonical <i>ΔΩ</i>–<i>λ</i> framework.
+* Convention note: <i>ΔΩ</i> is written once at stack level and is not duplicated per sub-array; because <i>ΔΩ</i> is nonlinear, the 12+1 and 6-only expressions are diagnostic restrictions, not exact projections of the full-stack <i>ΔΩ</i> contraction.
 ---
 
 ### Quantum-Inspired Coherence
