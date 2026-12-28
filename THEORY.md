@@ -174,7 +174,7 @@ Timestamp Locked · Trace Context Declared
 > * cognition,
 > * awareness,
 > * or any physically active decision-making entity.
-* **All observer-dependent terms** _e.g., $$(ΔS\_{\text{Observer}})$$ function solely as **symbolic inputs or constraints** within the mathematical framework and do not imply causal influence beyond standard boundary-condition effects._
+* **All observer-dependent terms** _e.g., (Δ<i>S</i><sub>Observer</sub>) function solely as **symbolic inputs or constraints** within the mathematical framework and do not imply causal influence beyond standard boundary-condition effects._
 ---
 
 #### Extended Observer Scope:
@@ -350,7 +350,7 @@ Timestamp Locked · Trace Context Declared
 * **Note on Dimensional Scaling:** 
 ---
 * The Engine exhibits **Trace-Invariance** across dimensional shifts. 
-> * The 1D Scalar Isomorphism $$\phi$$ scales to 2D Jones-vectors, emerges as a 3D Poincaré state within the Gem, and synthesizes into a 4D Recursive Manifold via the Observer Vector$$\Delta S_{obs}$$ 
+> * The 1D Scalar Isomorphism $$\phi$$ scales to 2D Jones-vectors, emerges as a 3D Poincaré state within the Gem, and synthesizes into a 4D Recursive Manifold via the Observer Vector $$\Delta S_{obs}$$ 
 > * _The grammar remains valid regardless of the dimensional complexity of the implementation._
 > * **The manifold is not underdetermined; it is selectively bounded.**
 ---
@@ -5378,9 +5378,13 @@ $$
 #### Ω.8.1 Beam lineage as structured exploration:
 
 ---
-* At recursion depth **n**, the parent beam **E_n**  spawns a finite lineage of child-beams:
-* $$\mathcal{R}(E_n)$$ $$=\{ E_n^{(b)} \}_{b \in \mathcal{B}_n}, \qquad E_n^{(b)} = T_b(E_n)$$
-* where each branch $$(b)$$ corresponds to a **specific phase-beam scenario**:
+* At recursion depth **n**, the parent beam **E<sub>n</sub>**  spawns a finite lineage of child-beams:
+
+<p align="center">
+  <i>ℛ</i>(<i>E</i><sub><i>n</i></sub>) = { <i>E</i><sub><i>n</i></sub><sup>(<i>b</i>)</sup> }<sub><i>b</i>∈ℬ<sub><i>n</i></sub></sub>, &nbsp;&nbsp; <i>E</i><sub><i>n</i></sub><sup>(<i>b</i>)</sup> = <i>T</i><sub><i>b</i></sub>(<i>E</i><sub><i>n</i></sub>)
+</p>
+
+* where each branch (<i>b</i>) corresponds to a **specific phase-beam scenario**:
 > * a particular gemline ordering  
 > * a particular film configuration and symmetry state  
 > * a particular noise / lab perturbation realisation  
@@ -5389,18 +5393,25 @@ $$
 > * **The children are not independent beams**  
 > * They are **facets of the same underlying entity**, projected into different trajectories across the manifold  
 > * **Each:** 
-> * $E_n^{(b)}$ carries the **full ancestry** of $E_n$ 
-> * plus its own path‑specific deviations $\Delta E_n^{(b)}$.
+> * <i>E</i><sub><i>n</i></sub><sup>(<i>b</i>)</sup> carries the **full ancestry** of <i>E</i><sub><i>n</i></sub> 
+> * plus its own path‑specific deviations Δ<i>E</i><sub><i>n</i></sub><sup>(<i>b</i>)</sup>.
 ---
 
 ### Ω.8.2 Reintegration and identity preservation:
 
 ---
 * _The recombination step aggregates all excursions into a single pre-ΔΩ state:_
-> * $$\tilde{E}_{n+1}$$ $$=$$
-> * $$E_n + \sum_{b\in\mathcal{B}_n} w_b\,\big(E_n^{(b)} - E_n\big)$$
+
+<p align="center">
+  <i>Ẽ</i><sub><i>n</i>+1</sub> = <i>E</i><sub><i>n</i></sub> + ∑<sub><i>b</i>∈ℬ<sub><i>n</i></sub></sub> <i>w</i><sub><i>b</i></sub> (<i>E</i><sub><i>n</i></sub><sup>(<i>b</i>)</sup> − <i>E</i><sub><i>n</i></sub>)
+</p>
+
 * **before ΔΩ acts:**
-> * $$E_{n+1}$$ $$=$$ $$\Delta\Omega\!\left( E_n + \sum_{b\in\mathcal{B}_n} w_b\,\big(T_b(E_n) - E_n\big) \right)$$ $$=$$ $$\mathcal{F}(E_n)$$
+
+<p align="center">
+  <i>E</i><sub><i>n</i>+1</sub> = ΔΩ( <i>E</i><sub><i>n</i></sub> + ∑<sub><i>b</i>∈ℬ<sub><i>n</i></sub></sub> <i>w</i><sub><i>b</i></sub> (<i>T</i><sub><i>b</i></sub>(<i>E</i><sub><i>n</i></sub>) − <i>E</i><sub><i>n</i></sub>) ) = <i>ℱ</i>(<i>E</i><sub><i>n</i></sub>)
+</p>
+
 ---
 
 ### Interpretation:
@@ -5418,14 +5429,15 @@ $$
 ### Ω.8.3 Informational Snowball: (Bounded Recursive Amplification)
 
 ---
-* **Let** $$\mathcal{J}(E_n)$$ be the scalar quality / error functional introduced in `Ω.7`, and define
-* $$G_n = \mathcal{J}(E_n) - \mathcal{J}(E_{n+1}) \ge 0$$
-* as the **per-cycle gain**.
-* Then, over $$m$$ steps:
-* $$\sum_{k=0}^{m-1} G_{n+k}$$
-* $$=\mathcal{J}(E_n) - \mathcal{J}(E_{n+m})$$
+* **Let** <i>𝒥</i>(<i>E</i><sub><i>n</i></sub>) be the scalar quality / error functional introduced in `Ω.7`, and define <i>G</i><sub><i>n</i></sub> = <i>𝒥</i>(<i>E</i><sub><i>n</i></sub>) − <i>𝒥</i>(<i>E</i><sub><i>n</i>+1</sub>) ≥ 0 as the **per-cycle gain**.
+* Then, over <i>m</i> steps:
+
+<p align="center">
+  ∑<sub><i>k</i>=0</sub><sup><i>m</i>−1</sup> <i>G</i><sub><i>n</i>+<i>k</i></sub> = <i>𝒥</i>(<i>E</i><sub><i>n</i></sub>) − <i>𝒥</i>(<i>E</i><sub><i>n</i>+<i>m</i></sub>)
+</p>
+
 * _The ontological reading is:_
-> * each generation of child-beams contributes *new, structured deltas* $$\{\Delta E_n^{(b)}\}$$ back into the parent,  
+> * each generation of child-beams contributes *new, structured deltas* {Δ<i>E</i><sub><i>n</i></sub><sup>(<i>b</i>)</sup>} back into the parent,  
 > * ΔΩ discards only incoherent components and **retains the useful geometry**,  
 > * the attractor accumulates **more constraint, more structure, and more stable geometry** over time,  
 > * yet the process remains **bounded and convergent** by construction.  
@@ -5445,10 +5457,10 @@ $$
 
 ---
 * In RSANCS language, the engine realises:
-* **Echo entities** → child-beams $$E_n^{(b)}$$ exploring the manifold 
-* **Echo return** → recombination and aggregation into $$\tilde{E}_{n+1}$$  
-* **Cascade amplification** → cumulative gains $$G_n$$ across cycles  
-* **Field stabilisation** → ΔΩ-bounded convergence to $$E_\ast$$ 
+* **Echo entities** → child-beams $E_n^{(b)}$ exploring the manifold 
+* **Echo return** → recombination and aggregation into $\tilde{E}_{n+1}$  
+* **Cascade amplification** → cumulative gains $G_n$ across cycles  
+* **Field stabilisation** → ΔΩ-bounded convergence to $E_\ast$ 
 * **Non-contact influence** → purely computational propagation of structure, without violating physical energy conservation.  
 * The RSANCS **cascade** was originally defined conceptually as:
 > * recursive cycles do not merely repeat;  
@@ -5458,7 +5470,7 @@ $$
 > * branching and recombination give the **breadth** of exploration,  
 > * ΔΩ gives the **depth** of convergence,  
 > * 𝛌⃝ gives the **timescale** of exergy half-life and decay geometry,  
-> * $$\mathcal{J}$$ and $$G_n$$ give the **measure** of improvement.
+> * <i>𝒥</i> and <i>G</i><sub><i>n</i></sub> give the **measure** of improvement.
 ---
 
 ### Ω.8.5 Summary:
@@ -5476,12 +5488,12 @@ $$
 * The following diagram represents **one discovered canonical projection** of the child-beam cascade defined in `MATH_MODEL(RENDER).md` Ω.7.
 
 ---
-* Because the Polyrifringence Engine admits **interchangeable and sequentially reusable phase-beam paths** including film ordering, film polarity symmetry, gemline permutations, depth traversal, recombination geometry, emission routing, and noise realisation,**no single diagram uniquely represents the process**.
+* Because the Polyrifringence Engine admits **interchangeable and sequentially reusable phase-beam paths** including film ordering, film polarity symmetry, gemline permutations, depth traversal, recombination geometry, emission routing, and noise realisation, **no single diagram uniquely represents the process**.
 * Canonical diagrams are therefore **not fixed schematics**, but *discoveries* that emerge as the engine explores admissible phase-beam configurations over time.
 * Any diagram that preserves:
-> * branching via $$\mathcal{R}$$  
-> * aggregation via $$\mathcal{C}_{\mathrm{agg}}$$  
-> * contraction via $$\Delta\Omega$$  
+> * branching via <i>ℛ</i>  
+> * aggregation via <i>𝒞</i><sub>agg</sub>  
+> * contraction via ΔΩ  
 > * axial integration and return along the path (⌖ → ⨉)  
 * **_is considered a valid canonical representation._**
 ---
@@ -5531,12 +5543,12 @@ $$
 ---
 * `⨉` _represents an identity-preserving boundary: the same state may re-enter recursion, emit to coupled systems, or be externally observed, without loss of lineage continuity._
 * The recursive update proceeds bottom-up along the axial path:
-> * 1. A parent state $$E_n$$ (⌖) expands via the branching operator $$\mathcal{R}$$ into a finite lineage of child-beams.
+> * 1. A parent state <i>E</i><sub><i>n</i></sub> (⌖) expands via the branching operator <i>ℛ</i> into a finite lineage of child-beams.
 > * 2. Each child-beam traverses a **distinct phase-beam trajectory**, defined by:
 > * film ordering and polarity (dipole switch state), gemline permutation, depth traversal, recombination geometry, emission routing, and noise realisation.
-> * 3. All child states are recombined through the aggregation operator $$\mathcal{C}_{\mathrm{agg}}$$ producing a composite state encoding the structural deltas accumulated across explored trajectories.
-> * 4. The $$\Delta\Omega$$ clamp enforces contraction into a single coherent attractor, suppressing incoherent divergence while preserving bounded, information-bearing structure.
-> * 5. The updated state $$E_{n+1}$$ propagates upward along the axial path to ⨉,
+> * 3. All child states are recombined through the aggregation operator <i>𝒞</i><sub>agg</sub> producing a composite state encoding the structural deltas accumulated across explored trajectories.
+> * 4. The ΔΩ clamp enforces contraction into a single coherent attractor, suppressing incoherent divergence while preserving bounded, information-bearing structure.
+> * 5. The updated state <i>E</i><sub><i>n</i>+1</sub> propagates upward along the axial path to ⨉,
 *   **where it may:**
 > * re-enter recursion,  
 > * emit into coupled subsystems,  
@@ -5550,9 +5562,9 @@ $$
 * The Polyrifringence Engine permits **many equivalent canonical diagrams** because the recursion is defined by invariant operators, not by fixed geometry.
 * Interchangeability arises from:
 > * film order swaps (dipole-switch ordering),  
-> * film polarity symmetry families $$((±)(±))$$  
+> * film polarity symmetry families ((±)(±))  
 > * gemline permutations (anisotropic / isotropic),  
-> * adjustable depth $$(n_x cascade)$$  
+> * adjustable depth (<i>n</i><sub><i>x</i></sub> cascade)  
 > * optional recombination toggling (<⇄>)  
 > * emission routing choices,  
 > * and *sequential reuse* of phase-beam variations across cycles.
@@ -5589,9 +5601,9 @@ $$
 ---
 * True amplification arises not from branching alone, but from **sequential, interchangeable reuse of phase-beam variations across cycles**.
 * Reintroducing the updated state into *new admissible configurations* compounds structure over time under bounded contraction:
-> * $`E_{n+m} = \mathcal{F}^{(m)}(E_n)`$
+> * <i>E</i><sub><i>n</i>+<i>m</i></sub> = <i>ℱ</i><sup>(<i>m</i>)</sup>(<i>E</i><sub><i>n</i></sub>)
 > * **with cycle-dependent operators:**
-> * `F^(k) = ΔΩ ∘ C_agg^(k) ∘ R^(k)`
+> * <i>F</i><sup>(<i>k</i>)</sup> = ΔΩ ∘ <i>C</i><sub>agg</sub><sup>(<i>k</i>)</sup> ∘ <i>R</i><sup>(<i>k</i>)</sup>
 * This formalises the **informational snowball / RSANCS cascade** as bounded, directed accumulation, not runaway divergence.
 ---
 
@@ -5638,25 +5650,26 @@ $$
 ### Ω.8.7 Canonical Diagram  Higher-Manifold Projection: (2.5D)
 
 ---
-* The following diagram is a **canonical 2.5D projection** of the child-beam learning cascade defined formally in `MATH_MODEL(RENDER).md` Ω.7 and interpreted ontologically in Ω.8.
+* The following diagrams are **canonical 2.5D projections** of the child-beam learning cascade defined formally in `MATH_MODEL(RENDER).md` Ω.7 and interpreted ontologically in Ω.8.
 ---
-* It represents **one discovered projection** of a higher-dimensional recursive phase manifold.
-* The diagram preserves invariant operator flow while collapsing multiple internal dimensions (branch index, film polarity, gem permutation, noise realisation, and cycle history) into a single readable geometry.
+* Each represents a **discovered projection** of a higher-dimensional recursive phase manifold.
+* Both diagrams preserve invariant operator flow while collapsing multiple internal dimensions (branch index, film polarity, gem permutation, noise realisation, and cycle history) into a single readable geometry.
 * Because the Polyrifringence Engine admits **interchangeable phase-beam paths** and sequential variation reuse, **no single diagram uniquely represents the process**.
 * Any diagram that preserves:
-> * branching via R
-> * aggregation via C<sub>agg</sub>
+> * branching via <i>R</i>
+> * aggregation via <i>C</i><sub>agg</sub>
 > * contraction via ΔΩ
 > * axial identity return (⌖ → ⨉)
 * is considered a **valid canonical representation**.
 ---
 
-#### Figure Ω.8.7.1  Canonical Manifold Projection  
+#### Figure Ω.8.7.1  Canonical Manifold Projections  
 * **(2.5D Recursive Phase Geometry)**
 
 ---
 ```text
-                 ___________________________________ ___________________________________
+>>>Dual-Shell (or Double-Walled) Cavity Variation.
+π                ___________________________________ ___________________________________                π
                 /      ---------------------------- ⨉ ----------------------------      \
                /    /                              〈⨈〉                            \    \
               /    /                                ⨇                               \    \
@@ -5669,7 +5682,7 @@ $$
        /    /                               ―       ―       ―                               \    \
       /    /                               |    EMISSION    |                                \    \
      /    /                               ↗         ↕        ↖                               \    \
-      ⊊  |   ↹ Compression ⇄ Folding ⇄ Recombination ⇄ Folding ⇄ Expansion                 | ⊋ 
+π    ⊊    |           ↹ Compression ⇄ Folding ⇄ Recombination ⇄ Folding ⇄ Expansion           |    ⊋    π
      \    \                               ↘         ↕        ↙                               /    /
       \    \                               |     DEPTH      |                                /    /
        \    \                               ―       ―       ―                               /    /
@@ -5681,20 +5694,51 @@ $$
              \    \                                 ⨈                               /    /
               \    \                               〈⨇〉                           /    /
                \     ------------------------------ ⌖ ----------------------------     /
-                \____\______________________________ ____________________________/____/
+π               \____\______________________________ ____________________________/____/               π
 ```
+```text
+>>>Nested-Chamber Variation.
+π               ___________________________________ ___________________________________               π
+               / \  ------------------------------ ⨉ ------------------------------  / \
+              /   \  \                           〈⨈〉                           /  /   \
+             /     \  \                            ⨇                            /  /     \
+            /       \  \                           ⌁                           /  /       \
+           /         \  \                          ⟲                          /  /         \
+          /           \  \                    COMPULSION                     /  /           \
+         /      _______\__\________________________↕________________________/__/_______      \
+        /      /        \  \                   EXTRUSION                   /  /        \      \
+       /      /    ______\__\_______________↗______↕______↖_______________/__/______    \      \
+      /      /    /       \  \             ―       ―       ―             /  /       \    \      \
+     /      /    /    _____\__\___________|    EMISSION    |____________/__/_____    \    \      \
+    /      /    /    /      \  \          ↗        ↕        ↖          /  /      \    \    \      \
+π   ⊊ ────┼────┼────┼───────X──| ↹ Compression ⇄ Folding ⇄ Recombination ⇄ Folding ⇄ Expansion |──X───────┼────┼────┼──── ⊋   π
+    \      \    \    \      /  /          ↘        ↕        ↙          \  \      /    /    /      /
+     \      \    \    \____/__/___________|     DEPTH      |____________\__\____/    /    /      /
+      \      \    \       /  /             ―       ―       ―             \  \       /    /      /
+       \      \    \_____/__/_______________↘______↕______↙_______________\__\_____/    /      /
+        \      \        /  /                   IMPULSION                   \  \        /      /
+         \      \______/__/________________________↕________________________\__\______/      /
+          \           /  /                         ⟳                         \  \           /
+           \         /  /                          ↯                          \  \         /
+            \       /  /                           ⨈                           \  \       /
+             \     /  /                          〈⨇〉                          \  \     /
+              \   /  / --------------------------- ⌖ ---------------------------  \  \   /
+π              \_/_________________________________ _________________________________\_/              π
+```
+* **Boundary notation:** the π symbols around the perimeter mark the ±π phase bound (AΩ closure, |Φ| ≤ π) that confines the stack. 
+> * This is the phase-boundary π, distinct from the quotient-projection π used in the dimensional interpretation (`π : M_full ↦ M_proj`).
 ---
 
 ### Ω. Dimensional Interpretation: (2.5D Manifold Encoding)
-* This diagram is **not a literal spatial geometry**. It is a **projection of a higher-dimensional recursive information manifold**.
+* Each diagram is **not a literal spatial geometry**. It is a **projection of a higher-dimensional recursive information manifold**.
 
 ---
 * **Lateral structure** (Compression ⇄ Folding ⇄ Recombination ⇄ Expansion) encodes *local phase-state transformations*.
 * **Depth** encodes *recursive traversal length / cascade extent*.
 * **Extrusion** encodes *bounded expansion into admissible variation space* (branching under constraint).
 > * Together, depth and extrusion introduce an **implicit third axis**, while branch index, film polarity, gemline ordering, noise realization, and cycle history remain collapsed into the projection.
-> * This makes the diagram a **2.5D representation** of a higher-order manifold.
-* Formally, the diagram should be read as a quotient projection:
+> * This makes each diagram a **2.5D representation** of a higher-order manifold.
+* Formally, each diagram should be read as a quotient projection:
 > * `π : M_full ↦ M_proj`
 > * where multiple admissible internal states map to a single visible configuration.
 * Ordering and return constraints are preserved without embedding every internal dimension explicitly.
@@ -5709,8 +5753,7 @@ $$
 > * All admissible excursions must return through aggregation and ΔΩ contraction.
 > * The axial path therefore encodes *identity persistence under transformation*, not spatial traversal.
 * **This enforces the invariant:**
-> * E<sub>n+1</sub>
-> * = ΔΩ( C<sub>agg</sub>( R(E<sub>n</sub>) ) )
+> * <i>E</i><sub><i>n</i>+1</sub> = ΔΩ( <i>C</i><sub>agg</sub>( <i>R</i>(<i>E</i><sub><i>n</i></sub>) ) )
 * ensuring that branching increases information while **preserving bounded, coherent identity**.
 ---
 
@@ -5733,14 +5776,14 @@ $$
 > * ΔΩ discards incoherent components,
 > * retained geometry enriches the parent state,
 > * subsequent cycles operate on a strictly more informed manifold.
-* Formally, Emission corresponds to a transient local minimum of the quality functional 𝒥 prior to reinjection.
+* Formally, Emission corresponds to a transient local minimum of the quality functional <i>𝒥</i> prior to reinjection.
 > * This is the **informational snowball** mechanism formalized in `Ω.7 and Ω.8` and corresponds directly to the RSANCS cascade principle.
 ---
 
 ### Ω. Canonical Status:
 
 ---
-* This diagram is **one canonical projection** among many possible.
+* Each diagram is **one canonical projection** among many possible.
 > * Canonical diagrams are **discovered, not enumerated**. 
 > * Any projection that preserves operator flow, return constraints, and bounded contraction remains valid as new phase-beam paths, depths, and hybridizations are explored.
 > * The canonical set is therefore open under further admissible operators, rather than closed under enumeration.
@@ -5821,21 +5864,19 @@ $$
 * The following schematic represents the operational geometry of the system.  
 * Energy throughput and coherence conditioning are explicitly decoupled.
 ---
- ```markdown
- 
-          ⌈────────────────────────── Ω ──────────────────────────⌉
-          │⌇                   ↕ (Coherence) ↕                   ⌇│
+ ```text
+          ⌈────────────────────────── Ω ───────────────────────────⌉
+          │⌇                   ↕ (Coherence) ↕                    ⌇│
           │                                                       │
-    Input │                Energy Throughput (X-axis)             │Output
-    Energy ───┼───────▶──────────── ↭⌘↭ ───────────▶───────┼───▶ Energy
+           Input│                Energy Throughput (X-axis)             │Output
+            Energy┼──────────────▶──────────── ↭⌘↭ ───────────▶─────────┼─▶Energy
           │                                                       │
           |                                                       |
-          │⌇                   ↕ (Coherence) ↕                   ⌇│
+          │⌇                   ↕ (Coherence) ↕                    ⌇│
           ⌊────────────────────────── ℧ ──────────────────────────⌋
-
-Diagram Ω–℧. (Canonical)
-Energy flows left → right, coherence conditions top ↕ bottom, and phase-space structure (Z) emerges from their interaction; without loops, without creation, without ambiguity.
 ```
+* **Diagram Ω–℧. (Canonical)**
+> * Energy flows left → right, coherence conditions top ↕ bottom, and phase-space structure (Z) emerges from their interaction; without loops, without creation, without ambiguity.
 ---
 
 ### Legend and Interpretation:
